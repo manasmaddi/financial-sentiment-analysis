@@ -11,3 +11,24 @@ __pycache__/
 *.bin
 results/**/trainer/
 results/**/checkpoint-*/
+
+# Include only the final trained artifacts required for evaluation.
+!results/tfidf_artifacts/tfidf_logistic_regression.joblib
+!results/qlora/qlora_artifacts/adapter/adapter_model.safetensors
+
+# Local credentials and private configuration.
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+.netrc
+.git-credentials
+.pypirc
+credentials*.json
+*service-account*.json
+*service_account*.json
+*.pem
+*.key
+id_rsa
+id_ed25519
