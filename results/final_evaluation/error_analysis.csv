@@ -1,0 +1,7 @@
+row_id,sentence,actual_label,TF-IDF + LR,Zero-shot Qwen3,QLoRA Qwen3
+56,"However , the proportion of the paid standing orders grew in 2009 .",Positive,Positive,Neutral,Neutral
+246,Finnish silicon wafer technology company Okmetic Oyj OMX Helsinki : OKM1V said on Wednesday 17 September that it will invest EUR6m in its sensor wafer business during 2009 .,Neutral,Negative,Positive,Positive
+258,"The Finnish national carrier said net loss in April through June was euro26 million , down from a net profit of euro13 million a year earlier .",Negative,Negative,Neutral,Positive
+506,"The group 's operating loss was EUR 0.8 mn , down from a profit of EUR 2.5 mn in 2004 .",Negative,Negative,Neutral,Positive
+569,Viking Line manages well with its current ferries .,Positive,Neutral,Neutral,Neutral
+1122,Operating profit totaled EUR 17.7 mn compared to EUR 17.6 mn in the corresponding period in 2007 .,Positive,Negative,Neutral,Neutral

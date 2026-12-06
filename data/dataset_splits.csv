@@ -1,0 +1,1130 @@
+row_id,sentence,label,split,split_position
+0,Operating profit was EUR 1.6 mn in 2005 compared to EUR 5.9 mn in 2004 .,0,train,234
+1,All YIT Capital Markets Day materials will be available on the company 's Internet site at www.yitgroup.com/investors at 10:30 on September 26 .,1,train,296
+2,Teleste was set up in 1954 and is divided into Broadband Cable Networks and Video Networks business areas .,1,test,146
+3,- Profit before taxes was EUR 105.9 82.7 million .,1,train,511
+4,`` We are pleased with the efforts of both negotiating teams and look forward to a productive four years ahead . '',2,validation,100
+5,Oriola-KD is a spin-off of Finnish pharmaceutical group Orion Oyj 's wholesale division .,1,train,341
+6,"Kesko Agro Eesti , the retailer and wholesaler of grain , agricultural and warehousing machinery and accessories , had net sales of 81 million euros in 2007 , an increase by one-tenth over the preceding year .",2,train,331
+7,Increase in the number of shares is based on the option rights which were granted to the management of the company under the stock option plan 2006 .,1,train,480
+8,The financial details of the transaction were not disclosed .,1,train,549
+9,"Simmons Elected DCUC Chairman PORTSMOUTH , N.H.-Gordon A. Simmons , CEO of Service Credit Union , has been elected chairman of the Defense Credit Union Council for the 2007-2008 term .",1,train,122
+10,`` We are selling an information systems development business to the Finns .,1,train,632
+11,The transaction included also the transfer of the lease agreement concerning manufacturing premises and employment agreements related to these operations .,1,validation,108
+12,The company continued the development of a fully human antibody in its VAP-1 antibody program .,1,train,724
+13,"Profit for the period totaled EUR 39.4 mn , up from EUR 33.9 mn in the corresponding period in 2006 .",2,validation,36
+14,"After the sale , Savcor Group Ltd will comprise Savcor ART , a corporate function and an investment in Cencorp Corporation .",1,train,610
+15,The credit covers approximately 70 % of the ship 's price .,1,train,708
+16,The total capacity of the factory will be approximately 100 engines a year .,1,train,594
+17,"Currently , the company uses eight similar reach stackers and four empty container handlers by Konecranes .",1,train,270
+18,"During the strike , Finnair estimates to incur a net loss of between EUR2m and EUR2 .5 m per day .",0,validation,30
+19,The office space will rise above the remodeled Cannon Street underground station .,1,train,731
+20,"Operating profit was EUR 11.4 mn , up from EUR 7.5 mn .",2,train,244
+21,Stora Enso Oyj said its second-quarter result would fall by half compared with the same period in 2007 .,0,test,94
+22,Mobile communication and wireless broadband provider Nokia Inc NYSE : NOK today set new financial targets and forecasts for Nokia and the mobile device industry and also for Nokia Siemens Networks and the mobile and fixed infrastructure and related services market .,1,train,7
+23,"Elcoteq 's Electronics Manufacturing Services ( EMS ) Business Segment serves customers globally in Engineering , Manufacturing and Fulfillment services .",1,validation,0
+24,From Merisatama to the far corners of the world Asfaltti Osakeyhti+Â Lemmink+ñinen was established in 1910 by a group of master builders in Helsinki as a specialist business and subcontractor .,1,test,98
+25,Finnish consumer packaging manufacturer Huhtamaki Oyj said it swung to a net profit of 84.1 mln euro $ 105.6 mln in the first nine months of 2006 from a net loss of 2.6 mln euro $ 3.3 mln in the same period of 2005 .,2,train,212
+26,"( ADP News ) - Feb 12 , 2009 - Finnish construction company Lemminkainen Oyj ( HEL : LEM1S ) said today its net profit decreased to EUR 63.5 million ( USD 81.1 m ) for 2008 from EUR 80.6 million for 2007 .",0,train,349
+27,21 October 2010 - Finnish fishing tackle company Rapala VMC Corp ( HEL : RAP1V ) said today its net profit rose to EUR18 .9 m for the first nine months of 2010 from EUR15 .1 m for the same period a year earlier .,2,train,393
+28,Glaston 's net profit for the third quarter of 2007 dropped to 2.4 mln euro ( $ 3.5 mln ) from 3.5 mln euro ( $ 5.1 mln ) for the corresponding period of 2006 .,0,train,11
+29,Finnish glass technology company Glaston Oyj Abp net profit decreased to 2.6 mln euro ( $ 3.8 mln ) for the first nine months of 2007 from 7.8 mln euro ( $ 11.4 mln ) for the same period of 2006 .,0,train,37
+30,"HELSINKI Thomson Financial - Shares closed little changed , with Cargotec and Huhtamaki dropping sharply on disappointing second-quarter reports .",0,validation,111
+31,"The company 's scheduled traffic , measured in revenue passenger kilometres RPK , grew by just over 2 % and nearly 3 % more passengers were carried on scheduled flights than in February 2009 .",2,test,118
+32,"Revenue from July to September grew 21 percent to EURO 2.3 billion , the Finnish company said Thursday .",2,validation,148
+33,Cash Flow from Operations for the most recent quarter also reached a eight year low .,0,train,308
+34,"The company operates worldwide and employs in total approximately 47,000 persons .",1,train,163
+35,"The latest result included per-share charges of 5 cents for stock compensation , 1 cent for research and development and 1 cent for strategic investments .",1,train,33
+36,"Addus ' services include personal care and assistance with activities of daily living , skilled nursing and rehabilitative therapies , and adult day care .",1,train,94
+37,He joined Rautakirja in 1997 to lead one of its four business areas and took up the position of President and CEO in 2001 .,1,validation,146
+38,"The airline estimated that the cancellation of its flights due to the closure of European airspace , and the process of recommencing traffic , have caused a the company a loss of EUR20m , including the costs of stranded passengers ' accommodation .",0,train,201
+39,Construction is scheduled to start in April-June 2007 and to be completed in early 2008 .,1,train,636
+40,It will provide heating in the form of hot water for the sawmill 's needs .,1,train,298
+41,"For Q2 2010 , consolidated earnings before tax totaled EUR4 .5 m , compared to EUR3 .9 m , and net profit was EUR3 .2 m , compared to EUR2 .9 m in the previous year .",2,train,108
+42,The annual net sales of the unit is some EUR 5 million and it currently employs some 55 people .,1,train,680
+43,11 August 2010 - Finnish measuring equipment maker Vaisala Oyj HEL : VAIAS said today that its net loss widened to EUR4 .8 m in the first half of 2010 from EUR2 .3 m in the corresponding period a year earlier .,0,train,516
+44,Production is scheduled to start by the end of April 2007 .,1,validation,17
+45,The company said that sales in the three months to the end of March slid to EUR86 .4 m US$ 113.4 m from EUR91 .2 m last year .,0,train,723
+46,"The Lemminkainen Group , headquartered in Helsinki , Finland operates in all sectors of the construction industry : civil engineering , building contracting , technical building services and the building materials industry .",1,validation,130
+47,Operating loss amounted to EUR 0.7 mn compared to a profit of EUR 0.8 mn in the second quarter of 2005 .,0,train,62
+48,The value of the orders is over EUR 10mn .,1,test,88
+49,Finnish software developer Done Solutions Oyj said its net profit increased to 3.5 mln euro ( $ 4.6 mln ) in 2006 from 2.3 mln euro ( $ 3.0 mln ) in 2005 .,2,train,99
+50,"These new units will be built at Cargotec 's state of the art manufacturing facility in San Antonio , Texas , USA , which started operations in 2009 .",1,train,327
+51,He is a Chartered Accountant in British Columbia and Alberta as well as a Certified Public Accountant in Washington State .,1,train,264
+52,The agreement includes application maintenance and support services .,1,train,217
+53,"ADP News - Feb 13 , 2009 - Finnish retailer Kesko Oyj HEL : KESBV said today its total sales , excluding value added tax VAT , stood at EUR 661.3 million USD 853.1 m in January 2009 , down 15.2 % year-on-yea",0,train,673
+54,"Lithuanian beer makers sold 256.88 million liters of beer in 2005 , a rise of 4.5 per cent from the year-earlier figure of 245.92 million liters .",2,train,564
+55,The EPS outlook was increased by 5.6 pct for 2007 and 7.0 pct for 2008 .,2,test,73
+56,"However , the proportion of the paid standing orders grew in 2009 .",2,test,78
+57,National sponsors for The Big Read include National Endowment for the Arts in cooperation with the Institute of Museum and Library Services and Arts Midwest .,1,train,102
+58,"The stock is trading above both its MAPs and the 50-day MAP of SEK72 .983 is higher than the 200-day MAP of SEK70 .283 , a bullish indicator .",2,test,150
+59,Curators have divided their material into eight themes .,1,test,95
+60,"The order comprises four ball mills , which will be organized in two different streams for treating ore in the Pilanesberg platinum mine .",1,train,188
+61,Bovine slaughtering and cutting at the Kuopio facility will be transferred to the Kauhajoki slaughterhouse .,1,train,323
+62,"- Demand for fireplace products was lower than expected , especially in Germany .",0,train,537
+63,"The move will be carried out by transferring HKScan 's production-related property , plant , equipment , as well as its holdings in subsidiaries and associate companies in the country to HKScan Finland .",1,test,13
+64,The MET is located in the Central Business District ( CBD ) of Bangkok .,1,test,168
+65,"The disposal of Autotank will also strengthen Aspo 's capital structure , '' commented Gustav Nyberg , CEO of Aspo .",2,test,156
+66,No financial or pricing details were disclosed .,1,test,109
+67,"Look out for vintage fabric cushion covers , '70s coffee pots , ceramic serving dishes , cocktail glasses , and stainless steel party dishes .",1,validation,169
+68,"The maximum grade of the veneer yield is calculated , based on the dimensions and grades of the veneer products , as well as by iterating the places of the peeling axes and simulating the peeling process .",1,train,699
+69,Finnish laboratory liquid handling and diagnostic test systems developer Biohit Oyj OMX Helsinki : BIOBV issued on Tuesday 3 June a profit warning for the financial year 2008 .,0,validation,149
+70,"HELSINKI ( AFX ) - Retail and wholesale group Kesko reported net sales of 659.4 mln eur for February , an increase of 10.8 pct year-on-year .",2,train,257
+71,"Mr. Mikko Saavalainen , head of Comptel 's Global Sales concludes : `` Gibtelecom provides a perfect illustration of the variety of business , technical and regulatory challenges operators are facing in their OSS today .",1,train,214
+72,"Raisio 's bid to buy Glisten is a `` win-win '' deal for both companies , the chairman of the UK snacks firm told just-food today 10 February .",2,test,151
+73,Commission income rose by 25.7 % to EUR 16.1 mn from EUR 12.8 mn in 2004 .,2,validation,120
+74,"Coca-Cola was the market leader of manufacturers with a market share of 36.9 % , down 2.2 % from the corresponding period in 2004-2005 .",0,train,42
+75,Operating profit fell from EUR 7.9 mn in the second quarter of 2005 to EUR 5.1 mn in the second quarter of 2006 .,0,train,27
+76,"Loss after financial items totalled EUR 9.7 mn , compared to a profit of EUR 1.3 mn in the corresponding period in 2008 .",0,train,779
+77,"`` Lining stone sales were also good in the early autumn , and order books are strong to the end of the year .",2,train,360
+78,"Profit for the period was EUR 9.8 mn , up from EUR 6.0 mn in 2004 .",2,train,34
+79,"The Australian company Mirabela Nickel has awarded Outokumpu Technology a contract for grinding technology for its nickel sulfide project in Bahia State , Brazil .",2,train,606
+80,Finnish Bank of +àland will launch its long-term pension savings account at the beginning of June 2010 .,1,train,496
+81,"JP Morgan expects that Scala will lower Nobel Biocare 's growth forecast for 2007 from the current guidance of 23-25 pct , as well as the operating margin target from the current 34-35 pct .",0,train,369
+82,"This action follows personnel negotiations concerning Elcoteq SE , Finnish Branch , Elcoteq Finland Oy and Elcoteq Design Center Oy .",1,train,123
+83,The agreement strengthens our long-term partnership with Nokia Siemens Networks .,2,validation,154
+84,The first of the two project phases is expected to be completed by the end of 2012 .,1,train,210
+85,"The company was supposed to deliver machinery to a veneer mill in the Tomsk region , in Russia .",1,train,342
+86,The EPS improved to EUR0 .38 from EUR0 .27 .,2,train,727
+87,LONDON MarketWatch -- Share prices ended lower in London Monday as a rebound in bank stocks failed to offset broader weakness for the FTSE 100 .,0,train,488
+88,"Igor and Oleg Yankov , who currently manage Moron and Vitim , will hold onto the 25 % stake for now .",1,test,57
+89,The share subscription period for C options will commence on 1 September 2008 and expire on 31 March 2011 .,1,train,137
+90,The fine print is here .,1,train,166
+91,No service pricing details were disclosed .,1,validation,28
+92,"Indigo and Somoncom serve 377,000 subscribers and had a market share of approximately 27 % as of May 2007 .",1,train,763
+93,"About 72 % of Evraz Group shares are owned by Lanebrook , whose beneficiaries , on the one hand , are Millhouse , the holding company for the assets of billionaire Roman Abramovich and his business partners 50 % ; and Evraz executives Alexander Abramov and Alexander Frolov 50 % , on the other .",1,train,761
+94,Total value of the contract is about EUR 10mn .,1,train,12
+95,"The fair value of the investment properties totaled EUR 2,534.9 mn , up from EUR 2,455.1 mn in 2006 .",2,train,733
+96,The company will release its 2010 results on 11 February 2011 .,1,test,164
+97,"Under the agreement , Larox will transfer 10 employees within engineering and documentation related to delivery projects and product maintenance in Finland to Etteplan as of January 1 , 2007 .",1,validation,62
+98,"The business transfer will take effect from 1 January 2007 , and in connection with this 47 employees will transfer from Elisa to Daxtum as continuing employees .",1,train,380
+99,"Name of Applicant : Jot Automation OYName of Inventor : Mammila Tuomo , Piirainen Mika and Kellokoski MikaApplication No. : 2424-KOLNP-2008 ADate of filing of Application : 16-06-2008Publication Date : 30/01/2009",1,train,273
+100,Electronic versions require 24-48 hours as each copy is customized to the client with digital controls and custom watermarks .,1,train,470
+101,"According to Seikku , the retail sector in Finland is controlled by 3-4 large actors , while food manufacturers are still relatively small .",1,train,88
+102,The center will be built in the Kapuli district of Mantsala beside the Hanko-Mantsala-Porvoo road near the new direct rail link between Lahti and Jarvenpaa .,1,train,667
+103,The plan is estimated to generate some EUR 5 million ( USD 6.5 m ) in cost savings on an annual basis .,2,test,126
+104,Technical indicators for the stock are bullish and S&P gives NOK a positive 4 STARS out of 5 buy ranking .,2,test,41
+105,"It generated an operating loss of EUR 96.3 mn , down from a profit of EUR 43.9 mn .",0,validation,65
+106,"Published by Globes online , Israel business news - www.globes-online.com - on November 16 , 2009 -® Copyright of Globes Publisher Itonut 1983 Ltd. 2009",1,train,338
+107,Talvivaara is listed on the London Stock Exchange Main Market and NASDAQ OMX Helsinki and is included in the FTSE 250 Index .,1,train,757
+108,The agreement includes the entire process of managing Mercator 's supply chain in all regions where the company is currently present .,1,train,634
+109,"The company , which makes garden tools , scissors and other consumer goods , said earnings were boosted by 6.9 mln eur of income it received from its 16.7 pct shareholding in Finnish engineering group Wartsila .",2,train,97
+110,"Glaston 's share GLA1V is listed on the NASDAQ OMX Helsinki , Mid Cap List .",1,train,391
+111,No financial details were disclosed .,1,train,239
+112,The invention carries International Patent Publication No. .,1,train,82
+113,"Tiimari Latvian representative Ineta Zaharova said that the company earned LVL 122,000 in 2005 profit , which is 20 times more that in 2004 .",2,validation,134
+114,It has some 30 offices worldwide and more than 90 pct of its net sales are generated outside Finland .,1,train,540
+115,"The Annual Report will be sent automatically to shareholders holding at least 2,000 Sampo plc shares .",1,train,689
+116,The project also implies an underground parking lot for 56 vehicles .,1,train,28
+117,"Erkki Jarvinen , President of Rautakirja and the head of the Sanoma Trade division , will leave his current tasks in spring 2009 for a similar position outside the Sanoma Group .",1,train,485
+118,COPYRIGHT AFX News and AFX Financial News Logo are registered trademarks of AFX News Limited,1,train,353
+119,The value of the deal has not been disclosed .,1,train,168
+120,"SCOPI Chief Business Excellence Officer , Eng .",1,train,483
+121,"Alma Media Corporation PRESS RELEASE March 25 , 2010 TYRV+ä+äN SANOMAT PURCHASE CONFIRMED The business operations of Tyrv+ñ+ñn Sanomat Oy will be transferred to Suomen Paikallissanomat Oy .",1,train,406
+122,"Neste oil 's board proposed 1.00 eur dividend for the full-year 2007 , compared with 0.90 eur a year ago .",2,train,213
+123,"However , sales volumes in the food industry are expected to remain at relatively good levels in Finland and in Scandinavia , Atria said .",2,train,407
+124,"Swedish , Finnish and Danish listed companies are organized in three market cap segments , Nordic Large Cap , Mid Cap and Small Cap .",1,train,613
+125,"At this growth rate , paying off the national debt will be extremely painful .",0,test,119
+126,"OUTOTEC OYJ PRESS RELEASE , FEBRUARY 19 , 2008 AT 11.00 AM Outotec has won two large minerals processing technology orders from Mirabela Mineracao do Brasil Ltda , Brazil and from Cumerio Med JSCo , Bulgaria .",2,train,194
+127,"According to Nordic financial group Nordea 's analyst Sami Sarkamies , this makes Nokia 's portfolio competitive again .",2,train,469
+128,"In Q1 of 2010 , Bank of +àland 's net interest income increased from EUR 9.1 mn to EUR 9.7 mn .",2,train,663
+129,"The EU Commission said earlier it had fined ThyssenKrupp , United Technologies Corp 's Otis , Schindler AG and Kone Oyj a total of 992.3 mln eur for alleged cartel activity in the lift market going back twelve years .",0,train,241
+130,"Trading in the new shares , which have right to dividends and other distributions of funds , will start on the exchange in Helsinki tomorrow .",1,train,397
+131,Pretax loss totalled EUR 162.3 mn compared to a profit of EUR 253.5 mn in 2007 .,0,train,96
+132,A filter is used to pre-process packets to determine if they need to be further processed by the processor of the network device .,1,train,655
+133,The company website is www.ahlstrom.com .,1,train,630
+134,"Finnish IT consultancy Satama Interactive Oyj said on November 13 , 2006 that Jarmo Lonnfors took up the position of CEO .",1,train,396
+135,The expanded company will continue to be called NewPage .,1,train,72
+136,"Boomeranger Boats Oy specialises in boat building and designs , manufactures and sells customised Rigid Inflatable Boats RIB primarily for the Baltic Sea market .",1,train,729
+137,"Earnings per share ( EPS ) were EUR0 .03 , up from the loss of EUR0 .083 .",2,test,58
+138,"Foodservice and consumer goods markets are served by approximately 13,000 people in 54 manufacturing units and several sales offices in 33 countries .",1,test,4
+139,"Honkarakenne also decided yesterday to sell 88,500 of its B-series shares to key staff members for EUR 2.90 per share .",1,train,452
+140,"The Marubeni Group focuses on creating `` value chain '' from upstream to downstream , encompassing a wide variety of business fields , including oil & gas , metals , mineral resources , foods , pulp & paper and chemicals , among others .",1,train,429
+141,"According to Sweden 's Minister for Local Government and Financial Markets , Mats Odell , the decision to sell the State 's shares in telecom group TeliaSonera can only be carried out in cooperation with the State of Finland .",1,train,45
+142,"Sukhraj Dulai , of the 2900 block of Boni Sue Court , a cul-de-sac on the city 's north side , started the vehicle and went inside his house about 8 a.m. Tuesday , leaving the garage door open .",1,train,57
+143,"Fiskars is also engaged in the global supply of marine and energy equipment solutions and services through its associated company , Wartsila Corporation .",1,validation,143
+144,"He answers questions on how many visitors Conversations gets , how big the team is and what the problems are when setting up social media channels .",1,train,719
+145,At CapMan Haavisto will be responsible for Group Finances and Accounting and IT .,1,train,635
+146,The company now estimates its net sales in 2010 to increase considerably from 2009 and its operating result to be clearly positive .,2,train,529
+147,The terms of the transactions remained undisclosed .,1,train,691
+148,"Sanoma also has an Executive Committee , in accordance with the Company 's Articles of Association , that prepares proposals for matters to be decided or noted by the Board of Directors .",1,train,58
+149,"EBIT excluding non-recurring items , totalled EUR 67.8 mn , up from EUR 38.1 mn .",2,train,694
+150,Nokia Messaging 1.1 enables customers to receive e-mails from up to 10 e-mail accounts on their mobile phone supporting all POP or IMAP e-mail services .,1,train,281
+151,"In Penttil+ñ 's vision , the most important reason for the transaction is Russia .",1,train,410
+152,"Finnish management software solutions provider Ixonos Oyj net profit decreased to 369,000 euro ( $ 575,000 ) for the first quarter of 2008 from 669,000 euro ( $ 1.0 mln ) for the same period of 2007 .",0,train,24
+153,"OUTOTEC OYJ PRESS RELEASE DECEMBER 4 , 2009 10.30 AM Outotec establishes a new subsidiary in Kolkata Outotec has established a subsidiary in India in order to better serve its Indian customers and to increase its business in the growing Indian market .",2,train,426
+154,"Below are consolidated , unaudited results for Amanda Capital under IFRS reporting standards .",1,train,462
+155,Elcoteq has a global network of After Market Service sites which have a long experience in serving Consumer Electronics and Systems Solutions customers .,1,train,557
+156,"Finnish software developer Basware Oyj said on November 30 , 2006 its U.S. subsidiary Basware , Inc. won an order to provide software for contract lifecycle management to an unnamed U.S. medical technology company .",2,validation,66
+157,"Aldata Solution , a global company engaged in supplier to consumer business process optimization , has announced the details of its Dollars for Dinosaurs program .",1,train,169
+158,"Elisa said mobile subscriptions grew 7 percent during 2007 , mainly because of customers adopting so-called third generation mobile technology .",2,validation,102
+159,"A replay will be available until 27 October 2006 in the following numbers : US callers : +1 617-á801-á6888 , non-US callers : +44 20 7365 8427 , access code : 2659 5401 .",1,train,627
+160,"However , the net sales declined to EUR 803.6 million from EUR 1.2 billion .",0,train,107
+161,The parties have therefore agreed to leave Avena out of the deal .,1,train,487
+162,"The new Kroksberg railway tunnel will be built on a new section of track between Harnosand and Veda , forming part of the line that follows the coast of the Gulf of Bothnia .",1,train,321
+163,"The closing of the transaction is scheduled to take place on January 10 , 2008 .",1,validation,9
+164,"The company , which has EUR2 .8 bn in assets , counts among its five largest shareholders Finnish insurers Ilmarinen 4.34 % and Varma 0.70 % , as well as the Finnish state pension fund VER 0.61 % .",1,train,716
+165,STOCK EXCHANGE ANNOUNCEMENT 20 July 2006 1 ( 1 ) BASWARE SHARE SUBSCRIPTIONS WITH WARRANTS AND INCREASE IN SHARE CAPITAL A total of 119 850 shares have been subscribed with BasWare Warrant Program .,1,train,141
+166,"It operates under three distinct brands : United Supermarkets , Market Street and United Supermercado .",1,train,138
+167,They both will report to Oriola-KD 's chief executive officer Eero Hautaniemi .,1,train,503
+168,Incap Contract Manufacturing is a subsidiary of Incap Corporation of Finland .,1,validation,88
+169,"S Group 's loyal customer magazine Yhteishyv+ñ came second with 1,629,000 readers and Sanoma Corporation 's daily newspaper Helsingin Sanomat was third with 1,097,000 readers .",1,train,495
+170,"Finnish plumbing and heating systems supplier Uponor 's net sales from continuing operations decreased by 9.4 % in 2008 to EUR 949.2 mn from EUR 1,047.4 mn in 2007 .",0,train,649
+171,"Tallink Silja attributes the significant drop to problems with the booking system that was taken into operation in October , the sale of trailer ferry ` Sky Wind ' and the route between Stockholm and Riga , which has won passengers from the Helsinki-Stockholm route .",0,train,339
+172,"+£lemiste City is the environment for a knowledge-based economy providing work for 3,300 people with the total turnover of its companies amounting to EEK 5.4 bn , '' said +£lo P+ñrnits , chairman of the supervisory board of +£lemiste City and Mainor .",1,train,740
+173,"Fiskars , a 360-year-old global business best known for its orange-handled scissors , expects to derive synergies of EUR5 million a year by consolidating certain parts of the housewares division where the two compete .",2,train,153
+174,The output of the contracts totals 72 MWe .,1,train,505
+175,The order was worth EUR 8mn .,1,train,472
+176,"The Baltimore Police and Fire Pension , which has about $ 1.5 billion , lost about $ 3.5 million in Madoff Ponzi scheme .",0,train,548
+177,The trade is in accordance with the agreement announced on 26 March 2008 .,1,train,524
+178,"In volume , the focus is already outside Finland , as 60 % of the group 's products are made in Poland and the Baltic countries .",1,train,621
+179,"The money will be spread mainly over 2011 and 2012 , the company said .",1,train,242
+180,Analysts surveyed by Thomson Financial expected revenue of $ 69 million for the quarter .,1,test,138
+181,"The new company , DiaPol S.r.l. , would manufacture tools meant for glass and stone pre-processing .",1,validation,110
+182,` Nordic infrastructure construction is one of our strategic growth areas .,1,test,120
+183,Odell has not contacted the State of Finland in this issue .,1,train,698
+184,"The total scholarship amount was 40,000 euros and the recipients were chosen on the recommendation of fine arts universities and sports associations .",1,test,141
+185,"( ADP News ) - Finnish handling systems provider Cargotec Oyj ( HEL : CGCBV ) announced on Friday it won orders worth EUR 10 million ( USD 13.2 m ) to deliver linkspans to Jordan , Morocco and Ireland .",2,train,644
+186,"Samsung currently occupies third place and lost ground during the quarter , dropping by 1.8 % to an 11.1 % share overall .",0,train,706
+187,The increase range will vary up to 10 % .,1,train,223
+188,"Kemira , headquartered in Helsinki , Finland , is an international chemicals group comprising the business areas Kemira Pulp & Paper , Kemira Water , Kemira Specialty and Kemira Coatings .",1,train,377
+189,"Finnish shipping company Finnlines , of the Grimaldi Group , reports its net sales decreased to EUR 241.8 mn in January-June 2009 from EUR 384.0 mn in the corresponding period in 2008 .",0,train,696
+190,The transaction value is CAD 15 million approximately EUR 10 million .,1,train,668
+191,The project is expected to be completed in 2009 .,1,validation,116
+192,The business area 's net sales were slightly over 2m in 2006 .,1,train,424
+193,"Luna took fifth place on six-under 207 , a shot behind Spain 's Beatriz Recari and Germany 's Martina Eberl , while Welsh player Becky Brewerton was the highest-placed British finisher , sharing seventh place on three-under 210 after shooting 71 .",1,train,154
+194,Finnlines has six ships under construction in China with deliveries scheduled between the first quarter of 2011 and the final quarter of 2012 .,1,validation,38
+195,The volume of investments in the two phases of the project is estimated at USD 300mn ( EUR 215.03 mn ) .,1,test,51
+196,The profit after taxes was EUR 57.7 11.1 million .,1,train,228
+197,"According to Gran , the company has no plans to move all production to Russia , although that is where the company is growing .",1,train,333
+198,"In food trade , sales amounted to EUR320 .1 m , a decline of 1.1 % .",0,train,258
+199,Rapala Fishing Frenzy 2009 .,1,test,17
+200,"Yara Suomi Ltd also provides nitrogen chemicals and technical nitrates to various sectors of industry , as well as products used in environmental protection .",1,test,91
+201,"The reorganisation will be carried out by transferring HKScan Corporation 's production-related property , plant and equipment in Finland as well as its holdings in subsidiaries and associates to HKScan Finland Oy , a holding company wholly owned by HKScan Corporation .",1,train,575
+202,"Products include Consumer Electronics devices such as mobile phones and their accessories , set-top boxes , flat panel TVs as well as System Solutions products such as infrastructure systems , modules and other industrial segment products .",1,test,110
+203,R&D Loan ) .,1,validation,76
+204,The contract involves refurbishing the bathrooms of 189 units as well as re-plumbing their water and sewer pipes .,1,train,104
+205,"Companies evaluated in the report include Aladdin , CA , F-Secure , Kaspersky , Marshal , McAfee , Microsoft , Panda , Proofpoint , Sophos , Symantec , Trend Micro , Tumbleweed , and Websense .",1,train,125
+206,"The Finnish government announced Wednesday that it sold a 32 percent stake in chemicals and fertilizer group Kemira Oyj for (  x20ac ) 655.6 million ( $ 890US million ) , sending the company 's share price up 6 percent .",2,test,40
+207,"In sales volume , Coca-Cola 's market share has decreased by 2.2 % to 24.2 % .",0,train,534
+208,"Finnish Suominen Corporation that makes wipes , nonwovens , and flexible packaging , expects changes in the market situation to reduce sales of Suominen 's nonwovens and wet wipes from the previously estimated volumes .",0,train,132
+209,"Finnish construction company YIT Oyj said on November 13 , 2007 it won a 70 mln euro $ 102.8 mln contract to construct the new office building for local property company Tapiola Real Estate Oy .",2,train,209
+210,The company may at any time have in its possession one tenth of all its shares at the maximum .,1,train,139
+211,The company operates power plants in the Tyumen and Chelyabinsk regions and in the Khanty-Mansi Autonomous District .,1,validation,20
+212,"Mr Ashley , deputy executive chairman of Sports Direct , sold a 43pc stake in the company for more than pounds 900m at the time of the float .",1,train,527
+213,"YIT 's Baltic sales in the first three quarters of 2008 totaled 106.2 million euros , representing a drop of 29 percent year on year .",0,train,330
+214,"Turnover surged to EUR61 .8 m from EUR47 .6 m due to increasing service demand , especially in the third quarter , and the overall growth of its business .",2,validation,7
+215,"The business had gross written premiums of EUR152 .4 m (  91.5 m ) in 2000 , a net combined ratio of 133 % and 175 staff in total with offices in the UK , Germany and Benelux .",1,train,674
+216,Catalysts segment includes refinery catalysts and polyolefin catalysts product categories .,1,train,645
+217,"Finnish Metso Paper has been awarded a contract for the rebuild of Sabah Forest Industries ' ( SFI ) pulp mill in Sabah , Malaysia .",2,train,320
+218,Unit costs for flight operations fell by 6.4 percent .,2,test,132
+219,"An  of the invention , released by the Patent Office , said : `` A non-coherent search matrix is formed of said correlation function matrix .",1,train,693
+220,"Production levels have been agreed with producers a long time ago , so a fall in consumption will lead to losses .",0,train,679
+221,The products have a low salt and fat content .,1,train,167
+222,The fair value of CapMan Plc 's own investments on 30 September 2008 amounted to MEUR 59.8 .,1,train,101
+223,"The above mentioned shareholders will suggest that a monthly salary of EUR 1,400 would be paid for the Board members outside the company .",1,train,551
+224,The energy sector accounted for approximately 33 % and the steel industry for about 57 % of the transportation volume .,1,train,750
+225,Sales by Seppala diminished by 6 per cent .,0,train,592
+226,"The company expects its net sales for the whole of 2007 to be EUR 950mn-1 ,000 mn .",1,test,102
+227,"The 19,200-square metre technology center is located near University of Tampere in central Tampere .",1,train,618
+228,"CapMan has six investment areas CapMan Buyout , CapMan Technology , CapMan Life Science , CapMan Russia , CapMan Public Market and CapMan Real Estate , and each of them has a dedicated team and funds .",1,train,582
+229,Grounds for the notification : Tiimari Plc 12/30/2010 issued Capital Convertible Loan allocation decision by the Board on 01/31/2011 .,1,test,74
+230,"The unit 's clients are mainly in the field of specialist convenience goods , as well as in the textile , shoe and furniture businesses .",1,test,82
+231,`` Directors and shareholders alike should ask why these practices were allowed to continue . '',1,train,700
+232,"HELSINKI AFX - Salcomp , the mobile phone charger manufacturer , said it has appointed Markku Hangasjarvi as its new CEO , following the resignation of Mats Eriksson .",1,train,712
+233,The net sales of the whole fiscal year 2008 will be lower than in 2007 and operating profit is estimated to be negative .,0,validation,162
+234,"The major part of the deliveries include different AC and CXE amplifier solutions and products by Belgian DINH Telecom , a broadband solutions company acquired by Teleste in the spring of 2007 .",1,test,100
+235,It also said its third quarter diluted EPS came in at 0.34 eur compared with 0.16 eur in the same quarter a year ago .,2,test,96
+236,"The development of the technological park , which will specialize in telecommunications and information technologies , is part of the state program for the formation of technoparks for hi-tech sectors in Russia .",1,validation,90
+237,"The process , technology , project management , basic engineering and quality assurance within Forest Industry will be consolidated in Vantaa , southern Finland .",1,test,52
+238,"Additionally , the company will use the solutions to automate the preparation of financial statements according to IFRS standard .",1,train,491
+239,"1 p.m. Central office of Nordea Bank 19 3-ya ulitsa Yamskogo Polya , Building 1 Telephone : 495 777-34-77 ext. 3932 , 3931 03.02.2011 Unimilk - EGM 03-04 .02.2011 XVI international business-summit Food Business Russia 2011 will take place .",1,validation,167
+240,"( ADP News ) - Sep 30 , 2008 - Finnish security and privacy software solutions developer Stonesoft Oyj said today that it won a USD 1.9 million ( EUR 1.3 m ) order to deliver its StoneGate network security products to an unnamed Russian te",2,test,72
+241,"( ADP News ) - Feb 12 , 2009 - Finnish IT solutions provider Affecto Oyj ( HEL : AFE1V ) said today its net profit rose to EUR 8.5 million ( USD 11m ) in 2008 from EUR 7 million in 2007 .",2,train,641
+242,The company reiterates its outlook for 2009 .,1,train,253
+243,"Panostaja , headquartered in Tampere , Finland , is an investment company focusing on small and medium-sized Finnish companies operating in the traditional industries .",1,train,230
+244,"The study evaluated the safety , tolerability and pharmacokinetics of repeated doses of intravenously administered antibody in 26 patients with active plaque psoriasis .",1,validation,50
+245,The combined company had pro-forma net sales of 140 mln euro $ 188.9 mln and an operating profit of 13 mln euro $ 17.5 mln for 2006 .,1,train,670
+246,Finnish silicon wafer technology company Okmetic Oyj OMX Helsinki : OKM1V said on Wednesday 17 September that it will invest EUR6m in its sensor wafer business during 2009 .,1,test,128
+247,"Currently Glaston employs approximately 1,500 persons .",1,validation,71
+248,"MANAVIGATOR-September 7 , 2010-Kemira unveils Indian JV with IVRCL Finnish chemicals group Kemira ( HEL : KRA1V ) on Tuesday announced it has inked a deal to form a joint venture in India with local construction firm IVRCL Infrastructure and Projects Ltd ( BOM :530773 ) .",2,train,76
+249,The value of the deal was not disclosed .,1,train,301
+250,"Incap Contract Manufacturing will carry out the manufacturing for these agreements at its factory in Tumkur , near Bangalore .",1,validation,124
+251,"LONDON AFX - UK and European brokers ' recommendations issued today , as collated by AFX News from a range of market sources .",1,train,40
+252,"Net sales totaled EUR 93.6 mn , up from EUR 93.2 mn in the corresponding period in 2005 .",2,train,736
+253,The agreement is valid for four years .,1,train,717
+254,The company then said it will focus its resources on clinical research .,1,train,156
+255,"Participants at any of the book discussions or other special events , or visitors to the car dealership were eligible to enter the drawing for the 2005 silver , four-door Altima .",1,train,348
+256,"Digia will also set up two subsidiaries , Digia Norway AS and Digia USA Inc. .",1,train,436
+257,"The fixed-term contract of Mr. Jarmo Ukonaho , the current General Manager of Incap 's Indian operations , will finish by the end of the year .",1,train,26
+258,"The Finnish national carrier said net loss in April through June was euro26 million , down from a net profit of euro13 million a year earlier .",0,test,84
+259,The company did not disclose the price of the acquisition .,1,validation,18
+260,The employee negotiations are to address measures needed to adjust the operations to the present production situation .,1,test,44
+261,Union and company officials did not return calls yesterday .,1,test,54
+262,"However , the growth margin slowed down due to the financial crisis .",0,train,567
+263,"Besides , as there is no depositor preference in Finland , senior debt and deposits rank on a par , which is also taken into consideration , the agency added .",1,train,85
+264,"The maximum amount of the capital loan will be EUR30m and the minimum subscription -- EUR10 ,000 .",1,test,14
+265,"It is part of the development of the world-class magnetite deposit at Karara , which has the known potential for over 30 million metric tons of annual processing of magnetite over its estimated 30-year life .",1,train,21
+266,"Oka specialises in new construction , renovation work of residential and non-residential building as well as premises for industrial and logistical use .",1,test,61
+267,"However , net sales in 2010 are seen to have grown to EUR598 .3 m from EUR582 .3 m in 2009 .",2,train,422
+268,The parties have agreed not to disclose the transaction value .,1,train,66
+269,Any investment or investment activity to which this communication relates is only available to relevant persons and will be engaged in only with relevant persons .,1,train,93
+270,The purchase price was not disclosed .,1,train,287
+271,Neste Oil Corporation Refining Operation Asset Summary Report Summary Neste Oil Corporation Refining Operation Assets Summary Report is an essential source for company data and information .,1,train,80
+272,"In 2007 , Etteplan had turnover of EUR125 .2 m.",1,test,107
+273,KONE is listed on the Nordic Exchange in Helsinki .,1,train,782
+274,"The company 's transportation business is conducted through Florida Rock & Tank Lines , which is a Southeastern transportation company concentrating in the hauling by motor carrier of liquid and dry bulk commodities .",1,train,493
+275,The markets expect Heineken to sell Hartwall as a whole or in parts .,1,test,90
+276,It estimates the operating profit to further improve from the third quarter .,2,train,560
+277,"Finnish plumbing and heating systems supplier Uponor 's net sales in continuing business operations decreased to EUR 249.1 mn in July-September 2008 , compared to EUR 262.1 mn in the third quarter of 2007 .",0,train,400
+278,"In Finland 's Hobby Hall 's sales decreased by 10 % , and international sales fell by 19 % .",0,test,60
+279,23 April 2010 - Finnish construction and engineering company Outotec Oyj HEL : OTE1V said today it slipped to a net loss of EUR7 .3 m in the first quarter of 2010 from a net profit of EUR12 .5 m in the corresponding period last year .,0,train,113
+280,"Following the registration , the share capital of Biotie is EUR 52,556,678.10 .",1,train,148
+281,"The most significant capital expenditure items were in the global enterprise resource planning ERP project , product development and production machines .",1,train,18
+282,"The donations are granted to Aalto University and the universities of Helsinki , Tampere , Turku , Eastern Finland , Jyv+ñskyl+ñ , Oulu and Vaasa , and to polytechnics to be announced later .",1,test,163
+283,"One price category is for calls on the preferred operator 's network , and another for calls on other operators ' networks .",1,train,151
+284,"Bids or offers include at least 1,000 shares and the value of the shares must correspond to at least EUR4 ,000 .",1,train,531
+285,"The RME from Telcontar enables the handset to calculate the best route and includes support for user-defined routes , feature navigability and multi-modal routing such as via foot and ferry .",1,test,55
+286,The webcast may be followed online on the company website at www.ruukki.com/investors .,1,test,49
+287,"The add-on order contains , among others , control valves and instrumentation as well as complete mill engineering and electrification with Metso drive controls .",1,test,6
+288,The turbines are expected to be launched by the end of 2012 .,1,train,528
+289,Merrill Lynch analyst Campbell Morgan upgraded his recommendation on PaperlinX from `` neutral '' to `` buy '' in May .,2,train,319
+290,"Prothious Engineering ( www.prothious.com ) employs more than 1,000 and has a large portfolio of projects and an annual detailing capacity of more than 100,000 tonnes .",1,train,208
+291,"( ADP News ) - Feb 11 , 2009 - Finnish wood products technology supplier Raute Oyj ( HEL : RUTAV ) said today its net profit decreased to EUR 4.7 million ( USD 6.1 m ) for 2008 from EUR 6.6 million for 2007 .",0,train,175
+292,"Department store sales improved by 14 % to EUR 1,070.6 mn .",2,train,602
+293,"Revenue in July to September grew 14 percent to ( EURO ) 467 million from a year earlier , the company said Thursday .",2,test,46
+294,"Some 3.8 mln euro ( $ 5.2 mln ) of the base acquisition price will be paid in cash and the rest through a subscription offering of a total of 850,000 new Ixonos shares .",1,validation,5
+295,"Tikkurila , a division of Kemira group , controls about 23 % of the Russian market in its field and owns St. Petersburg paint producer TEX. .",1,train,220
+296,"Jon Risfelt has previously held operational executive positions in Europolitan , Ericsson , SAS , American Express card and travel divisions , as well as Nyman & Schultz ( CEO ) , Vodafone Sweden ( CEO ) , and Gambro Renal Products ( CEO ) .",1,train,378
+297,To see a slide show of all the newest product releases from Fiskars .,1,validation,141
+298,Comptel Corporation will publish its financial statements for 2008 on 12 February 2009 .,1,train,449
+299,The aforementioned shareholders have informed that they will propose to the Annual General Meeting that the number of members of the Board of Directors shall be five and that besides the present members of the Board of Directors also Mr Lassi Noponen shall be elected to the Board of Directors .,1,train,571
+300,Net sales surged by 30 % to EUR 36 million .,2,train,430
+301,Efore 's results for the last quarter showed an even faster improvement as the company managed to better source its components .,2,train,233
+302,"`` If you need malware removal tools , type the URL of your vendor of choice directly into the browser bar and use links on their website , '' wrote Trend Micro 's Rik Ferguson on Monday .",1,test,9
+303,The subscription period of Amer Sports ' 2002 warrant scheme will end on 31 December 2007 .,1,train,46
+304,"The offer price is $ 35 million , including cash of $ 10 million as net debt assumption of FACE , and $ 20 million worth of Cencorp shares to be issued to Savcor .",1,validation,27
+305,A 2001 agreement expired earlier this month .,1,train,419
+306,"CapMan 's first real estate fund , which had a total investment capacity of ( EURO ) 500 million and closed in June 2005 , invested in commercial properties in the Helsinki metropolitan area .",1,train,158
+307,"The report profiles 614 companies including many key and niche players worldwide such as Black & Decker Corporation , Fiskars Corporation , Fiskars Brands , Inc. , Husqvarna Outdoor Products Inc. , K+S Group , Ryobi Technologies , Inc. , The Scotts Miracle-Gro Company , and Van Group , Inc. .",1,train,745
+308,Finnish Talvivaara Mining Co HEL : TLV1V said Thursday it had picked BofA Merrill Lynch and JPMorgan NYSE : JPM as joint bookrunners of its planned issue of convertible notes worth up to EUR250m USD332m .,1,train,191
+309,"Trading code : ELI1V Number of shares : 99,483 Price-share : Gratuitous After the transfer , Elisa holds a total of 10,435,023 own shares .",1,test,111
+310,The contract is worth some EUR 1 million .,1,train,14
+311,"Profit before taxes was EUR 5.4 mn , up from EUR 3.6 mn a year earlier .",2,train,295
+312,Scanfil plc is a global contract manufacturer and systems supplier for communication and industrial electronics .,1,train,250
+313,Finnish automation solutions developer Cencorp Corporation ( OMX Helsinki : CNC1V ) issued on Thursday ( 18 September ) a profit warning for the third quarter of 2008 .,0,train,728
+314,"HELSINKI ( AFX ) - Shares closed higher , led by Nokia after it announced plans to team up with Sanyo to manufacture 3G handsets , and by Nokian Tyres after its fourth-quarter earnings report beat analysts ' expectations , dealers said .",2,train,500
+315,"Meanwhile , Alfa owns 25.1 % of MegaFon through Altimo , and 4.99 % of Turkcell via an 18.5 % stake in Cukurova Holding .",1,train,753
+316,Profit for the period increased from EUR 2.9 mn to EUR 10.5 mn .,2,validation,75
+317,"The equipment will be made at Vaahto 's plant in Hollola in Finland , and delivery is scheduled for the first quarter of 2009 .",1,train,573
+318,"From 2003 on , the emphasis of Kyro 's strategy has been on Glaston 's growth .",1,train,544
+319,Investments are not disclosed .,1,train,285
+320,Peigs www.peigs.se will become part of Sardus Latta Maltider Light Meals unit .,1,train,64
+321,"The company had net sales of EUR 10.8 million in 2008 , and today has approximately 120 employees in Finland , Estonia and Poland .",1,train,541
+322,"In providing managed services , Nokia takes responsibility for building , operating and transferring as well as optimising the Indosat 3G network .",1,train,742
+323,"The financial impact is estimated to be some 1.5 MEUR annual improvement in the division 's result , starting from fiscal year 2007 .",2,train,556
+324,"The contract includes software licences , application maintenance and training .",1,train,86
+325,The rationalization of the operations seeks to achieve over EUR 1 million in yearly savings as from the second quarter of the current financial year .,2,train,677
+326,"Of these shares 14,747,084 are held by the Company and the number of outstanding shares and voting rights attached to the shares amounts thus to 161,256,847 .",1,train,61
+327,"The company said that paper demand increased in all of its main markets , including of publication papers , and that it increased average paper prices by 4 percent compared with last year .",2,train,130
+328,Earnings per share EPS in 2005 decreased to EUR0 .66 from EUR1 .15 in 2004 .,0,train,302
+329,"The price of raw material aluminium went up at the end of 2005 , but the company considers its outlook for 2006 favourable .",2,train,593
+330,"Aldata Solution Oyj Bertrand Sciard President and CEO Further information : Aldata Solution Oyj , Bertrand Sciard , President and CEO , tel. +33 1 46 48 28 00 Aldata 100 % Retail-Wholesale At Aldata 100 % of our business is dedicated to retail and wholesale business improvement .",1,test,79
+331,Tekla Group 's net sales for 2006 were approximately 50 million euros and operating result 13.6 million euros .,1,train,558
+332,Operating profit rose to EUR 1.6 mn from EUR 1.1 mn in the corresponding period in 2006 .,2,train,204
+333,"Poyry 's contract includes engineering management , civil and detail engineering services , and time scheduling and procurement services .",1,train,444
+334,"Additionally , information on business segments , competitors and future outlook are provided .",1,train,359
+335,`` We know there are some of our own people out there . '',1,train,767
+336,"At the end of March 2007 , the group 's order book was at EUR 39.6 mn , up 42 % from the corresponding period in 2006 .",2,validation,85
+337,"Target company : Tieto Corporation , Business Identity Code : 0101138-5 Date of change in holding : 22 January 2010 Portion of the shares and votes : The current group holding of OP-Pohjola Group Central Cooperative ( OPK ) is 2982 587 shares , which represents 4.14 % of the shares and voting rights .",1,test,66
+338,"The Group owns and operates a fleet of more than 800dwt , while container capacity is 17,000 TEUs , and manages a diversified fleet of its own railway rolling stock of over 17,000 units .",1,test,30
+339,The government has instead proposed an exchange of the state 's stake in LMT to TeliaSonera 's stake in Lattelecom .,1,validation,129
+340,"4 February 2011 - Finnish broadband data communication systems provider Teleste Oyj HEL : TLT1V saw its net profit jump to EUR2 .1 m for the last quarter of 2010 from EUR995 ,000 for the same period of 2009 .",2,validation,103
+341,"The E7 smartphone will be available for Rs35 ,000 per handset across India , '' Nokia India vice-president & managing director D Shivakumar told reporters .",1,train,165
+342,"Tieto 's service is also used to send , process and receive materials related to absentee voting .",1,train,372
+343,The sales of the Tiimari segment fell by 4.0 % year-on-year to EUR3 .3 m in June 2010 .,0,test,87
+344,"ENP Newswire - 22 March 2011 Release date - 21032011 - A total of 13,000 Talvivaara Mining Company Plc 's new shares were subscribed for during the period between 1 January 2011 and 28 February 2011 under the company 's stock option rights 2007A .",1,test,2
+345,The new B shares carry the right to dividend and other shareholder rights with effect from today .,1,test,159
+346,"The second variant offers complete final finishing of any selected apartment with foreign high quality materials ( Finland , Denmark , Germany , France ) .",1,train,379
+347,Bluewin Security is available as a monthly subscription .,1,validation,31
+348,Sanoma announced the Stock Option Scheme 2008 on 19 December 2008 .,1,test,99
+349,Rapala said it estimates it will make savings of 1-2 mln eur a year by centralising its French operations at one site .,2,train,414
+350,"Finnish pharmaceuticals company Orion reports profit before taxes of EUR 70.0 mn in the third quarter of 2010 , up from EUR 54.9 mn in the corresponding period in 2009 .",2,train,49
+351,The front surfaces of these valve plates are directed towards each other .,1,train,626
+352,- Net sales for the period are expected to fall well below that of last year and the result after non-recurring items is expected to be in the red .,0,train,392
+353,The company reported net sales of 302 mln euro $ 441.6 mln and an operating margin of 16 pct in 2006 .,1,train,303
+354,"Finnish Sampo-Rosenlew manufactures approximately seven forest machines monthly , and about half of machines are exported .",1,train,732
+355,"The copying , republication or redistribution of AFX News Content , inculding by framing or similar means , is expressly prohibited without the prior written consent of AFX News .",1,train,195
+356,"Finnish power supply solutions and systems provider Efore Oyj said its net loss widened to 3.2 mln euro $ 4.2 mln for the first quarter of fiscal 2006-2007 ending October 31 , 2007 from 900,000 euro $ 1.2 mln for the same period of fiscal 2005-06 .",0,test,39
+357,Ponsse will divide its sales and maintenance service network into six geographical areas .,1,train,345
+358,"ADP News - Feb 25 , 2009 - Finnish printed circuit board PCB maker Aspocomp Group Oyj HEL : ACG1V said today it swung to a net profit of EUR 300,000 USD 385,000 for 2008 versus a net loss of EUR 65.3 million",2,train,124
+359,"In 2007 , the Group 's net sales stood at EUR 42 million and it had about 1,445 employees .",1,train,394
+360,Kauko-Telko 's centralized administration will be dissolved and appropriate parts of it will be transferred to operating activities and Group administration by the end of the year .,1,train,79
+361,at 9:00 EET Alma Media 's Annual Report for 2009 is scheduled to be published in calendar week 9 .,1,train,758
+362,"POYRY PLCCompany Announcement 10 December 2010 at 4.10 p.m. Pursuant to Poyry PLC 's stock option program 2004 , 63 792 new shares of the company have been subscribed since 27 October 2010 with stock options 2004B .",1,test,81
+363,"The Group 's turnover in 2006 was EUR 39.2 million , and operating profit was EUR 3.9 million .",1,train,690
+364,"The equipment Ixonos acquires with this deal includes mechanical engineering hardware ; an RF and antenna measurement laboratory ; facilities for the measurement of audio , cameras and displays ; as well as devices and robot units for the testing of mobile devices .",1,train,59
+365,The new location is n't the only change Wellmont has in store for its air transport service .,1,validation,29
+366,"RAPALA TOURNAMENT FISHING : With all the major titles already out for the holidays , bargain-priced games such as Rapala aim for a smaller audience .",1,test,26
+367,"In July-September 2008 , YIT 's net sales increased to EUR 970.8 mn , compared to EUR 906.8 mn in the corresponding period in 2007 .",2,train,678
+368,"Unit prices for straddle carriers vary between EUR700 ,000 and EUR900 ,000 , the company added .",1,train,48
+369,The Oulu plant employs approximately 120 people .,1,train,448
+370,"Pretax loss totalled EUR 49.9 mn , compared to a loss of EUR 15.4 mn in the corresponding period in 2008 .",0,train,514
+371,"Earnings per share ( EPS ) in the first half of 2007 amounted to EUR0 .29 , down from EUR0 .40 year ago .",0,test,85
+372,"Janis Arbidans , CEO of YIT Celtnieciba , said the company was focusing on housing and real estate development market .",1,train,227
+373,The company expects its net sales in 2008 to increase 5-10 % from 2007 .,2,validation,159
+374,"CHS Expo Freight is a major Finnish fair , exhibition and culture logistics company that provides logistics services to various events by land , air and sea .",1,train,615
+375,Finnish Stockmann Group 's mail order unit Hobby Hall has launched a trial marketing campaign in Russia .,1,train,710
+376,Another noticeable thing is that the search for Tata and Airtel brands was mostly related to ` broadband connections ' .,1,test,31
+377,GyPSii service supports ten different languages including Korean and Russian .,1,validation,140
+378,And that 's exactly what happened on a recent weekday when an East Haven baker was brought in to remind residents about the Easter tradition of making wheat and rice pies .,1,train,652
+379,"FinancialWire ( tm ) , in cooperation with the Investrend Broadcast Syndicate , also provides complete , daily conference call and webcast schedules as a service to shareholders and investors via the FirstAlert ( tm ) Networks oeFirstAlert ( tm ) Daily .",1,validation,69
+380,Net sales fell by 5 % from the previous accounting period .,0,train,598
+381,"Its annual capacity is some 10,000 MW .",1,train,197
+382,Operating profit for 2009 lower than outlook published earlier .,0,test,53
+383,"Exports of goods fell by 59 % , and imports by 16.7 % .",0,train,640
+384,Metso 's delivery will include a complete coated board line with related air systems and two winders .,1,train,654
+385,Registration is required .,1,validation,92
+386,"When dialing in , the participants should quote 877417 as conference ID .",1,train,318
+387,"Of these shares 29,659,239 are held by the Company or its group companies and the number of outstanding shares and voting rights attached to the shares thus amounts to 322,705,218 .",1,train,335
+388,The name of the newspaper publishing and printing division Sanoma will be changed to Sanoma News .,1,train,484
+389,"The company 's profit totaled Ls 578,100 in H1 2007 , down 30.9 % year-on-year .",0,validation,152
+390,"The Web-Marela application handles invitations to quote , quote comparisons , agreements , purchases , invoice inspections , inventory management , and deliveries .",1,test,155
+391,Net interest income increased by 4.5 % to EUR 31.4 mn from EUR 30.0 mn in 2004 .,2,train,356
+392,Operating profit for continuing operations fell to EUR 48.3 mn from EUR 72.4 mn in the first half of 2007 .,0,train,545
+393,The contract is for next year .,1,train,442
+394,"Destia Oy is a Finnish infrastructure and construction service company building , maintaining and designing traffic routes , industrial and traffic environments , but also complete living environments .",1,train,150
+395,"The mall will be financed on a parity basis by Pearl Plaza LLC , the joint venture company established by the Chinese investor Shanghai Industrial Investment Holdings Co Ltd , and SRV Group .",1,train,486
+396,"Following the issue , the new shares will constitute 10 percent of the firm 's capital .",1,train,112
+397,"The company 's net profit rose 11.4 % on the year to 82.2 million euros in 2005 on sales of 686.5 million euros , 13.8 % up on the year , the company said earlier .",2,train,52
+398,The financial details of the acquisition were not disclosed .,1,test,56
+399,"Net interest income totaled EUR 15.9 mn , compared to EUR 15.6 mn a year earlier .",2,train,580
+400,The value of the order is USD 2.2 mn .,1,train,633
+401,Net sales dropped by 6 % year-on-year to EUR 11.9 million .,0,train,290
+402,"Through the Nordic Exchange , OMX offers access to approximately 80 percent of the Nordic and Baltic securities market .",1,train,730
+403,"Net cash from operating activities was a negative EUR 0.3 mn , compared to EUR 30.9 mn in 2009 .",0,test,127
+404,"The selling consortium includes funds managed by OKO Bank 's venture capital unit , Bio Fund Management and Finnish Industry Investment , a government-owned investment group .",1,train,416
+405,He confirmed his view on July 6 .,1,train,543
+406,The bridge will be 1.2 km long and is located between Anasmotet by the road E20 and the new traffic junction in Marieholm by the road E45 .,1,test,160
+407,"Clothing retail chain Sepp+ñl+ñ 's sales increased by 8 % to EUR 155.2 mn , and operating profit rose to EUR 31.1 mn from EUR 17.1 mn in 2004 .",2,train,54
+408,Earnings per share ( EPS ) in 2005 decreased to EUR1 .87 from EUR1 .89 in 2003 .,0,validation,119
+409,"In July-September 2009 , Konecranes ' sales decreased to EUR 368.7 mn from EUR 520.4 mn in July-September 2008 .",0,validation,109
+410,The company 's model is based on developer contracting construction projects and customer focused project management .,1,train,347
+411,Operating profit of the Asian plants grew markedly .,2,validation,122
+412,"Revenue grew by 2 percent to  x20ac 580 million $ 743 million , from  x20ac 569 million .",2,train,172
+413,"Capacity of the facility made by Finland 's Vaahto Group is 86,000 tons of light coated paper .",1,train,638
+414,The transaction is expected to be completed next spring .,1,train,70
+415,Sales increased due to growing market rates and increased operations .,2,train,30
+416,Ahlstrom 's share is quoted on the NASDAQ OMX Helsinki .,1,test,67
+417,"Last July , the group said it intended to relocate warehouse and office space in Loudeac and Saint Marcel to Morvillars , in the east of France , where it already operates a hook manufacturing and distribution unit .",1,train,609
+418,The total investment of the project will be approximately EUR 36m .,1,train,362
+419,The company 's share is listed in the Mid Cap segment of the NASDAQ OMX Helsinki .,1,test,38
+420,Operating profit improved to EUR 20.3 mn from EUR 11.4 mn .,2,train,310
+421,"The e-commerce site and flagship will be managed by Marimekko North America Retail LLC , a subsidiary established in the U.S. last year .",1,train,248
+422,` Very recommendable ' is the Nokian Z G2 according to the ` ADAC judgement ' in the latest summer tyre test of the German automobile association ADAC .,2,train,718
+423,The identity of the buyer is not yet known .,1,train,721
+424,"The Hayward , Calif.-based target designs active , casual and dress footwear , as well as boots and sandals .",1,validation,77
+425,"Cencorp would focus on the development , manufacture and marketing of standard products for production automation .",1,test,1
+426,"Previously , EB delivered a custom solution for LG Electronics and now is making it commercially available for other mobile terminal vendors as well as to wireless operators .",2,validation,57
+427,The company has 120 employees and annual sales of approximately EUR16m .,1,train,322
+428,BioTie North-American licensing partner Somaxon Pharmaceuticals started a phase II-III clinical study in patients suffering from pathological gambling and a pilot phase II study in nicotine addiction smoking cessation .,1,train,160
+429,The solution will be installed in the USA to support the North American operations of the customer .,1,train,623
+430,"2009 3 February 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR46m in the fourth quarter of 2009 from a year-earlier profit of EUR45m .",0,train,735
+431,The sellers were the founders of the company .,1,validation,115
+432,Cargotec will also move Hallberg-Ivarsson 's service and installation business under the same roof with its service center for Kalmar and MacGregor solutions in Gothenburg .,1,train,743
+433,"After the split , the company would have 26,885,540 Series A shares and 9,540,000 Series K shares .",1,train,559
+434,"Prior to the transaction , whose financial terms have not been disclosed , Alma Media owned 40 % of Kotikokki net .",1,train,619
+435,Payment of shares shall be effected on subscription .,1,train,711
+436,Stichting Pensioenfonds ABP : 4 118 122 shares representing 5.19 % of the share capital and voting rights .,1,train,307
+437,Uponor improved its performance in spite of the decrease in residential construction in the US .,2,train,174
+438,"Finnish flexible packaging manufacturer Suominen Corporation reports net sales of EUR 54.5 mn in the first quarter of 2008 , compared with EUR 54.3 mn a year earlier .",2,train,569
+439,"Operating profit for the nine-month period increased from EUR13 .6 m , while net sales increased from EUR394 .7 m , as compared to the corresponding period in 2005 .",2,validation,168
+440,Yvonne Jones is owner of Chameleon Interiors .,1,validation,95
+441,"The Network Test Business is part of Elektrobit 's Test and Automation Business Segment and employs 39 people in Finland and 22 people abroad , mainly in the US and Asia .",1,train,136
+442,"In 2007 Talentum will disclose three Interim Reports - Q1 ( January - March ) on Friday , 27 April , 2007 - Q2 ( April - June ) on Friday , 20 July , 2007 - Q3 ( July - September ) on Friday , 26 October , 2007 .",1,train,440
+443,"CapMan has four investment areas ( CapMan Buyout , CapMan Technology , CapMan Life Science and CapMan Real Estate ) , and each of them has a dedicated team .",1,train,363
+444,Finnish forest machinery manufacturer Ponsse 's net sales grew to EUR 51.3 mn in the first quarter of 2010 from EUR 37.5 mn in the corresponding period in 2009 .,2,train,162
+445,"Raute reported a loss per share of EUR0 .86 for the first half of 2009 , against EPS of EUR0 .74 in the corresponding period of 2008 .",0,validation,104
+446,"Finnish Kemira Group 's CEO , Lasse Kurkilahti , says the Group 's structural reorganisation will continue for at least a year .",1,test,5
+447,Profit after taxes totaled EUR 12.1 mn .,1,validation,126
+448,Vacon 's cash flow from operations grew to EUR 37.1 mn from EUR 21.9 mn a year ago .,2,train,374
+449,The deal is subject to approval by the Norwegian competition authorities .,1,train,443
+450,"EQT has completed its exit from Salcomp , a Finnish company that makes mobile phone chargers , by selling its remaining stake to Swedish investment group Nordstjernan for about ( EURO ) 35 million ( $ 47 million ) .",1,train,777
+451,"The scheme for TeliaSonera and Altimo is practically identical , except that it involves the merger of their stakes in VimpelCom and Kyivstar .",1,validation,48
+452,Finnish department store chain Stockmann Oyj Abp net profit rose to 39.8 mln euro ( $ 56.8 mln ) for the first nine months of 2007 from 37.4 mln euro ( $ 53.4 mln ) for the same period of 2006 .,2,train,747
+453,"Under the deal , Know IT will pay SEK90m ( USD12 .8 m-EUR8 .6 m ) in cash and stock .",1,train,438
+454,"Mercator will use the software for its logistic , retail and wholesale operations in Slovenia and its other markets in southeastern Europe .",1,validation,112
+455,Operating profit improved by 39.9 % to EUR 18.0 mn from EUR12 .8 mn .,2,train,247
+456,A meeting of Glisten shareholders to vote on the bid will be held on 12 March .,1,train,149
+457,"The mill will have capacity to produce 500,000 tonnes of pulp per year .",1,test,37
+458,"Rautalinko was resposnible also for Mobility Services , and his job in this division will be continued by Marek Hintze .",1,train,178
+459,The new chain has 700 discount stores and 250 supermarkets .,1,train,275
+460,"Revenue was slightly down , at  x20ac 495 million $ 634 million , compared to  x20ac 497 million a year earlier .",0,train,238
+461,The company turned to earnings per share ( EPS ) of EUR 0.03 versus loss per share of EUR 0.01 .,2,train,739
+462,Circulation revenue has increased by 5 % in Finland and 4 % in Sweden in 2008 .,2,train,515
+463,"Both operating profit and net sales for the 12-month period increased , respectively from EUR21 .5 m and EUR196 .1 m , as compared to 2005 .",2,train,662
+464,"Componenta has production lines for similar-sized products at Karkkila in Finland , at Weert in the Netherlands and at Orhangazi in Turkey , and these had a combined output of approximately 100,000 tonnes and net sales of EUR 135 million in 2007 .",1,train,260
+465,"According to preliminary data from Slovakia 's Statistics Office , goods worth E36 .4 million were imported from Finland between January and October 2010 , making up 0.1 percent of Slovakia 's total imports .",1,train,81
+466,"Finnish lifting equipment maker Kone Oyj said on October 4 , 2007 it won an order worth 15 mln euro $ 21.2 mln to deliver a total of 53 custom designed elevators to Norwegian shipbuilder Aker Yards ASA .",2,train,20
+467,`` Our aim is to understand different traffic patterns based on the use of each building .,1,train,190
+468,"The Company operates through four principal divisions : Consumer Packaging ; Office Papers ; Speciality Papers , as well as Market Pulp and Energy .",1,train,415
+469,"Finnish Bank of +àland reports operating profit of EUR 2.2 mn in the first quarter of 2010 , down from EUR 6.3 mn in the corresponding period in 2009 .",0,validation,145
+470,Finnish KCI Konecranes has raised its net sales growth estimate for 2006 from over 25 % to over 35 % .,2,train,67
+471,"Therefore , the company 's 2005 result will remain weaker than that of 2004 .",0,train,186
+472,"Budapest , August 10 MTI - Finnish electronics maker Elcoteq will lay off 700 workers at its plants in Pecs S Hungary at the end of September because of falling orders , communications director for Elcoteq 's local unit , Zoltan Krippl told MTI on Monday .",0,train,597
+473,Finnish retail software developer Aldata Solution Oyj reported a net loss of 11.7 mln euro $ 17.2 mln for 2007 versus a net profit of 2.5 mln euro $ 3.7 mln for 2006 .,0,train,669
+474,The arrangements do not apply to the group 's units outside Finland .,1,train,25
+475,The stock rose for a second day on Wednesday bringing its two-day rise to GBX12 .0 or 2.0 % .,2,train,751
+476,The Insolvency Act regulates the amount of debt that borrowers are permitted to write off .,1,train,44
+477,Image data produced by the browser at the phone server is converted into a bitmapped image that is sent to the handset for display . '',1,train,4
+478,"In January-September 2009 , the Group 's net interest income increased to EUR 112.4 mn from EUR 74.3 mn in January-September 2008 .",2,train,256
+479,"In addition to its stake in MegaFon , Telecominvest currently owns 100 % of shares in Web Plus and St. Petersburg Payphones , 51 % in telecom equipment producer Peter-Servis and a number of other minor assets .",1,train,146
+480,"These financing arrangements will enable the company to ensure , in line with its treasury policy , that it has sufficient financial instruments at its disposal for its potential capital requirements .",2,train,189
+481,A merger between UPM and Finnish-Swedish Stora Enso is not likely either .,1,train,56
+482,The net sales decreased to EUR 49.8 million from EUR 59.9 million .,0,train,184
+483,"Satama 's net profit for the third quarter of 2007 rose to 275,000 euro ( $ 395,000 ) from 270,000 euro ( $ 388,000 ) for the same period of 2006 .",2,train,252
+484,"It is being developed by Symbian , the software licensing consortium led by Nokia .",1,validation,121
+485,The estimated annual value of the frame agreement is about EUR 50mn .,1,train,536
+486,The divested activities had net sales of EUR 145.1 million in 2009 and an operating profit of EUR 8.9 million .,1,train,738
+487,Scanfil issued a profit warning on 10 April 2006 .,0,train,762
+488,"Established in 1987 , the SRV Group is a private Finnish construction concern with operations in Finland , the Baltic countries and Russia .",1,train,506
+489,LONDON MarketWatch -- Nokia nok said it 's won a five-year services contract to run Hutchison Essar 's network operations in nine locations in India .,2,train,259
+490,"Both operating profit and net sales for the 12-month period increased , respectively from EUR20 .8 m and EUR177 .7 m , as compared to the financial year 2004 .",2,train,744
+491,Outotec 's net profit for the second quarter of 2007 jumped to 16.8 mln euro ( $ 23.1 mln ) from 4.6 mln euro ( $ 6.3 mln ) a year ago .,2,train,144
+492,"N +1 Group will pay EUR16 .5 m of the transaction price upon closing , and the remaining sum in 2012 .",1,train,388
+493,"Motorola accounted for 11.5 percent of the South Korean handset market as of the end of April , Samsung held 55 percent and LG Electronics 19 percent , according to Korea-based ATLAS Research Group .",1,validation,131
+494,"Elcoteq Dongguan was established in 1999 in the Nancheng District of Dongguan , China and is one of Elcoteq s four volume manufacturing plants in the Asia-Pacific region .",1,train,292
+495,Stockmann was established in 1862 in Finland and it became the first foreign company to enter Russia 's retail trade market in 1989 .,1,train,562
+496,"( ADP News ) - Feb 4 , 2009 - Finnish broadband data communication systems and solutions company Teleste Oyj ( HEL : TLT1V ) said today its net profit decreased to EUR 5.5 million ( USD 7.2 m ) for 2008 from EUR 9.4 million for 200",0,train,471
+497,"Kemira 's R&D organization comprises approximately 750 people , the company said .",1,validation,158
+498,"Finnish electronics contract manufacturer Scanfil reports net sales of EUR 241.2 mn in 2006 , down from EUR 321.6 mn in 2005 .",0,train,78
+499,"Los Angeles-based Pacific Office Properties Trust acquires , owns , and operates office properties in the western U.S. , focusing initially on the markets of Honolulu , San Diego , Los Angeles , and Phoenix .",1,train,685
+500,"In the second quarter of 2010 , Raute 's net loss narrowed to EUR 123,000 from EUR 1.5 million in the same period of 2009 .",2,train,22
+501,"in Q1 '10 19 April 2010 - Finnish forest machinery and equipment maker Ponsse Oyj HEL : PON1V said today that it expects to swing to a net profit of some EUR6 .3 m in the first quarter of 2010 , from an EUR9 .6 m loss a year earlier .",2,train,286
+502,"Operating profit , excluding non-recurring items , totalled EUR 2.2 mn , down from EUR 2.7 mn in the corresponding period in 2008 .",0,test,86
+503,"Okmetic closed its plant in Espoo in early 2004 , and all production lines from the site were moved to Okmetic 's plants in Vantaa , Finland and Texas , USA .",1,train,199
+504,"The market value of one crane is some USD6m , reported the Finnish news agency STT .",1,train,589
+505,The bank VTB24 provides mortgage loans to buy apartments in the complex at 11-13 % per annum in rubles .,1,train,196
+506,"The group 's operating loss was EUR 0.8 mn , down from a profit of EUR 2.5 mn in 2004 .",0,test,152
+507,Rautaruukki said construction group YIT has awarded it a 2.5 mln eur contract to supply the steel structures for a new bridge spanning the Kemijoki river in Northern Finland .,2,train,83
+508,"After the split , the number of K shares will be 9 540 000 and the number of A shares 26 885 540 .",1,test,148
+509,The company will be part of Teleste 's Video and Broadband Solutions business area .,1,train,240
+510,"International sales rose by 59.8 % to EUR 1,244.4 mn .",2,train,461
+511,"Incap , headquartered in Oulu , Finland , is a electronics contract manufacturer with some 750 employees in Finland , Estonia and India .",1,train,788
+512,"Profit per share was EUR 1.03 , up from EUR 0.87 .",2,test,35
+513,Lieksaare Oy has earlier been regarded under the control of Saarelainen Oy and the individual shareholders under the shareholder agreement .,1,train,47
+514,The plant is expected to enter commercial operation by mid-2009 .,1,train,231
+515,The customer is local company Etera Mutual Pension Insurance Co and the principal tenant of the unit will be media company Alma Media Corp HEL : ALN1V .,1,train,332
+516,The value of the order is EUR 4mn .,1,train,336
+517,The CVs of the proposed members are available for viewing from 12 March 2008 onwards on the Internet at www.sampo.com/ir .,1,validation,37
+518,"Mika Stahlberg , VP F-Secure Labs , said , `` We are excited and proud that F-Secure has been recognized by AV-Comparatives as the Product of the Year .",2,train,714
+519,"Last year , 8.3 million passengers flew the airline , down 4 percent from 2007 .",0,train,746
+520,"Both operating profit and turnover for the six-month period increased , respectively , from EUR17 .6 m and EUR1149 .9 m , as compared to the corresponding period in 2007 .",2,test,11
+521,"L+ñnnen Tehtaat 's Food Division was reorganised into two strategic business units , Apetit Frozen Foods and Jams , and Apetit Fish .",1,train,780
+522,The final outcome of the rights offering is to be reported around 23 October 2009 .,1,validation,21
+523,It also turned to earnings per share ( EPS ) of EUR 0.08 versus loss per share of EUR 0.04 .,2,train,294
+524,Also the development of online businesses will continue .,1,train,538
+525,"The parties have agreed not to disclose the price of the deal , the group said in a press release .",1,test,76
+526,Finnish Bank of +àland reports its operating profit rose to EUR 21.3 mn in the second quarter of 2009 from EUR 6.1 mn in the corresponding period in 2008 .,2,test,113
+527,The acquisition is expected to take place by the end of August 2007 .,1,train,366
+528,"Cramo , headquartered in Vantaa , Finland , rents construction machinery and equipment , as well as rents and sells modular space .",1,train,23
+529,SRV lowered its net sales estimate for the whole of 2008 due to uncertainties in housing sales .,0,validation,22
+530,Subject-matter of the invention furthermore is the use of the cyclone for separating partly molten particles . '',1,train,237
+531,"According to business media reports , Usmanov planned to transfer his MegaFon stake to the state-controlled Svyazinvest , in exchange for a stake in the merged RosTelecom .",1,validation,107
+532,"The decision reflects the underutilisation of the line , which produces nonwovens used in medical and wipes applications as well as for the automotive industry .",1,train,145
+533,"The company generates net sales of about 600 mln euro $ 775.5 mln annually and employs 6,000 .",1,validation,24
+534,"According to CapMan Plc 's Corporate Governance , the majority of the committees ' members shall be independent of the Company .",1,test,147
+535,Raute said it has won an order worth around 15 mln eur to supply several plywood production lines to mills operated by Russian wood products company Sveza Group .,2,train,577
+536,M-real 's sales are expected to have increased by 4 % year-on-year to EUR609m in the second quarter of 2010 .,2,validation,78
+537,"F-Secure , a developer of security solutions as a service through Internet Service Providers and mobile operators , announced results from its annual Online Wellbeing Survey .",1,train,497
+538,These measures are expected to produce annual cost savings of EUR 1.5 million starting in 2007 .,2,train,38
+539,No planned closing date was provided .,1,train,417
+540,The investment will be worth approximately EUR 100mn .,1,train,110
+541,"Under the transaction agreement , Metsaliitto will purchase 24.7 % of Metsa-Botnia 's shares from UPM and 3 % from M-real .",1,train,625
+542,Finnish investment group Norvestia Oyj said its net profit fell to 23.5 mln euro $ 30.6 mln in 2006 from 33.5 mln euro $ 43.6 mln in 2005 .,0,train,41
+543,"EQ Bank forecasts Olvi 's net sales at EUR 67mn in the second quarter of 2009 , and operating profit at EUR 6.4 mn .",1,train,457
+544,"The maximum obligated total trades per day is ISK 400,000,000 market value .",1,validation,114
+545,The bank sees a potential for Getinge share to rise .,2,test,167
+546,Mr Skogster currently serves as the manager responsible for ABB Oy 's system modules for low voltage drives .,1,train,510
+547,The growth of net sales has continued favourably in the Middle East and Africaand in Asia Pacific .,2,train,542
+548,"On preliminary estimate , the hotel will operate under the brand Novotel .",1,train,222
+549,"3 February 2011 - Finnish broadband data communication systems provider Teleste Oyj HEL : TLT1V said yesterday its net profit rocketed to EUR4 .8 m in 2010 from EUR416 ,000 in 2009 and it lifted its dividend proposal .",2,train,778
+550,"Net sales of Kyro 's main business area , Glaston Technologies , a manufacturer of glass processing machines , decreased to EUR 161.5 mn from EUR 164.1 mn in January-September 2005 .",0,train,395
+551,"The business is organised , as of February 1 , 2011 , in a way that production of design services is combined into one entity , Etteplan Operations .",1,train,35
+552,"The fair value of the property portfolio doubled as a result of the Kapiteeli acquisition and totalled EUR 2,686.2 1,259.7 million .",2,train,509
+553,"The Filter Tips cover the volume range from 0.1-1200 -Ál including new sizes for 10 , 20 , 100-120 , 200 , 300 , 1000 and 1200 -Ál volume capacities .",1,validation,80
+554,Rapala aims to move the distribution unit Ragot from Loudeac in Bretagne and the distribution unit Waterqueen and the fishing line supplier Tortue from Saint Marcel in Central France to Morvillars .,1,test,48
+555,"Operating profit decreased to nearly EUR 1.7 mn , however .",0,train,521
+556,"In the third quarter of 2010 , net sales increased by 5.2 % to EUR 205.5 mn , and operating profit by 34.9 % to EUR 23.5 mn .",2,test,125
+557,"Sales in Finland decreased by 10.5 % in January , while sales outside Finland dropped by 17 % .",0,train,622
+558,"In the sinter plant , limestone and coke breeze are mixed with the iron ore concentrate and sintered into lump form or sinter for use in the blast furnaces as a raw material for iron-making .",1,train,682
+559,"Water Treatment Products In Australia Today , Global Research & Data Services is going to publish a market analysis about the market for chemical water treatment products in Australia .",1,train,84
+560,The expansion is to be finalized in the autumn of 2009 .,1,train,749
+561,Stora Enso will receive a 19.9 pct equity interest in the combined company .,1,train,774
+562,Okmetic revised its 2010 financial outlook based on its order book .,1,test,103
+563,"The company will disclose further details , including the anticipated transaction timetable and the name of the new investor , within one week .",1,train,266
+564,15 December 2010 - Finnish-German telecoms equipment maker Nokia Siemens Networks said today it won a contract to upgrade the radio network of home-based telecommunications company Elisa Oyj HEL : ELI1V .,2,train,19
+565,Commission income fell to EUR 4.6 mn from EUR 5.1 mn in the corresponding period in 2007 .,0,test,10
+566,"Ahlstrom Corporation STOCK EXCHANGE ANNOUNCEMENT 23.4.2007 Ahlstrom Corporation will publish its first quarter financial results 2007 on Friday , April 27 , 2007 approximately at 8.30 a.m. Finnish time .",1,train,535
+567,"Net sales of Finnish Sanoma Learning & Literature , of Finnish media group Sanoma , decreased by 3.6 % in January-June 2009 totalling EUR 162.8 mn , down from EUR 168.8 mn in the corresponding period in 2008 .",0,train,659
+568,This corrensponds to 4.628 percent of Okmetic 's share capital and voting rights .,1,train,656
+569,Viking Line manages well with its current ferries .,2,test,23
+570,"Typically , the transmission power level can be decreased when the interference noise is above a predefined value .",1,train,752
+571,"The biggest sellers in the chain 's supermarkets in Finland are organic Pirkka tomatoes , carrots , eggs , and meat products .",1,train,282
+572,"At the request of Finnish media company Alma Media 's newspapers , research manager Jari Kaivo-oja at the Finland Futures Research Centre at the Turku School of Economics has drawn up a future scenario for Finland 's national economy by using a model developed by the University of Denver .",1,train,584
+573,"The operations to be sold include manufacturing units in Finland , France , Poland and Turkey , as well as sales units in Germany and Lithuania .",1,train,413
+574,A survey conducted by Taloustutkimus for Sampo Life shows that companies are badly prepared to losing key staff members .,0,train,129
+575,"German Commerzbank AG 's Hamburg Branch and US JP Morgan ( NYSE : JPM ) participated as arrangers , and Dutch ING ( AMS : INGA ) as co-arranger .",1,validation,70
+576,"The restructuring creates a more efficient organization with increased operational focus and stable profitability , and leads to more efficient production , said Bo Annvik , head of Specialty Stainless .",2,train,65
+577,"In addition , the company is considering the start of production in Russia .",1,validation,2
+578,"CapMan Plc Press Release 31 March 2008 Jukka Ruuska , President of the OMX Nordic Exchanges and the Stockholm Stock Exchange , will transfer to CapMan effective no later than September 2008 .",1,validation,64
+579,"The fourth quarter saw Rapala swing back to a pretax profit of 1.5 mln eur from a year earlier loss of 1.2 mln on the back of a 30 pct uplift in sales to 44.8 mln eur , and a stronger performance in North America .",2,train,182
+580,"According to Finnair Technical Services , the measure is above all due to the employment situation .",1,train,734
+581,"561,470 new shares under 2003 option rights plan Packaging company Huhtamaki Oyj reported on Monday that a total of 561,470 new shares of the company have been issued based on share subscriptions under its 2003 option rights plan .",1,validation,156
+582,Orion 's net profit for the third quarter of 2007 decreased to 36.5 mln euro ( $ 52.1 mln ) from 40.3 mln euro ( $ 57.5 mln ) a year earlier .,0,train,608
+583,The phones are targeted at first time users in growth markets .,1,train,460
+584,"The Helsinki-based company , which also owns the Salomon , Atomic and Suunto brands , said net profit rose 15 percent in the three months through Dec. 31 to (  x20ac ) 47 million ( $ 61US million ) , from (  x20ac ) 40.8 million a year earlier .",2,train,517
+585,"Its customers include local companies Slo Oy , Kiilto Oy , Toptronics Oy , Normark Suomi Oy , Pellonpaja Oy and Mansner Oy .",1,train,489
+586,"External net sales from the printing business fell by 43.7 % , partly due to the termination of the printing contract between Ilkka-Yhtyma 's printing house I-print Oy and sector player HSS Media AB in December 2009 and the fall in printing prices .",0,train,119
+587,"However , the company saw its net profit for the third quarter down to EUR 1.4 million from EUR 1.5 million for the corresponding period of 2009 .",0,train,526
+588,Operating profit rose to EUR 26.7 mn from EUR 14.9 mn in the corresponding period in 2006 .,2,train,13
+589,10 February 2011 - Finnish media company Sanoma Oyj HEL : SAA1V said yesterday its 2010 net profit almost tripled to EUR297 .3 m from EUR107 .1 m for 2009 and announced a proposal for a raised payout .,2,validation,96
+590,Related links : Flexiblebaseloadoperation TheWartsila32generating set Gasconversions This is the shorter of two versions of this press release .,1,train,754
+591,"Tecnotree 's convergent charging solution includes functionality for prepaid and post-paid billing , charging and rating of voice calls , video calls and raw data traffic for both mobile and fixed networks .",1,train,565
+592,Net sales of Finnish food industry company L+ñnnen Tehtaat 's continuing operations increased by 13 % in 2008 to EUR 349.1 mn from EUR 309.6 mn in 2007 .,2,validation,14
+593,"Profitability ( EBIT % ) was 13.6 % , compared to 14.3 % in Q2 2009 .",0,train,291
+594,"The other seats would go to Edgar Edmonds , an American with experience of the clothing and retail industry , and Christian Fischer , an Austrian with experience in the winter sports goods business .",1,train,192
+595,"In the Czech Republic , the smaller profiling unit at Ostrava will be closed and the machinery will be gradually relocated to Ruukki 's bigger plants in Hungary , Poland and Romania by the end of the first quarter of 2009 .",1,train,343
+596,Quality chargers under CHARGZ brand are sold in selected retail stores and other sales locations world-wide .,1,train,358
+597,"Simultaneously , his responsibility area is extended from legal affairs to cover also mergers and acquisitions .",1,validation,82
+598,"`` This vessel order will help Aspo secure the long-term competitiveness of its fleet , both in terms of technology and pricing .",2,train,103
+599,Turnover rose to EUR21m from EUR17m .,2,train,455
+600,"Upon establishment , the plan is directed to approximately 20 persons .",1,test,19
+601,"4 February 2011 - Finnish broadband data communication systems provider Teleste Oyj HEL : TLT1V said Wednesday its net profit rocketed to EUR4 .8 m in 2010 from EUR416 ,000 in 2009 and it lifted its dividend proposal .",2,validation,105
+602,Cramo slipped to a pretax loss of EUR 6.7 million from a pretax profit of EUR 58.9 million .,0,train,43
+603,"The sale , which will result in a gain of some EUR 60 million in the second quarter of 2010 for Oriola-KD , supports the Finnish company 's strategy to focus on pharmaceutical wholesale and retail operations .",2,train,737
+604,"a January 11 , 2010 EPHC board of directors has approved an increase in the quarterly dividend from $ 0.03 to $ 0.05 per share .",2,train,563
+605,This corresponds to 6.81 percent of Okmetic 's share capital and voting rights .,1,validation,160
+606,Finnish Vacon has signed significant deals with Norwegian Scandinavian Electric Systems ( SES ) on the supply of AC drives .,2,validation,99
+607,"Pre-tax loss totaled EUR 0.3 mn , compared to a loss of EUR 2.2 mn in the first quarter of 2005 .",2,train,672
+608,"20 October 2010 - Finnish environmental management company Lassila & Tikanoja Oyj HEL : LAT1V , or L&T , said Monday it expects its operating profit , excluding non-recurring items , for the whole 2010 to be slightly lower than in 2009 .",0,validation,136
+609,Combined net sales in 2006 were $ 27 million and EBITDA was $ 13.7 million .,1,train,411
+610,"Both operating profit and net sales for the 12-month period increased , respectively from EUR10 .5 m and EUR28 .8 m , as compared to the financial year 2004 .",2,train,473
+611,"Metsa-Botnia will finance the payment of dividends , the repayment of capital and the repurchase of its own shares with the funds deriving from its divestment of the Uruguay operations , and shares in Pohjolan Voima , and by utilising its existing financing facilities .",1,train,297
+612,"Den Bosch-based TomTom is Europe 's largest maker of automotive navigation devices , while Cayman Islands-based Garmin is larger in the U.S. and overall .",1,train,454
+613,"Elisa Corporation will disclose its financial statements for 2006 on Thursday , 8 February 2007 .",1,train,351
+614,Operating profit fell to EUR 15.1 mn from EUR 24.6 mn in 2006 .,0,validation,79
+615,Altogether 150 subjects with mildly elevated cholesterol levels participated in the four-month long intervention .,1,validation,19
+616,"Outotec said it won new orders worth 492.9 mln eur during the quarter , compared with 240.4 mln eur a year earlier .",2,train,547
+617,"Operating loss was EUR 179mn , compared to a loss of EUR 188mn in the second quarter of 2009 .",2,train,409
+618,This will bring cost savings of about EUR 3mn a year .,2,test,33
+619,"The market share of Volkswagen passenger cars in Finland was 10.1 percent , Audi had a market share of 3.1 percent and Seat 's share was 0.9 percent .",1,validation,135
+620,It 's not .,1,train,249
+621,"Currently it operates a fleet of eight carriers , as well as nine pushers and barges .",1,train,578
+622,The bond has a value of EUR150m and a maturity of 4 years .,1,train,164
+623,"The company 's plant in Russia will continue to make tyres for its near markets , while the plant in Nokia in Finland will manufacture tyres for other markets .",1,train,583
+624,The value of the orders is about EUR 25mn .,1,validation,46
+625,An EU law on the issue may be introduced around 2010 .,1,train,315
+626,"Seven-month sales of Ragutis , which is controlled by the Finnish brewery Olvi , declined by 11.2 percent , to 15.41 million liters , and the company held 9.89 percent of the market .",0,train,1
+627,"However , the brokers ' ratings on the stock differ .",1,train,666
+628,These moderate but significant changes resulted in a significant 24-32 % reduction in the estimated CVD risk .,2,train,715
+629,"The connectivity unit has more than 100 e-invoice customers , and the number of annual transactions stands at nearly one million .",1,validation,89
+630,They will be sunk to a depth of some 360-380 metres and fixed to the bottom mud by vacuum .,1,train,176
+631,"Cargo traffic fell 1 % year-on-year to 8,561 tonnes in September 2009 .",0,test,28
+632,"`` The number of collection errors fell considerably , and operations speeded up .",2,train,651
+633,Microsoft last week also issued the first patch for the Windows 7 operating system beta it had released days earlier .,1,validation,63
+634,The company also said that in Poland a profitability program has been launched at the Oborniki steel frame and sandwich panel plant .,2,train,687
+635,SCANIA Morgan Stanley lifted the share target on Swedish heavy-duty truck and bus maker Scania AB to 330 crowns ( $ 42.4 - 35.2 euro ) from 310 crowns ( $ 39.8 - 33.1 euro ) .,2,train,501
+636,The value of the three-year contract is estimated at EUR40m .,1,validation,93
+637,"The company can not give up palm oil altogether , however .",1,train,566
+638,BasWare Order Matching automatically matches purchase invoices with approved purchase orders .,1,train,8
+639,"Qualcomm estimated a first-quarter profit between 46 and 50 cents a share , excluding certain items , below the analyst estimate of 61 cents a share .",0,test,25
+640,"Operating profit totaled EUR 9.4 mn , down from EUR 11.7 mn in 2004 .",0,validation,139
+641,"HK Ruokatalo produces many turkey products , such as cold cuts .",1,validation,53
+642,"( ADP News ) - Dec 11 , 2008 - Finnish construction and engineering company Outotec Oyj ( OMX : OTE1V ) said today it won a EUR 28 million ( USD 36.8 m ) order to expand the phosphate concentrator in Siilinjarvi of Norwegian minera",2,train,324
+643,"The cost of the deal could range from 70 million to 90 million euros depending on the financial results of the two companies in 2008 , the statement says .",1,train,432
+644,"The Tecnomen Convergent Charging solution includes functionality for prepaid and post-paid billing , charging and rating of voice calls , video calls , raw data traffic and any type of content services in both mobile and fixed networks .",1,train,695
+645,"The contractor of the shopping center , China State Construction Engineering Corporation , has previously built e.g. airports , hotels and factories for large international customers in different parts of the world .",1,train,245
+646,The closing of such transaction took place today .,1,validation,74
+647,"Some of the most recent technology deliveries include refinery technology to Anrak Aluminium , an iron ore pelletizing plant to Tata Steel and iron ore sintering plants to Bhushan Steel .",1,train,405
+648,"Frost sold shares for $ 19 million at $ 6.06-7 .12 per share , compared with Friday 's high of $ 11.33 and low of $ 10.14 .",0,train,268
+649,Consolidated pretax profit decreased by 69.2 % to EUR 41.0 mn from EUR 133.1 mn in 2007 .,0,train,427
+650,Combining this deep domain expertise with our Application Service Management ASM and outsourcing service offerings has now proved to be a winning combination .,2,train,539
+651,"Cohen & Steers , Inc. : 5 534 530 shares representing 4.985 % of the share capital and voting rights .",1,train,243
+652,"Founded in 1985 , Quatrocon 's clientele consists of public sector builders , central trading companies and major construction firms .",1,train,773
+653,The company confirmed its estimate for lower revenue for the whole 2009 than the year-ago EUR93 .9 m as given in the interim report on 5 August 2009 .,0,train,776
+654,"Earnings per share ( EPS ) amounted to EUR1 .37 , down from EUR2 .30 .",0,train,425
+655,This includes a EUR 39.5 mn change in the fair value of investment properties .,1,test,143
+656,The EUR 0.7 million non-recurring expenses have been recorded for the third quarter .,1,validation,33
+657,"The company is owned by the State of Finland and the European Aeronautic Defense and Space Company EADS N.V. Tekla is an international software company that provides solutions for building and construction , energy distribution and municipalities .",1,validation,4
+658,"An  of the invention , released by the Patent Office , said : `` The chambers are pressurized .",1,train,111
+659,The company reported today an operating loss of EUR0 .1 m on net sales of EUR4 .5 m for the first quarter 2008 .,0,train,722
+660,Why not give your bedroom a cool makeover for summer .,1,train,692
+661,The deal will have no significant effect on the acquiring company 's equity ratio .,1,test,157
+662,"Both operating profit and net sales for the three-month period increased , respectively from EUR15 .1 m and EUR131 .5 m , as compared to the corresponding period in 2005 .",2,test,101
+663,"ISMS does not disclose its financial results , the daily said .",1,train,159
+664,Operating profit excluding non-recurring items increased by 27 % to EUR 81.9 mn from EUR 64.4 mn in the corresponding period in 2008 .,2,validation,44
+665,The previous offer was 3.4 % of voting rights and 12.3 % of capital .,1,validation,73
+666,The company also equipped the sculptural complex Rabochy i Kolkhoznitsa A Worker and a Collective Farmer in Moscow with snow melting system .,1,train,676
+667,Changes to the as-built models from the design were communicated to the subcontractors to accommodate them into the steel and GRC fabrication process .,1,train,100
+668,4 ) Complete name of the shareholder : Otto Henrik Bernhard Nyberg 5 ) Further information : The amount of shares now transferred corresponds to 5.68 % of the total number of shares in Aspo Plc. .,1,train,522
+669,No financial information was provided .,1,train,707
+670,"Apartments of YIT Home may be purchased in 5 regions of Russia , where YIT subsidiaries carry out their activities : Moscow and Moscow region , St. Petersburg , Ekaterinburg , Kazan and Rostov-on-Don .",1,train,519
+671,Net sales fell by 33 % from the third quarter of 2008 to EUR 130.5 mn .,0,train,352
+672,The exercise price of the option will be based on Safran Software Solutions ' license and maintenance sales as well as the result of the company .,1,train,386
+673,"Excluding non-recurring items , pre-tax profit surged 45 % to EUR80m .",2,train,683
+674,The agreement must be approved by the Russian competition authorities before it enters into force .,1,train,219
+675,"The total number of voting rights is 74,612,523 .",1,train,434
+676,The company 's board of directors has proposed a dividend of EUR0 .12 per share for 2006 .,1,validation,54
+677,"MegaFon 's subscriber base increased 16.1 % in 2009 to 50.5 million users as of December 31 , while its market share by the number of customers amounted to 24 % as of late 2009 , up from 23 % as of late 2008 , according to TeliaSonera estimates .",2,train,435
+678,28 October 2010 - Finnish wood products technology supplier Raute Oyj HEL : RUTAV said today it swung to a net profit of EUR3m for the first nine months of 2010 versus a net loss of EUR5 .2 m for the same period a year earlier .,2,train,381
+679,"The platen edges in contact with the band are provided with a seal having a protrusion directed towards the middle area of the platen , and means are provided to exert and maintain a pressure in the volume defined by the platen , the band and the seal . ''",1,train,494
+680,"Russian export duties will activate harvesting in Finland , and sales in Russia will increase also .",2,train,665
+681,Operating profit in the fourth quarter fell to EUR33m from EUR39m a year earlier .,0,validation,150
+682,"2010 16 July 2010 - Finnish steel maker Rautaruukki Oyj HEL : RTRKS , or Ruukki , said today it turned to a net profit of EUR20m in the second quarter of 2010 from a net loss of EUR94m in the corresponding period last year .",2,test,153
+683,"The chilled meat products category led the meat , fish and poultry market in Finland , accounting for a share of 31.4 % .",1,train,433
+684,Russia 's Video International Group holds a controlling stake in Russian Media Ventures .,1,train,90
+685,"Its product portfolio comprises harvesters , forwarders , harvester heads , as well as cranes and loaders .",1,train,29
+686,Okmetic Board of Directors has also decided on a new share ownership program directed to the company 's top management .,1,train,725
+687,Revenues at the same time grew 14 percent to 43 million euros .,2,train,9
+688,"The group posted net sales of 35.3 mln euro $ 46.5 mln and an operating profit of 760,000 euro $ 1.0 mln in 2005 .",1,train,316
+689,Last year 's net sales rose to EUR 68.3 million from EUR 62.2 million .,2,train,77
+690,`` Capital expenditure on energy efficiency has unfortunately fallen along with the decline in the economy .,0,validation,98
+691,HELSINKI AFX - KCI Konecranes said it has won an order for four hot metal ladle cranes from Indian steel producer Bhushan Steel and Strips Ltd. .,2,test,124
+692,"Shareholder 's full name and ID code : - Petri Ailus , born 15.9.1966 For further information , please contact Isto Hantila , CEO , tel. +358 9 591 8342 .",1,validation,40
+693,"Operating profit totalled EUR 9.6 mn , down from EUR 42.0 mn the year before .",0,train,552
+694,"The portfolio comprises of 118,000 m2 of leasable space with a vacancy rate of roughly 5 % , let to around 140 tenants of which two of the largest are the Swedish government and Ericsson .",1,test,129
+695,RL-Nordic is a part of Raiffeisen-Banking-Group Austria and is a subsidiary to Raiffeisen-Leasing GmbH in Austria .,1,train,120
+696,It also turned in earnings per share ( EPS ) of EUR 0.44 versus loss per share of EUR 2.26 .,2,train,364
+697,"In January-June 2010 , diluted loss per share stood at EUR0 .3 versus EUR0 .1 in the first half of 2009 .",0,validation,11
+698,"This location makes the mall a convenient place to shop for consumers from three large residential areas nearby : Jaroszowka , Wysockiego and Zgody .",2,train,398
+699,QPR ProcessGuide is available as a system solution with centralized storage and management of process content as well as a standalone desktop version ; QPR ProcessGuide Xpress .,1,train,631
+700,"The last quarter was the best quarter of 2009 in net sales , and the operating margin rose to 12.2 % .",2,train,173
+701,"L&T is operative in Finland , Sweden , Latvia , Russia and Norway .",1,validation,56
+702,"Section : Regional News - The demand in Finnair 's Asian traffic , measured in passenger kilometers , was up 34.9 % in August compare to last year .",2,train,508
+703,"Exel 's board of directors will propose a dividend of 0.2 euro $ 0.3 per share for 2006 at the annual general meeting on April 19 , 2007 .",1,train,370
+704,"Tampere Science Parks is a Finnish company that owns , leases and builds office properties and it specialises in facilities for technology-oriented businesses .",1,train,533
+705,"`` Method and System for Controlling a Hard Disk Drive Using a Multimediacard Physical Interface '' was invented by Marko Ahvenainen Ruutana , Finland .",1,train,403
+706,Shares will be acquired in accordance with section 5 of the rules of NASDAQ OMX Helsinki and other rules applicable to the acquisition of own shares .,1,train,437
+707,"Includes company and brand share data by category , as well as distribution channel data .",1,train,193
+708,"In the second quarter of 2010 , the group 's net profit rose to EUR3 .1 m from EUR2 .5 m in April-June 2009 .",2,train,226
+709,"At end-August , Sampo was Nordea 's biggest shareholder with a 20.6 % stake , followed by the state with 19.9 % .",1,train,350
+710,"Sales climbed 19.2 pct to 1.002 bln eur , surpassing the 953 mln eur consensus figure .",2,train,32
+711,"Theodosopoulos said Tellabs could be of value to Nokia Siemens or Nortel given its `` leading supply status '' with Verizon , along with high-growth products .",2,train,216
+712,"Tiimari 's registered share capital is 16,474,755 shares as per today .",1,train,115
+713,"For 24-hour news , try ICIS news www.icis.com Click `` trial '' , then ICIS news",1,test,7
+714,The plant is expected to start production in the first half of 2007 .,1,train,643
+715,"Operating loss totalled EUR 4.0 mn , compared to a profit of EUR 8.6 mn in the second quarter of 2008 .",0,test,144
+716,"The Liquid Handling segment offers laboratory equipment and accessories , including mechanical and electronic pipettes , and disposable tips used in the research institutions , universities , and hospitals , as well as in the pharmaceutical , food , and other industries under the Biohit brand .",1,train,16
+717,"Kesko 's car import and retailing business , VV-Auto , saw sales grow by 17.1 pct .",2,train,236
+718,Okmetic expects its net sales for the first half of 2009 to be less than in 2008 .,0,train,646
+719,"Operating profit totalled EUR 21.1 mn , up from EUR 18.6 mn in 2007 , representing 9.7 % of net sales .",2,train,661
+720,Operating profit rose to EUR 9.2 mn from EUR 6.8 mn in the corresponding period in 2007 .,2,train,650
+721,The order is included in Metso 's fourth quarter 2007 order backlog .,1,validation,43
+722,"In addition to verification of an identity and digital signatures , new state-approved Mobile ID enables to cast votes in elections as well .",1,train,5
+723,"Finland 's national carrier Finnair PLC carried a record 8.5 million passengers in 2005 , an increase of 4.5 percent on the previous year , the airline reported Tuesday .",2,train,157
+724,The group 's 12-month operating profit grew 31 percent to 337.8 million euros .,2,train,492
+725,"After non-recurring items of EUR 177mn , profit amounted to EUR 20mn .",1,train,590
+726,Swedbank 's shares have been hardest hit of the Swedish banks by the ongoing international financial crisis .,0,train,658
+727,Ruukki Group calculates that it has lost EUR 4mn in the failed project .,0,test,16
+728,Affecto has participated in the program for the development of the Norwegian pension system since 2007 .,1,validation,133
+729,The total amount of subscription prices was recorded in the fund for invested non-restricted equity .,1,train,568
+730,`` There is no room to modify the share component as we have already indicated . '',1,train,229
+731,"The operating loss amounted to EUR 0.8 mn , compared to a profit of EUR 3.9 mn a year earlier .",0,validation,84
+732,"The firm 's UK head office is in Rugby Road , Lutterworth .",1,train,760
+733,"Profit for the period totalled EUR 0.8 mn , down from EUR 1.1 mn in the corresponding period in 2008 .",0,train,280
+734,The passenger tunnel is expected to be put into operation in 2009 .,1,validation,142
+735,Finnish financial group Aktia 's operating profit for 2009 increased to EUR 47.0 mn from EUR 6.6 mn in 2008 .,2,train,114
+736,The adjustments concern staff in both the Specialty Papers and the Fiber Composites segments .,1,train,265
+737,"M-real , which is part of Finnish paper maker Metsaliitto Group , is due to release its second-quarter report at around 12:00 EET on 5 August 2010 .",1,train,585
+738,"Citigroup , Inc ( NYSE : C ) has announced that its Global Transaction Services ( GTS ) business has been awarded a new mandate by Finland-based Pohjola Bank Group .",2,test,92
+739,Changes to the as-built models from the design were communicated to the subcontractors to accommodate them into the steel and GRC glass reinforced concrete fabrication process .,1,train,451
+740,"Cablevision Systems Corp. CVC Their Madison Square Garden division owns and operates the New York Knickerbockers basketball team ; they also own the Madison Square Garden Arena , the New York Rangers hockey team , the New York Liberty women 's basketball team , and the Hartford Wolf Pack hockey team .",1,validation,16
+741,"The broker started UPM-Kymmene , Stora Enso and Sappi with ` equal-weight ' recommendations and Holmen and Norske Skog with ` underweight ' ratings .",1,train,399
+742,"In January , traffic , measured in revenue passenger kilometres RPK , went up by 3.2 % and capacity , measured in available seat kilometres ASK , rose by 12.2 % .",2,train,786
+743,"no compensation for its news , opinions or distributions .",1,train,121
+744,Sanoma Magazines Finland 's net sales grew to EUR 140.1 mn from EUR 131.8 mn .,2,train,105
+745,"Earnings per share for January-June 2010 were EUR0 .30 , an increase of 20 % year-on-year EUR0 .25 .",2,train,474
+746,"The report goes on to provide detailed profiles of ten leading European specialty chemicals companies , and brief profiles of other major players .",1,train,467
+747,"Foundries division reports its sales increased by 9.7 % to EUR 63.1 mn from EUR 57.5 mn in the corresponding period in 2006 , and sales of the Machine Shop division increased by 16.4 % to EUR 41.2 mn from EUR 35.4 mn in the corresponding period in 2006 .",2,train,574
+748,It was decided that the auditors are reimbursed according to invoice .,1,train,354
+749,Stora is due to release its fourth-quarter and 2009 full-year earnings on Feb. 4 .,1,train,261
+750,"Operating loss totalled EUR 5.2 mn , compared to a loss of EUR 3.4 mn in the corresponding period in 2008-2009 .",0,train,317
+751,Clothing chain Sepp+ñl+ñ 's net sales increased by 7.0 % to EUR 30.8 mn .,2,train,765
+752,"Sales improved to SEK 1,553 mn , compared with SEK 1,408 mn .",2,train,787
+753,Olli-Pekka Laine has been appointed as the Chairman and Erkki Pehu-Lehtonen as the Vice Chairman of the Board .,1,validation,153
+754,The server is responsible for managing devices and user accounts and a desktop client application enables remote access to the mobile phones .,1,train,278
+755,"Sales in Latin America increased by 42 % to EUR 432mn , and a total of 8.7 mn mobile devices were sold in the area , representing an increase of 32 % from the corresponding period in 2009 .",2,train,628
+756,"In a recent interview with the Financial Times ( FT ) , Sampo 's board chairman Bjorn Wahlroos said If P&C was certainly for sale and the price had been set at SEK 85 billion , confirming earlier statements .",1,test,149
+757,The orders also include a few high-power drives for the control of seismic compressors .,1,validation,83
+758,"Altona stated that the private company of Altona chairman Kevin Maloney , Tulla Resources , would take up its entitlement in full .",1,test,75
+759,The share of the share capital of both above mentioned shareholders remains below 5 % .,1,train,647
+760,"Finnair 's passenger load factor , which measures the number of sold seats as a share of all available seats , dropped by 1.3 percentage points to 76.7 % in September .",0,train,518
+761,"Combining the two producers will create a strong EU-based fertilizer industry capable of meeting global competition , they added .",2,train,221
+762,"Finnish IT solutions provider Affecto Oyj HEL : AFE1V said today its slipped to a net loss of EUR 115,000 USD 152,000 in the second quarter of 2010 from a profit of EUR 845,000 in the corresponding period a year earlier .",0,train,684
+763,`` It wo n't happen overnight .,1,train,614
+764,Operating profit rose to 22.1 mln eur from 19.9 mln .,2,train,447
+765,Customers in a wide range of industries use our stainless steel and services worldwide .,1,validation,61
+766,"Please inform IR Johanna Koskinen of your participation no later than 20 April at 10 a.m. A telephone conference for financial analysts and investors , conducted in English , will begin at 3:00 p.m. Finnish time ( EET ) .",1,train,2
+767,The acquisition price was not disclosed .,1,train,620
+768,Biohit already services many current Genesis customers and the customer base is expected to expand as a result of this agreement .,2,train,373
+769,What we think ?,1,train,207
+770,"Koduextra is operating a retail chain of 11 stores , controlled by Finnish Non-Food Center KY , Rukax OY , and Scan-Tukka OY .",1,validation,25
+771,"The negotiations concern personnel of Cencorp Corporation and Singulase Oy as whole in Finland and in Sweden , the company said .",1,train,587
+772,With this appointment Kaupthing Bank aims to further co-ordinate Capital Markets activities within the Group and to improve the overall service to clients .,2,train,277
+773,"Maggie Ramsey 's wait - and those of thousands of Oregon and Washington guides , anglers and others who flock to his frequent seminars - is nearly over .",1,train,202
+774,The Oxyview Pulse Oximeter is a common device to check patient blood-oxygen saturation level and pulse rate .,1,train,306
+775,Return on investment ROI was 4.1 % compared to 43.8 % in the first half of 2008 .,0,train,775
+776,"Svyturys-Utenos Alus , which is controlled by the Nordic group Baltic Beverages Holding ( BBH ) , posted a 6.1 percent growth in beer sales for January-September to 101.99 million liters .",2,test,22
+777,"Operating profit was EUR 139.7 mn , up 23 % from EUR 113.8 mn .",2,train,595
+778,The order also includes start-up and commissioning services .,1,train,675
+779,"This could be any of us at any time , '' she said .",1,train,748
+780,The report contains category level company and brand share as well as distribution share information for 2007 and 2008 .,1,train,276
+781,EUR 220 million of the transaction consideration was paid in the form of four-year interest-bearing vendor notes .,1,train,187
+782,"Founded in 1923 , Finnair is one of the world 's oldest airlines and flies to 60 destinations with a fleet of 63 aircraft , employing 9,500 people .",1,test,114
+783,One of the headboxes will be equipped with a modern consistency control system to ensure cross machine profile of the plasterboard .,1,test,15
+784,"Utah 's capital wanted to be the next U.S. headquarters of Amer Sports Corp. , a ski-equipment company .",1,train,701
+785,The total value of the project is valued at SEK 30bn ( EUR 2.83 bn USD 3.81 bn ) .,1,train,361
+786,"In Sweden , operating profit for the period under review totaled EUR 3.4 mn , up 30.8 % from the corresponding period in 2005 .",2,train,769
+787,"Operating loss of the Pulp & Paper Machinery unit was over EUR 3mn in September 2007 - August 2008 , compared to a profit of EUR 3.7 mn a year earlier .",0,train,203
+788,"treatment products in Usa , Canada , Mexico , Australia and Brazil Today , Global Research & Data Services is going to publish several market analyses about the markets for water treatment products in some selected countries .",1,train,431
+789,The Group also has a strong global position in other fishing categories .,2,train,53
+790,The platform would continue to be the development framework for Symbian and MeeGo .,1,train,383
+791,The Bank is also examining the benefits of transferring the Swedish business to operate as a branch office so that the operations would be governed by Finland 's laws .,1,train,639
+792,"- Inge Larsen (CFO), 29,045 shares , representing 0.50 % of the share capital .",1,train,688
+793,`` The combined activities will create value for shareholders and be good for our employees and customers .,2,train,421
+794,Operating profit rose to EUR 27.8 mn from EUR 17.5 mn in 2008 .,2,validation,13
+795,"As part of the reorganization , Kauko-Telko Ltd will be divided into Telko Ltd , Leipurin Ltd , Hamina Terminal Services Ltd and Kaukomarkkinat Ltd. .",1,validation,138
+796,"Previously , the company expected its 2008 financial performance to remain at the same level as in 2008 .",1,train,466
+797,Nokia was up 0.12 pct to 16.70 eur after kicking off the morning in negative territory .,2,train,579
+798,Return on equity stood at 18.3 % compared to 15.4 % in the third quarter of 2005 .,2,validation,39
+799,The site will cover over six hectares .,1,train,408
+800,The company 's share is quoted on NASDAQ OMX Helsinki Rautaruukki Oyj : RTRKS .,1,train,116
+801,"Advertising and circulation revenues grew by 3.4 % and by 0.4 % , respectively .",2,train,507
+802,"Jan. 6 -- Ford is struggling in the face of slowing truck and SUV sales and a surfeit of up-to-date , gotta-have cars .",0,train,334
+803,The company does not disclose the sum it applied for .,1,train,502
+804,The new SEPA cads will replace Finnish bank cards .,1,train,246
+805,Sales rose 10 pct to 566 mln eur on the back of strong volume and favourable currency effects .,2,train,499
+806,Rihko started to manage Raisio 's Benecol business in summer 2006 after heading tobacco company Altadis ' European operations .,1,train,127
+807,"Changes in the market situation and tougher price competition have substantially reduced demand for bread packaging manufactured at the Kauhava plant , according to the company .",0,train,367
+808,The company anticipates its turnover for the whole 2010 to surpass that of the previous year when it was EUR 67.1 million .,2,train,152
+809,"Rockwell Collins is a provider of flight deck , cabin and information management solutions for business aircraft operators .",1,test,161
+810,Tielinja generated net sales of 7.5 mln euro $ 9.6 mln in 2005 .,1,train,770
+811,The company did not distribute a dividend in 2005 .,1,validation,3
+812,"industry in Asia +ó Pakistan , Malaysia , Taiwan and Philippines Today , Global Research & Data Services is going to publish several market analyses about the cement markets in Asia .",1,train,269
+813,Net profit fell by almost half to +é 5.5 million from +é 9.4 million at the end of 2007 .,0,test,139
+814,Operating profit improved by 16.7 % to EUR 7.7 mn .,2,train,468
+815,"The mill 's raw material need will increase by 100,000 m3 of wood .",1,train,481
+816,"The offer of some 30 million shares aimed to raise more than  x20ac 500 million US$ 640 million , was expected to be completed by Oct. 9 , Outokumpu said .",1,train,764
+817,"The approximately 20,000 dwt vessel has been ordered from India .",1,validation,94
+818,"The remaining amount will be funded through debt , the Danish bank said .",1,test,135
+819,"Honkarakenne mainly exports large luxury log houses to Russia to be used as one-family houses or holiday homes ; 70 % of sales go to the Moscow region , about 20 % to the St Petersburg region , and the remainder to other locations .",1,validation,68
+820,"STOCKMANN plc COMPANY ANNOUNCEMENT February 20 , 2007 , at 13.40 An annual summary of Stockmann 's stock exchange and financial press releases in 2006 is available on the company 's website at the address www.stockmann.com .",1,train,607
+821,Its 168 asset management experts manage assets worth over EUR 35 billion .,1,train,272
+822,"New Chairman of the Board of Directors , Mr Chaim Katzman , will give a presentation and answer questions .",1,train,523
+823,Last year SysOpen Digia invested in IBM product know-how in the building of portal and trading place systems and successfully implemented customer solutions supported by it .,2,validation,45
+824,Vianor sells tires for cars and trucks as well as a range of other car parts and provides maintenance services .,1,validation,26
+825,"Once your plants are in the ground they will continue to grow , but the success of any garden lies in how well it 's maintained .",1,train,555
+826,"Finnish telecoms software developer Tecnomen Oyj said on December 5 , 2006 it won a $ 3.3 mln ( 2.5 mln euro ) order to supply an expansion of the charging and messaging systems for the mobile and fixed networks of Brasil Telecom .",2,train,586
+827,"EPS for the quarter came in at 0.36 eur , up from 0.33 eur a year ago and ahead of forecast of 0.33 eur .",2,train,89
+828,"Dealers said the share was largely hit by investor disappointment about a refining margin of just 9.48 usd per barrel for the quarter and the performance of its shipping unit , which saw EBIT drop to 5 mln eur from 20 mln eur a year amid a fall in volumes and tanker rates .",0,train,271
+829,"Salcomp Oyj , the Finnish maker of mobile phone chargers , Monday posted a EUR1 .49 million loss in the second quarter compared with a 1.70 million profit in the same period the previous year .",0,train,73
+830,`` Our customer has been satisfied with Basware Invoice Automation solution and extends the implementation to new geographies .,2,train,553
+831,"Metsaliitto , however , narrowed its net loss for the second quarter of 2007 to 5.0 mln euro $ 6.9 mln from 61 mln euro $ 83.7 mln a year ago .",2,train,604
+832,"Motorola Inc. of the United States came second with shipments of 217.4 million units for a 21.3 percent market share , followed by South Korea 's Samsung Electronics Co. with shipments of 118.0 million units for an 11.6 percent share .",1,validation,132
+833,Okmetic has used the furnaces for the contract manufacturing of solar crystals .,1,train,365
+834,Comparable operating profit decreased to EUR 13.8 mn from EUR 17.1 mn in the corresponding period in 2005 .,0,test,108
+835,The EA Reng group posted sales of approximately 84 million kroons for 2007 .,1,train,482
+836,"Vaahto Pulp & Paper , of Finnish Vaahto Group , has been awarded an order to renovate Finnish-Swedish forest industry company Stora Enso 's paperboard machine at the Ingerois Board Mill in Finland .",2,train,561
+837,`` The issues identified by Stonesoft affect a range of content inspection technology .,1,train,143
+838,"Cargotec Corporation , Press Release , August 26 , 2008 at 10 a.m. Finnish time Cargotec 's MacGREGOR business area providing marine cargo handling and offshore load handling solutions has received significant offshore crane retrofit order .",2,train,289
+839,Operating profit rose to EUR 13.1 mn from EUR 8.7 mn in the corresponding period in 2007 representing 7.7 % of net sales .,2,train,389
+840,"The customer is then forwarded to the site , and unknown to him logged in with the first number .",1,train,200
+841,The company 's market share is continued to increase further .,2,train,161
+842,No financial details were revealed .,1,train,387
+843,NWC ANALYSIS :,1,train,312
+844,The terms and conditions of the Stock Option Scheme 2008 are available on the Company 's internet pages www.sanoma.com .,1,validation,91
+845,` By separating side businesses we will be able to faster expand and develop Tapro retail network .,2,train,504
+846,"The order includes a log handling line , peeling line and drying line for the production of parquet base layer veneer for Plyfa 's Hassela mill , central Sweden .",1,train,346
+847,Market data and analytics are derived from primary and secondary research .,1,test,70
+848,Operating profit improved by 44.0 % to ER 4.7 mn from EUR 3.3 mn in 2004 .,2,test,0
+849,The energy shot is packed in a 100-millilitre bag with a screw cap .,1,train,171
+850,Operating profit rose from EUR 1.94 mn to EUR 2.45 mn .,2,train,726
+851,Operating profit increased to EUR 14.0 mn from EUR 4.9 mn in the corresponding period in 2005 .,2,train,355
+852,Kirsi Rantanen was previously development director for HK Ruokatalo 's poultry business .,1,validation,10
+853,"We know that it exists , '' Artemyev said .",1,train,772
+854,The enterprise value of Maritim Food AS has been determined as approximately EUR15m .,1,train,653
+855,"Paychex has more than 100 offices serving approximately 554,000 payroll clients nationwide as of May 31 , 2009 .",1,train,513
+856,"Poyry is a global consulting and engineering firm focusing on the energy , forest industry and infrastructure & environment sectors .",1,validation,97
+857,"The final price will be specified by 14 May 2010 , the acquiring company said .",1,train,185
+858,Consolidated operating profit from continuing operations decreased by 62.3 % to EUR 51.2 mn from EUR 135.7 mn in 2007 .,0,test,43
+859,"The company offers payroll services , including payroll processing , payroll tax administration , and employee pay services , including direct deposit , check signing , and Readychex .",1,train,525
+860,The deliveries are scheduled for the summer and autumn of 2008 .,1,train,572
+861,"OTHER  North-Rhine Westphalia - Is to issue a benchmark , 5 year fixed rate deal in Euros .",1,train,612
+862,"HELSINKI ( AFX ) - Nokian Tyres reported a fourth quarter pretax profit of 61.5 mln eur , up from 48.6 mln on the back of strong sales .",2,train,10
+863,"The total restructuring costs are expected to be about EUR 30mn , of which EUR 13.5 mn was booked in December 2008 .",1,train,155
+864,Finnish communication electronics components supplier Scanfil Oyj Tuesday said sales in the first half of 2006 will be 15 % lower than during the same period a year ago .,0,validation,42
+865,Sanoma News ' advertising sales decreased by 22 % during the year .,0,train,255
+866,Cameco typically prices sales contracts using a 40:60 ratio of fixed prices and spot prices .,1,train,611
+867,"The product range includes marinated olives , cold cuts , and pates , for example .",1,train,288
+868,"Glaston 's own glass processing unit , Tamglass Glass Processing , is a manufacturer of high quality safety glass products operating in Finland .",1,test,64
+869,"Raute , headquartered in Nastola , Finland , is a technology company serving the wood products industry worldwide .",1,train,617
+870,"Finnish IT consultancy Satama Interactive Oyj posted a net profit of 1.4 mln euro $ 2.0 mln for the first nine months of 2007 , compared to a net loss of 462,000 euro $ 664,000 for the same period of 2006 .",2,train,68
+871,In July it and Quadriga Capital sold their Lewa GmbH pump-making business to Japan 's Nikkiso Co. .,1,train,205
+872,"Ethanol would be made from barley , and production could start in 2008 .",1,train,131
+873,The value of the order is USD 2.3 mn .,1,train,92
+874,"The business has sales of about ( Euro ) 35 million ( $ 44million ) , and has been responsible for sales and marketing of Lanxess 's paper chemicals business , which Kemira bought for ( Euro ) 88 million early this year ( CW , Jan. 11 , p. 22 ) .",1,train,344
+875,"The train is expected to cross the Russian territory in 9 days , reaching the Vostochny port .",1,train,741
+876,"Country : , Switzerland Sector : Pharmaceuticals Target : Synosia Therapeutics Holding AG Buyer : Biotie Therapies Corp Deal size in USD : 129.4 m Type : Corporate acquisition Financing : All-stock Status : Closed",1,train,180
+877,"At the moment , there are approximately 20 Vianor sales offices in Russia .",1,train,284
+878,"Helsinki 19 May 2010 - Finnish company Lemminkainen Oyj ( HEL : LEM1S ) said today that it will construct an office building at Toolonlahti in downtown Helsinki , without disclosing financial details .",1,train,17
+879,- Cash flow from operating activities before investments was EUR 0.8 -1.2 million .,1,test,80
+880,"Financial , strategic and operational factors are considered .",1,train,304
+881,"Tecnomen , headquartered in Espoo , Finland , develops messaging and charging solutions for telecomms operators and service providers worldwide .",1,train,206
+882,The non-recurring costs caused to Talentum 's Premedia business area by the restructuring will amount to 2.0 mln euro $ 2.7 mln and will be included in the company 's financial results for the second quarter of 2007 .,1,train,75
+883,"Alma Media 's operating profit amounted to EUR 11.9 mn , down from EUR 15.0 mn a year earlier .",0,train,490
+884,"Global sports equipment maker Amer Sports Corp. , whose brands include Atomic , Salomon and Wilson , saw a 64 percent increase in third-quarter net profit to EURO 47.4 million $ 65 million on strong sales and cost cuts .",2,validation,87
+885,"In addition to the Tulikivi Corporation , he is also currently a member of the Board of the following companies : Altia Corporation , J+ñrvi-Suomen Portti Osuuskunta , Osuuskunta KPY , Profile Vehicles Oy and Voimatel Oy .",1,train,337
+886,"Finnish steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today its net loss contracted to EUR 49 million ( USD 68.2 m ) for the first nine months of 2010 from EUR 229 million for the same period a year ago .",2,test,47
+887,"`` The enterprise value of the Fray Bentos pulp mill and Forestal Oriental totals approximately euro1 .6 billion , '' UPM said .",1,validation,165
+888,Le Lay succeeds Walter G++nter and will be based in Finland .,1,test,136
+889,"Operating profit of Kauppalehti group rose to EUR 1.5 mn from EUR 1.3 mn , and that of Marketplaces to EUR 1.3 mn from EUR 1.0 mn in the third quarter of 2006 .",2,test,69
+890,"The Board established a Remuneration Committee with following members : - Sari Baldauf Chairman - Tapio Hintikka - Heikki Westerlund In addition , the Board decided to appoint a Nomination Committee at a later stage .",1,train,134
+891,ZAO YIT Moskovia builds housing in Moscow and its surrounding cities .,1,train,328
+892,Almost the entire office building will be occupied by Metso .,1,train,456
+893,Halonen 's office acknowledged receiving the letter but declined comment .,1,train,681
+894,The company 's board of directors would propose a dividend of EUR1 .00 per share for 2005 .,1,train,3
+895,Financial details were n't disclosed .,1,test,65
+896,"Finnish printed circuit boards ( PCBs ) maker Aspocomp Group Oyj said on December 4 , 2006 it named Henry Gilchrist senior vice president of the group 's Asian operations , as of January 8 , 2007 .",1,validation,137
+897,"RFID ( Radio Frequency Identification ) is a method of so-called intelligent transport , whereby information can be read and saved remotely .",1,validation,118
+898,"Both operating profit and net sales for the 12-month period increased , respectively from EUR4 .7 m and EUR26 .7 m , as compared to 2004 .",2,train,371
+899,The percentages of shares and voting rights have been calculated in proportion to the total number of shares registered with the Trade Register and the total number of voting rights related to them .,1,test,123
+900,"Eero Katajavuori , currently Group Vice President , Human Resources , will take a year-long sabbatical starting from October 1 , 2010 .",1,train,91
+901,"Changes being announced today will be effective after the close of trading on Friday , June 19 , 2009 .",1,train,313
+902,"Outotec 's scope of delivery includes design , basic engineering and supply of proprietary equipment for a sinter plant with a grate area of 496 square meters .",1,test,121
+903,"LKAB , headquartered in Lulea , Sweden , is a high-tech mining company producing upgraded iron ore products for the steel industry .",1,train,784
+904,"PCS Digital Guatemala has been using Tecnomen 's prepaid system in Telgua fixed networks as well as code division multiple access , or CDMA , and global system for mobile communication , or GSM , since 2003 .",1,train,588
+905,"Finland 's leading metals group Outokumpu said its fourth-quarter net profit more than tripled on the back of strong global demand for stainless steel , soaring base metal prices and proceeds from the sale of its technology unit .",2,train,55
+906,No financial details of the deployment were disclosed .,1,validation,166
+907,"The hosting mobile terminal guides information flow between itself , the participating terminals , and optionally , with network servers that may assist the hosting mobile terminal .",1,train,402
+908,The duration of the contract is 37 months .,1,test,134
+909,"The Stockmann department store will have a total floor space of over 8,000 square metres and Stockmann 's investment in the project will have a price tag of about EUR 12 million .",1,validation,151
+910,"Cash flow from operations totalled EUR 7.4 mn , compared to a negative EUR 68.6 mn in the second quarter of 2008 .",2,validation,49
+911,The company had net sales of EUR 19.8 mn and a pre-tax profit of EUR 1.8 mn in 2005 .,1,train,478
+912,"Purchase it for the 12MP snapper , if nothing else .",1,train,783
+913,The corrected chapter is in its entirety below .,1,validation,15
+914,"Lemminkainen Infra Oy 's subsidiary Lemminkainen Sverige AB will perform the construction work , which is expected to start in early 2011 and to be completed in the summer of 2013 .",1,train,616
+915,The total investment in 2006 and 2007 is expected to amount to about EUR75m .,1,train,382
+916,"Kesko has about 2,000 stores engaged in chain operations in the Nordic and Baltic countries , Russia , and Belarus .",1,train,225
+917,Finnair believes the strike will cause it daily net losses in excess of EUR 2mn due to canceled reservations and passenger re-routing .,0,train,660
+918,"Net income from life insurance rose to EUR 16.5 mn from EUR 14.0 mn , and net income from non-life insurance to EUR 22.6 mn from EUR 15.2 mn in 2009 .",2,train,6
+919,"Finnish high technology provider Vaahto Group reports net sales of EUR 41.8 mn in the accounting period September 2007 - February 2008 , an increase of 11.2 % from a year earlier .",2,validation,113
+920,Operating profit rose to EUR 4.7 mn from EUR 3.6 mn .,2,validation,147
+921,"The businesses to be divested offer dairy , edible fats , ready-meal and ice-cream packaging to multinational and local customers .",1,train,305
+922,"The new apartment block is going up very close to the city center , explained Chairman of the Board of AS YIT Ehitus Priit Sauk .",1,train,453
+923,"Operating profit was EUR 9.8 mn , compared to a loss of EUR 12.7 mn in the corresponding period in 2009 .",2,validation,32
+924,Financial terms were not disclosed .,1,test,77
+925,"At some point , it will spread also to Iran and Iraq .",1,train,428
+926,"Consolidated net sales increased 16 % to reach EUR74 .8 m , while operating profit amounted to EUR0 .9 m compared to a loss of EUR0 .7 m in the prior year period .",2,test,142
+927,"According to HKScan Finland , the plan is to increase J+ñrvi-Suomen Portti 's net sales to EUR 80mn to EUR 100mn .",2,validation,128
+928,8 May 2009 - Finnish liquid handling products and diagnostic test systems maker Biohit Oyj ( HEL : BIOBV ) said today ( 8 May 2009 ) its net loss narrowed to EUR0 .1 m ( USD0 .14 m ) for the first quarter of 2009 from EUR0 .4 m for the same period of 2008 .,2,test,59
+929,"In April-June 2008 , Scanfil 's net sales totalled EUR 58.7 mn and operating profit EUR 6.6 mn .",1,train,713
+930,Panostaja did not disclose the purchase price .,1,train,224
+931,"Tekla will organize an information meeting for analysts and media at WTC Helsinki Marski meeting room , Aleksanterinkatu 17 , the same day at 12:30 - 1:30 p.m. Light lunch will be served .",1,validation,163
+932,"The copying , republication or redistribution of AFX News Content , including by framing or similar means , is expressly prohibited without the prior written consent of AFX News .",1,test,106
+933,Revenue in the quarter fell 8 percent to ( EURO ) 2.4 billion compared to a year earlier .,0,train,601
+934,"Finnish metal products company Componenta Oyj ( HEL : CTH1V ) said today its net loss narrowed to EUR 500,000 ( USD 680,000 ) in the last quarter of 2010 from EUR 5.3 million for the same period a year earlier .",2,train,637
+935,Finnish Cargotec 's Kalmar has received a significant order from the US Department of Defense .,2,train,704
+936,"cents The profile contains business operations , the company history , major products and services , prospects , key competitors , structure and key employees , locations and subsidiaries .",1,test,83
+937,"Finnish airline Finnair has won a deal with the UK public sector to be the official airline for flights from London Heathrow to Osaka in Japan , as well as flights between Manchester in the UK and Helsinki in Finland .",2,train,218
+938,The online ice chart shows no ice in the area of Estonia 's sea ports on the coast of the Gulf of Finland .,1,train,648
+939,"Berling Capital , Umo Capital and Veikko Laine are the biggest shareholders in Amanda Capital .",1,train,756
+940,UPM-Kymmene said its has ` not indicated any interest in any domestic consolidations ' .,1,train,263
+941,"After the transaction , Tikkurila has no powder coatings related operations .",1,train,254
+942,"Huhtamaki 's rigid plastic consumer goods operations , which are mainly in Europe , will be separated into a new reporting segment as of 1 January 2009 .",1,train,384
+943,"The company said that currently the French distribution unit Ragot is located in Loudeac , Normandy , the distribution unit Waterqueen and line supplier Tortue in Saint Marcel in mid-France and the hook manufacturing unit VMC and hook distribution unit VMC Europe in Morvillars .",1,train,766
+944,"During the rally , which was authorized by the city administration , a consulate official came out to the workers , spoke to them and took a letter from them .",1,train,126
+945,TELE2 Affarsvarlden gave a `` buy '' recommendation on mobile operator Tele2 AB and a share price target of 142 crowns ( $ 23.54 - 15.19 euro ) .,2,train,390
+946,"The total investment in the Vantaa plant extension will amount to around 10 million euro , and Okmetic 's share of the investments will be worth around 2.7 million .",1,train,106
+947,Construction volumes meanwhile grow at a rate of 10-15 percent annually .,2,train,74
+948,"The port facilities ' throughput is 250,000 TEUs and 7.5 mln tons of general cargo .",1,validation,81
+949,"( ADP News ) - Feb 6 , 2009 - Finnish fishing tackle company Rapala VMC Corp ( HEL : RAP1V ) said today its net profit rose to EUR 19.2 million ( USD 24.6 m ) for 2008 from EUR 17.5 million for 2007 .",2,train,423
+950,"Operating loss totaled EUR 0.8 mn , compared to a profit of EUR 0.5 mn .",0,train,697
+951,"The inaugural speech will be given by Hannu Kyrolainen , Finland 's Ambassador to the Czech Republic .",1,test,45
+952,Juha Haapakoski will continue as Editor-in-Chief with budget responsibility also with the new publisher .,1,test,63
+953,"BAVARIA Industriekapital AG 's 2006 revenues were EUR 333 million , with an EBITDA of EUR 51 million .",1,train,60
+954,"Finnish Exel Composites , a technology company that designs , manufactures , and markets composite profiles and tubes for various industrial applications , reports its net sales decreased by 0.6 % in the second quarter of 2010 to EUR 19.2 mn from EUR 19.3 mn in the corresponding period in 2009 .",0,train,329
+955,"The address location is provided to a local controller , preferably by wireless transmission , which then uses the address location to access the appliance control module .",1,train,459
+956,Operating profit increased by 145.1 % to EUR 8.3 mn from EUR 3.4 mn .,2,train,87
+957,Operating profit rose to EUR 5mn from EUR 2.8 mn in the fourth quarter of 2008 .,2,test,71
+958,The estimated value of the deal is USD 9.2 million .,1,train,458
+959,"Finnish lifting equipment maker Konecranes Oyj said on July 30 , 2008 that its net profit rose to 71.2 mln euro ( $ 111.1 mln ) for the first half of 2008 from 57.1 mln euro ( $ 89.1 mln ) for the same period of 2007 .",2,train,789
+960,Her present position is the director of Stockmann 's international department stores .,1,train,325
+961,The full-function PC weighs 1.25 kilograms and measures slightly more than two centimeters thin .,1,train,15
+962,"The contract also includes cutting and edging wagon parts at Ruukki 's steel service centres in Seinajoki and Raahe , both in southwestern Finland , from where they will be delivered to VR for welding and assembly .",1,test,62
+963,As a part of the agreement 10 employees from the John Deere Forestry documentation functions will transfer to DokuMentori Oy .,1,test,34
+964,"The brokerage said 2006 has seen a ` true turning point ' in European steel base prices , with better pricing seen carrying through the second quarter of 2006 .",2,train,98
+965,"In this way , the industry 's starting point has been the consumers ' needs .",1,test,158
+966,The idea of saving electricity in data transfer is still a new one .,1,test,36
+967,"The devices would be launched in the Chinese market in late 2006 , the company said .",1,train,183
+968,"To see more of New Haven Register , or to subscribe to the newspaper .",1,train,179
+969,"The business area has operations in Finland , Sweden , Denmark , Estonia , Latvia and Lithuania .",1,test,27
+970,Cash flow from operations rose to EUR 52.7 mn from EUR 15.6 mn in 2007 .,2,train,267
+971,"However , Biohit estimates its total net sales will continue to grow in 2009 , and that favourable trends in net sales will lead to a profit in 2009 .",2,train,624
+972,"Finnish electronics manufacturing services EMS company Elcoteq SE posted a net loss of 66.4 mln euro $ 91.2 mln for the first half of 2007 , compared to a net profit of 7.1 mln euro $ 9.8 mln for the same period of 2006 .",0,train,530
+973,"Sales in Finland decreased by 2.0 % , and international sales decreased by 9.3 % in terms of euros , and by 15.1 % in terms of local currencies .",0,test,105
+974,Satama and Trainers ' House will remain as names and independent brands of the business areas .,1,train,498
+975,"Operating profit totaled EUR 37,7 mn , up slightly from EUR 37.2 mn in the corresponding period in 2006 .",2,train,450
+976,Capital base and capital adequacy measurement is based on approaches under Basel II .,1,test,104
+977,The soapstone deposits in the Medvezhyegorsk area are expected to increase Tulikivi 's current reserves considerably .,2,validation,164
+978,"YIT lodged counter claims against Neste Oil totaling some EUR25m , primarily based on work carried out under the contract and additional costs incurred due to prolongation of the project .",0,validation,59
+979,`` The trend in the sports and leisure markets was favorable in the first months of the year .,2,train,512
+980,"Cramo Plc is a service company specialising in construction machinery and equipment rental and rental-related services , as well as rental and sale of modular space .",1,validation,123
+981,"For the first nine months of 2010 , Talvivaara 's net loss narrowed to EUR 8.3 million from EUR 21.9 million for the same period of 2009 .",2,train,464
+982,Coffee will be served starting at 14:30 EET as well as after the event .,1,test,3
+983,"Outotec 's scope of delivery covers the engineering , supply of special equipment and services for a calcination plant with two circulating fluid bed calciners .",1,train,235
+984,No other ev3 devices were involved in this action .,1,train,702
+985,"Barclays Plc ( LSE : BARC ) ( NYSE : BCS ) , Credit Agricole SA ( EPA : ACA ) ( CAGR .",1,validation,41
+986,"HELSINKI ( Thomson Financial ) - Kone said it has won four orders in Saudi Arabia , United Arab Emirates and Qatar worth 40 mln eur .",2,train,705
+987,The dividends payable annually shall be deducted from the share subscription price .,1,train,340
+988,"Equity ratio was 60.9 % compared to 54.2 % In the third quarter of 2007 , net sales of the Frozen Foods Business totaled EUR 11.0 , up by about 5 % from the third quarter of 2006 .",2,test,20
+989,"The value of the contract is about EUR1 .0 m. Poyry , headquartered in Vantaa , Finland provides consulting and engineering services to the energy , forestry and infrastructure & environment sectors .",1,validation,86
+990,"In 2009 , Lee & Man had a combined annual production capacity of close to 4.5 million tonnes of paper and 300,000 tonnes of pulp .",1,train,605
+991,Rental of building equipment accounted for 88 percent of the operating income .,1,train,781
+992,in Q1 2010 18 May 2010 - Finnish electrical components maker Salcomp Oy ( HEL : SAL1V ) said today it turned to a net profit of EUR1 .6 m in the first quarter of 2010 versus a loss of EUR2m in the corresponding period last year .,2,validation,72
+993,"The repo rate will gradually reach 2 % at the end of 2010 , according to Nordea 's Economic Outlook .",1,test,117
+994,The bank 's leasing arm Nordea Liising ended the year with a profit of 4.4 million euros .,1,train,412
+995,"Consisting of seven interconnected units , Mega Image 's logistics center will be 347 metres in length and 12 metres in height .",1,validation,106
+996,"Sullivan said some of the boards `` really involve a lot of work , and people should get paid for their time . ''",1,test,145
+997,Teleste has some 30 offices worldwide and is listed on the Nordic Exchange in Helsinki .,1,train,642
+998,Prices and delivery volumes of broadband products decreased significantly in 2005 .,0,train,629
+999,N-Viro operates processing facilities independently as well as in partnership with municipalities .,1,train,299
+1000,Operating income rose to EUR 696.4 mn from EUR 600.3 mn in 2009 .,2,test,131
+1001,"`` We have a license agreement with Nokia Corp. which in part expires on April 9 , 2007 .",1,test,32
+1002,"Pretax profit totalled EUR 2.0 mn , compared to a loss of EUR 159.2 mn in the fourth quarter of 2008 .",2,train,300
+1003,It will report full-year results on August 22 .,1,train,274
+1004,Profit for the period was EUR 15.6 mn compared to EUR 14.1 mn in 2007 .,2,validation,1
+1005,Cargotec 's business areas also include the container handling solutions business area Kalmar and the marine cargo handling and offshore load handling solutions business area MacGREGOR .,1,validation,47
+1006,"Nevertheless , its market share rose to 49.14 percent from 48.51 percent a year earlier .",2,train,771
+1007,"About 36 % of this came from Aspo Chemicals , 39 % from Aspo Shipping and 25 % from Aspo Systems .",1,train,357
+1008,Technopolis has approximately 130 customer companies in Jyvaskyla .,1,test,8
+1009,VNH generates annual net sales of about 5 mln eur and employs 21 people .,1,test,122
+1010,The presentation material can be viewed on the company 's website in English after the conference .,1,train,181
+1011,"Founded in 2000 , BioView automates laboratory tests , especially diagnostic tests for cancer .",1,train,709
+1012,Ixonos will finance the acquisition through a 3.8 mln euro $ 5.2 mln loan .,1,train,657
+1013,Revenue grew 1 percent to euro742 .2 million US$ 964 million from euro735 million .,2,train,532
+1014,"Nokia shares hit 13.21 euros on Friday , down 50 percent from the start of the year in part because of the slow introduction of touch-screen models .",0,validation,34
+1015,"However , the broker gave an `` outperform '' recommendation on the stock .",2,validation,125
+1016,Shares of Nokia Corp. rose Thursday after the cell phone maker said its third-quarter earnings almost doubled and its share of the global handset market increased .,2,train,309
+1017,"Finnish investment group Panostaja Oyj said its net profit went up to 8.6 mln euro $ 11.4 mln in fiscal 2005-06 , ended October 31 , 2006 , from 2.8 mln euro $ 3.7 mln in the same period of fiscal 2004-05 .",2,train,600
+1018,Raisio is the site of the main production plants as well as company headquarters .,1,test,130
+1019,Below are unaudited consolidated results for Aspocomp Group under IFRS reporting standards .,1,test,12
+1020,"The company is involved in the the sale of financial products including insurance , mortgages , car and personal loans , financial brokerage and equipment finance leasing .",1,train,479
+1021,This release is not an offer of securities for sale into the United States or elsewhere .,1,test,112
+1022,Sales of mid-strength beer decreased by 40 % .,0,train,63
+1023,"In the building and home improvement trade , sales decreased by 22.5 % to EUR 201.4 mn .",0,train,576
+1024,"Order intake grew by 40 % year-on-year and 30 % year-on-year , respectively , to EUR 576 million and EUR 1.7 billion for the respective January-September and July-September 2010 periods .",2,train,785
+1025,"Cash flow from operations totalled EUR 2.71 mn , compared to a negative EUR 0.83 mn in the corresponding period in 2008 .",2,train,686
+1026,"TietoEnator was down 1.13 pct to 18.38 , extending recent lows after last week 's second-quarter report , dealers said .",0,train,375
+1027,Terms of the acquisition were not disclosed .,1,test,21
+1028,"So far as is known , he did not sell shares that he owns personally .",1,train,671
+1029,"Supported Nokia phones include : N96 , N95-8GB , N95 , N93-N931 , N92 , N85 , N82 , N81 , N80 , N79 , N78 , N77 , N76 , N75 , N73 , N72 , N71 , E90 , E71 , E70 , E66 , E65 , E62 , E61-E61i , E60 , E51 , E50 , Touch Xpress 5800 , 6220 Classic , 6210 Navigator , 6120 Classic , 6110 Navigator , 5700 , 5500 , 5320XM .",1,validation,6
+1030,"Finnish energy company Fortum Oyj said on November 13 , 2007 it was granted an environmental permit to build a biofuel-fired combined heat and power CHP plant in Vartan harbor in eastern Stockholm .",2,test,154
+1031,"The five-storey , eco-efficient building will have a gross floor area of about 15,000 sq m. It will also include apartments .",1,train,445
+1032,Finnish OKO bank has signed a cooperation agreement with Raiffeisen concerning Finnish companies ' investments in Russia .,2,train,311
+1033,The move was triggered by weak demand for forestry equipment and the uncertain market situation .,0,train,570
+1034,"Finnish financial software solutions developer BasWare Oyj said its net profit fell to 884,000 euro ( $ 1.2 mln ) for the first quarter of 2007 from 2.0 mln euro ( $ 2.7 mln ) a year earlier .",0,train,368
+1035,"The product advisory does not apply to any other Nokia-branded battery , the company said .",1,validation,67
+1036,Finnish office supplies and computer accessories dealer Beltton-Group Plc said its net profit rose to 1.3 mln euro ( $ 1.7 mln ) in 2006 from 1.13 mln euro ( $ 1.5 mln ) in 2005 .,2,train,768
+1037,Stock Exchange Release 10/3/2011 12:00 Sanoma has published its Annual Report and Financial Statements for 2010 and its first Corporate Responsibility Report .,1,test,115
+1038,Risk exposure by Non-life Insurance  Moving 12-month  Expenses by function in Non-life Insurance excluding expenses for investment management and expenses for other services rendered Non-life Insurance investment portfolio by allocation,1,validation,157
+1039,"For example , net sales increased by 5.9 % from the first quarter , and EBITDA increased from a negative EUR 0.2 mn in the first quarter of 2009 .",2,train,477
+1040,"The order values at EUR 6.9 mn , and it consists of design services and hardware and software licences .",1,train,109
+1041,The building will house product development and test laboratories .,1,train,703
+1042,- Counter your competitor 's strengths and target their weaknesses .,1,train,376
+1043,"Panostaja owns a 68.77 pct of share capital and the voting rights of Suomen Helasto shares following an exchange of shares which was carried out on May 30 , 2007 .",1,train,755
+1044,The event can also be viewed as a live webcast at www.cargotec.com .,1,test,50
+1045,"In the first nine months of 2010 , the company 's net loss narrowed to EUR415 ,000 from EUR7 .4 m for the corresponding period of 2009 .",2,test,162
+1046,"Lassila & Tikanoja 's operating profit excluding non-recurring and imputed items for the second quarter was EUR11 .3 m , down from EUR13 .8 m a year ago .",0,train,232
+1047,"The subsidiary will be responsible for filter sales , local assembly of filters and after market services in China .",1,train,463
+1048,"The refining margin for the year was $ 13.39 - bbl , compared to $ 10.46 - bbl in the prior year .",2,validation,35
+1049,"UPM-Kymmene Corp. , the world 's largest maker of magazine paper , on Tuesday reported a 19-percent profit drop as lower paper prices , higher costs and a strong euro hurt revenue .",0,train,198
+1050,Aldata said that there are still a number of operational aspects to be defined between it and Microsoft and further details of the product and market initiatives resulting from this agreement will be available at a later date .,1,test,89
+1051,The company moved to an operating profit of EUR10 .9 m versus an operating loss of EUR15 .3 m. It also turned to EPS of EUR0 .08 versus loss per share of EUR0 .04 .,2,validation,12
+1052,"In the second quarter of 2010 , the group 's net profit rose to EUR 3.1 million from EUR 2.5 million in April-June 2009 .",2,test,68
+1053,"In the third quarter of 2007 , net sales totaled EUR 25.95 mn , and operating profit EUR 3.88 mn .",1,train,147
+1054,"Together with Latvia , Cramo will operate 54 rental outlets in the Baltic States .",1,train,603
+1055,"The deal covers Stockmann Auto Oy Ab 's sales and after-sales services concerning Volkswagen and Audi in Helsinki , Espoo and Vantaa .",1,train,262
+1056,The company will make its marketing and sales investments initiated in 2009 even more efficient in 2010 .,2,test,93
+1057,"The company has a continuous need for alloys such as nickel , ferro-chrome , molybdenum and manganese in its production , said Talvivaara .",1,train,404
+1058,Kone 's net sales rose by some 14 % year-on-year in the first nine months of 2008 .,2,test,18
+1059,"ADPnews - Feb 5 , 2010 - Finnish real estate investor Sponda Oyj HEL : SDA1V said today that it slipped to a net loss of EUR 81.5 million USD 11.8 m in 2009 from a profit of EUR 29.3 million in 2008 .",0,train,279
+1060,"Last year the company raised its turnover to approximately 7 million litas EUR 2 mln , from 6.1 million litas in 2004 .",2,train,759
+1061,Bertrand Sciard has been the vice chairman of the board of directors of Aldata Solution since April 2007 .,1,train,293
+1062,"As part of the transaction , M-real and Sappi have also signed a long-term agreement on the supply of pulp and BCTMP and other smaller services and supplies .",2,train,520
+1063,The Financial Statements and Interim Reports will be released around at 9.00 a.m. ( Finnish time ) on the given dates .,1,train,135
+1064,"rosendal at outotec.com Eila Paatela , Vice President - Corporate Communications tel. +358 20 529 2004 , +358 400 817198 e-mail eila .",1,test,133
+1065,"Operating profit was EUR -0.1 mn , down from EUR 1.3 mn .",0,validation,51
+1066,"Finland 's Technopolis is planning to bring the first section of a technopark on stream in St. Petersburg at the end of 2008 , Kari Mikkonen , vice president of Technopolis , told reporters in Helsinki .",1,train,591
+1067,"Following the demerger , the vice president of the group 's pharmaceutical trade in Finland , Jukka Niemi , will be appointed managing director of Oriola in addition to his current responsibilities .",1,validation,117
+1068,"The talks involved the Food and Ingredients Divisions , as well as group service functions , the company said .",1,validation,58
+1069,- UPM-Kymmene upgraded to ` in-line ' from ` underperform ' by Goldman Sachs .,2,train,314
+1070,The transaction is expected to be finalized by Dec 2009 .,1,train,95
+1071,Finnish technology company Raute Corporation ( OMX Helsinki : RUTAV ) issued on Tuesday ( 23 September ) a profit warning for the financial year 2008 .,0,test,137
+1072,"- The Group -¦ s cumulative sales during the review period were EUR 48.2 million EUR 53.1 million , 1-9/2007 and profit before taxes was EUR 1.2 1.4 million .",1,train,439
+1073,"Operating profit fell to EUR 35.4 mn from EUR 68.8 mn in 2007 , including vessel sales gain of EUR 12.3 mn .",0,train,36
+1074,Finnish media group Talentum has issued a profit warning .,0,train,69
+1075,"In the fourth quarter of 2006 , OKO Banks expects the operating environment for Banking and Investment Services to remain similar to that in January-September 2006 .",1,test,140
+1076,"The share capital of Alma Media Corporation (business ID 1944757-4)is EUR 45,031,513.80 and it is divided into 75,052,523 shares .",1,train,385
+1077,"ALEXANDRIA , Va. , March 15 -- Jaakko Vilo of Turku , Finland , has developed a panel press .",1,train,0
+1078,"SDM offers general rental equipment , aluminium scaffolding , power generator and hoists to customers in the construction sector .",1,train,441
+1079,"The shares subscribed for under the stock options were registered in the Trade Register on 20 January 2011 , as of which date the new shares will establish shareholder rights .",1,train,581
+1080,"Operating profit totalled EUR 1.22 mn , down from EUR 3.56 mn in the first quarter of 2008 .",0,train,142
+1081,Finnish handling systems company Cargotec Oyj ( HEL : CGCBV ) said today that it won a EUR 13 million ( USD 16.6 m ) contract to deliver MacGregor hatch covers for ships ordered by Norwegian shipowner Grieg Shipping .,2,train,50
+1082,"The business units of the InvestLesProm Group cover the full forest industry chain , and the Group owns forests , sawmills , paper and pulp mills , and other processing plants .",1,train,554
+1083,"In 2008 , Kemira recorded revenue of approximately EUR 2.8 billion and had a staff of 9,400 .",1,train,401
+1084,The business to be divested generates consolidated net sales of EUR 60 million annually and currently has some 640 employees .,1,validation,101
+1085,"In the fourth quarter of 2009 , Orion 's net profit went up by 33.8 % year-on-year to EUR33m .",2,validation,127
+1086,"Fortum needs a clear signal of commitment from the Government that the permit is available before the company will start the next round , Kuula says .",1,train,71
+1087,"In the reporting period , net sales rose by 8 % year-on-year to EUR64 .3 m , due to the business acquisitions realized during the first half of 2008-09 , the effect of which was EUR10 .9 m in the review period .",2,validation,155
+1088,Niklas Skogster has been employed by the ABB Group in various positions concerning the development of operations .,1,train,326
+1089,`` Our Vaalipalvelu-service was especially developed for use by communities and organizations .,1,train,476
+1090,Market share decreased on the route between Helsinki in Finland and Tallinn in Estonia by 0.1 percentage points to 24.8 % .,0,test,166
+1091,"`` I 'm trying to deal with slavery from a different perspective to balance the story , '' says DeRamus , formerly a writer at the Detroit Free Press and the Detroit News .",1,train,211
+1092,"Viking will pay EUR 130 million for the new ship , which will be completed in January 2008 .",1,train,128
+1093,"Seller is the Finnish Elcoteq Group , the largest European electronics manufacturing services company .",1,train,31
+1094,"With CapMan as a partner , we will be able to further develop our business and continue to focus on providing quality restaurant services for our customers , '' says Christopher Wynne , CEO of Papa John 's Russia .",2,train,251
+1095,Operating profit margin increased from 11.2 % to 11.7 % .,2,train,446
+1096,"Finnair 's Tallinn-based subsidiary , Aero AS , carried 23,335 passengers , a decline of 60.8 % , on routes between Helsinki and the Baltic capitals and within Southern Finland .",0,train,118
+1097,"( ADPnews ) - Feb 3 , 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR 46 million ( USD 64.5 m ) in the fourth quarter of 2009 from a",0,train,599
+1098,"Stockholm-based Nordea Bank ( STO : NDA ) said yesterday it had hired Casper von Koskull to lead its corporate merchant banking and capital markets unit , effective 1 September .",1,train,596
+1099,"26 January 2011 - Finnish metal products company Componenta Oyj ( HEL : CTH1V ) said yesterday its net loss narrowed to EUR500 ,000 in the last quarter of 2010 from EUR5 .3 m for the same period a year earlier .",2,train,550
+1100,The hull of the vessel was built one block at a time and Ruukki delivered the plate material for each block as construction progressed .,1,validation,52
+1101,Net investment income,1,train,475
+1102,"comparable operating profit totaled EUR 854mn , up from EUR 730mn in 2004 .",2,train,170
+1103,The sales price was not disclosed .,1,train,215
+1104,"The OMX Helsinki index was down 0.34 pct at 8,256.02 on turnover of 813.191 mln eur .",0,test,97
+1105,Pretax loss totaled EUR 117mn compared to a loss of EUR 65mn in the corresponding period .,0,train,283
+1106,"The company said that the operations will be sold to a newly established company , CPS GmbH , where the present management of the plastics business is a co-owner .",1,test,165
+1107,"Based on the 2005 calendar year the combined company had EUR15 .8 bn in pro forma annual revenues and is expected to start operations with 60,000 employees .",1,train,51
+1108,It therefore seems that Finnish shipping company Viking Line will get the subsidy it needs to order its new LNG-fuelled vessel .,2,validation,23
+1109,"Cost cutting measures , which have produced around EUR70m of savings over the past nine months , have dampened the airline 's loss , Finnair said .",2,validation,8
+1110,The company 's board of directors will propose a dividend of EUR 0.14 for 2008 at the annual general meeting .,1,test,24
+1111,"mn , and pretax profit to EUR 46.4 mn from EUR 35.8 mn in the third quarter of 2006 .",2,train,418
+1112,"At the end of the review period , Nordic Aluminium 's order book stood at EUR 8.77 mn compared to EUR 7.04 in 2005 .",2,validation,161
+1113,"Quarterly diluted EPS on continuing operations came in at 0.21 eur , compared with last year 's 0.12 eur .",2,train,39
+1114,"Operating margin , however , slipped to 14.4 % from 15.1 % , dragged down by a poor performance in enterprise solutions .",0,validation,60
+1115,Stora Enso 's third-quarter pre-tax profit doubled to EUR 197mn .,2,train,420
+1116,Completion of the transaction is subject to a final agreement and a Due Diligence process .,1,validation,55
+1117,Shuweihat 2 got under way in July 2008 when the project was awarded to desalination and power contractors .,1,train,177
+1118,Production capacity will increase from 36 000 to 85 000 tonnes per year and the raw material will continue to be recycled paper and board .,2,validation,144
+1119,Exports grew 16.5 percent to 19.1 million liters .,2,train,117
+1120,Diluted earnings per share ( EPS ) rose to EUR 0.29 from EUR 0.05 .,2,test,116
+1121,"efficiency improvement measures 20 January 2010 - Finnish stationery and gift retailer Tiimari HEL : TII1V said today that it will continue to improve its operational efficiency , by focusing on its profitable core operations .",2,test,29
+1122,Operating profit totaled EUR 17.7 mn compared to EUR 17.6 mn in the corresponding period in 2007 .,2,test,42
+1123,"Ragutis , which is based in Lithuania 's second-largest city Kaunas , boosted its sales last year 22.3 per cent to 36.4 million liters .",2,train,664
+1124,"EUR928 ,000 in Q1 2010 6 May 2010 - Finnish textile and clothing design company Marimekko Oyj ( HEL : MMO1V ) said today its net profit rose to EUR928 ,000 in the first quarter of 2010 from EUR13 ,000 in the corresponding period a year earlier .",2,train,140
+1125,"Kalnapilio-Tauro Grupe ( Kalnapilis-Tauras Group ) , which is owned by Denmark 's Royal Unibrew , raised its market share to 25.18 percent from 23.74 percent , as beer sales for the seven months jumped by 14.5 percent to 40.5 million liters .",2,train,133
+1126,Operating profit rose to EUR 3.11 mn from EUR 1.22 mn in the corresponding period in 2009 .,2,train,465
+1127,"In the second quarter of 2010 , the group 's pretax loss narrowed to EUR 400,000 from EUR 600,000 .",2,train,546
+1128,"Net interest income was EUR 39.3 mn , up from EUR 32.7 mn .",2,train,720

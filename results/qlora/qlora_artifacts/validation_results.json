@@ -1,0 +1,11 @@
+{
+  "validation_macro_f1": 0.9794221708922253,
+  "validation_accuracy": 0.9882352941176471,
+  "invalid_count": 0,
+  "seed": 42,
+  "model_id": "Qwen/Qwen3-1.7B",
+  "model_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "prompt_name": "3_label_definitions",
+  "prompt_template": "Classify this financial news sentence. Positive indicates favorable financial developments; negative indicates unfavorable developments; neutral indicates factual information without a clear favorable or unfavorable implication.\n\nSentence: {sentence}\n\nReturn exactly one word: negative, neutral, or positive. Do not explain.",
+  "max_length": 256
+}

@@ -1,0 +1,16 @@
+# Versions used by the Colab experiment. A CUDA GPU is needed for QLoRA.
+torch==2.14.1
+transformers==5.24.1
+huggingface-hub==1.33.0
+accelerate==1.16.0
+peft==0.22.0
+bitsandbytes==0.50.2
+datasets==4.8.5
+tqdm==4.70.1
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+joblib>=1.4
+pyarrow>=21
+tiktoken
+ipykernel

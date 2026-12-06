@@ -1,0 +1,508 @@
+model,row_id,sentence,true_label,raw_response,predicted_label,invalid
+TF-IDF + LR,848,Operating profit improved by 44.0 % to ER 4.7 mn from EUR 3.3 mn in 2004 .,2,,2,False
+TF-IDF + LR,425,"Cencorp would focus on the development , manufacture and marketing of standard products for production automation .",1,,1,False
+TF-IDF + LR,344,"ENP Newswire - 22 March 2011 Release date - 21032011 - A total of 13,000 Talvivaara Mining Company Plc 's new shares were subscribed for during the period between 1 January 2011 and 28 February 2011 under the company 's stock option rights 2007A .",1,,1,False
+TF-IDF + LR,982,Coffee will be served starting at 14:30 EET as well as after the event .,1,,1,False
+TF-IDF + LR,138,"Foodservice and consumer goods markets are served by approximately 13,000 people in 54 manufacturing units and several sales offices in 33 countries .",1,,1,False
+TF-IDF + LR,446,"Finnish Kemira Group 's CEO , Lasse Kurkilahti , says the Group 's structural reorganisation will continue for at least a year .",1,,1,False
+TF-IDF + LR,287,"The add-on order contains , among others , control valves and instrumentation as well as complete mill engineering and electrification with Metso drive controls .",1,,1,False
+TF-IDF + LR,713,"For 24-hour news , try ICIS news www.icis.com Click `` trial '' , then ICIS news",1,,1,False
+TF-IDF + LR,1008,Technopolis has approximately 130 customer companies in Jyvaskyla .,1,,1,False
+TF-IDF + LR,302,"`` If you need malware removal tools , type the URL of your vendor of choice directly into the browser bar and use links on their website , '' wrote Trend Micro 's Rik Ferguson on Monday .",1,,1,False
+TF-IDF + LR,565,Commission income fell to EUR 4.6 mn from EUR 5.1 mn in the corresponding period in 2007 .,0,,0,False
+TF-IDF + LR,520,"Both operating profit and turnover for the six-month period increased , respectively , from EUR17 .6 m and EUR1149 .9 m , as compared to the corresponding period in 2007 .",2,,2,False
+TF-IDF + LR,1019,Below are unaudited consolidated results for Aspocomp Group under IFRS reporting standards .,1,,1,False
+TF-IDF + LR,63,"The move will be carried out by transferring HKScan 's production-related property , plant , equipment , as well as its holdings in subsidiaries and associate companies in the country to HKScan Finland .",1,,1,False
+TF-IDF + LR,264,"The maximum amount of the capital loan will be EUR30m and the minimum subscription -- EUR10 ,000 .",1,,1,False
+TF-IDF + LR,783,One of the headboxes will be equipped with a modern consistency control system to ensure cross machine profile of the plasterboard .,1,,1,False
+TF-IDF + LR,727,Ruukki Group calculates that it has lost EUR 4mn in the failed project .,0,,1,False
+TF-IDF + LR,199,Rapala Fishing Frenzy 2009 .,1,,1,False
+TF-IDF + LR,1058,Kone 's net sales rose by some 14 % year-on-year in the first nine months of 2008 .,2,,2,False
+TF-IDF + LR,600,"Upon establishment , the plan is directed to approximately 20 persons .",1,,1,False
+TF-IDF + LR,988,"Equity ratio was 60.9 % compared to 54.2 % In the third quarter of 2007 , net sales of the Frozen Foods Business totaled EUR 11.0 , up by about 5 % from the third quarter of 2006 .",2,,2,False
+TF-IDF + LR,1027,Terms of the acquisition were not disclosed .,1,,1,False
+TF-IDF + LR,776,"Svyturys-Utenos Alus , which is controlled by the Nordic group Baltic Beverages Holding ( BBH ) , posted a 6.1 percent growth in beer sales for January-September to 101.99 million liters .",2,,0,False
+TF-IDF + LR,569,Viking Line manages well with its current ferries .,2,,1,False
+TF-IDF + LR,1110,The company 's board of directors will propose a dividend of EUR 0.14 for 2008 at the annual general meeting .,1,,1,False
+TF-IDF + LR,639,"Qualcomm estimated a first-quarter profit between 46 and 50 cents a share , excluding certain items , below the analyst estimate of 61 cents a share .",0,,1,False
+TF-IDF + LR,366,"RAPALA TOURNAMENT FISHING : With all the major titles already out for the holidays , bargain-priced games such as Rapala aim for a smaller audience .",1,,1,False
+TF-IDF + LR,969,"The business area has operations in Finland , Sweden , Denmark , Estonia , Latvia and Lithuania .",1,,1,False
+TF-IDF + LR,631,"Cargo traffic fell 1 % year-on-year to 8,561 tonnes in September 2009 .",0,,0,False
+TF-IDF + LR,1121,"efficiency improvement measures 20 January 2010 - Finnish stationery and gift retailer Tiimari HEL : TII1V said today that it will continue to improve its operational efficiency , by focusing on its profitable core operations .",2,,2,False
+TF-IDF + LR,338,"The Group owns and operates a fleet of more than 800dwt , while container capacity is 17,000 TEUs , and manages a diversified fleet of its own railway rolling stock of over 17,000 units .",1,,1,False
+TF-IDF + LR,376,Another noticeable thing is that the search for Tata and Airtel brands was mostly related to ` broadband connections ' .,1,,1,False
+TF-IDF + LR,1001,"`` We have a license agreement with Nokia Corp. which in part expires on April 9 , 2007 .",1,,1,False
+TF-IDF + LR,618,This will bring cost savings of about EUR 3mn a year .,2,,1,False
+TF-IDF + LR,963,As a part of the agreement 10 employees from the John Deere Forestry documentation functions will transfer to DokuMentori Oy .,1,,1,False
+TF-IDF + LR,512,"Profit per share was EUR 1.03 , up from EUR 0.87 .",2,,2,False
+TF-IDF + LR,966,The idea of saving electricity in data transfer is still a new one .,1,,1,False
+TF-IDF + LR,457,"The mill will have capacity to produce 500,000 tonnes of pulp per year .",1,,1,False
+TF-IDF + LR,419,The company 's share is listed in the Mid Cap segment of the NASDAQ OMX Helsinki .,1,,1,False
+TF-IDF + LR,356,"Finnish power supply solutions and systems provider Efore Oyj said its net loss widened to 3.2 mln euro $ 4.2 mln for the first quarter of fiscal 2006-2007 ending October 31 , 2007 from 900,000 euro $ 1.2 mln for the same period of fiscal 2005-06 .",0,,2,False
+TF-IDF + LR,206,"The Finnish government announced Wednesday that it sold a 32 percent stake in chemicals and fertilizer group Kemira Oyj for (  x20ac ) 655.6 million ( $ 890US million ) , sending the company 's share price up 6 percent .",2,,2,False
+TF-IDF + LR,104,Technical indicators for the stock are bullish and S&P gives NOK a positive 4 STARS out of 5 buy ranking .,2,,1,False
+TF-IDF + LR,1122,Operating profit totaled EUR 17.7 mn compared to EUR 17.6 mn in the corresponding period in 2007 .,2,,0,False
+TF-IDF + LR,858,Consolidated operating profit from continuing operations decreased by 62.3 % to EUR 51.2 mn from EUR 135.7 mn in 2007 .,0,,0,False
+TF-IDF + LR,260,The employee negotiations are to address measures needed to adjust the operations to the present production situation .,1,,1,False
+TF-IDF + LR,951,"The inaugural speech will be given by Hannu Kyrolainen , Finland 's Ambassador to the Czech Republic .",1,,1,False
+TF-IDF + LR,293,"Revenue in July to September grew 14 percent to ( EURO ) 467 million from a year earlier , the company said Thursday .",2,,2,False
+TF-IDF + LR,886,"Finnish steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today its net loss contracted to EUR 49 million ( USD 68.2 m ) for the first nine months of 2010 from EUR 229 million for the same period a year ago .",2,,0,False
+TF-IDF + LR,554,Rapala aims to move the distribution unit Ragot from Loudeac in Bretagne and the distribution unit Waterqueen and the fishing line supplier Tortue from Saint Marcel in Central France to Morvillars .,1,,1,False
+TF-IDF + LR,286,The webcast may be followed online on the company website at www.ruukki.com/investors .,1,,1,False
+TF-IDF + LR,1044,The event can also be viewed as a live webcast at www.cargotec.com .,1,,1,False
+TF-IDF + LR,195,The volume of investments in the two phases of the project is estimated at USD 300mn ( EUR 215.03 mn ) .,1,,1,False
+TF-IDF + LR,237,"The process , technology , project management , basic engineering and quality assurance within Forest Industry will be consolidated in Vantaa , southern Finland .",1,,1,False
+TF-IDF + LR,382,Operating profit for 2009 lower than outlook published earlier .,0,,0,False
+TF-IDF + LR,261,Union and company officials did not return calls yesterday .,1,,1,False
+TF-IDF + LR,285,"The RME from Telcontar enables the handset to calculate the best route and includes support for user-defined routes , feature navigability and multi-modal routing such as via foot and ferry .",1,,1,False
+TF-IDF + LR,398,The financial details of the acquisition were not disclosed .,1,,1,False
+TF-IDF + LR,88,"Igor and Oleg Yankov , who currently manage Moron and Vitim , will hold onto the 25 % stake for now .",1,,1,False
+TF-IDF + LR,137,"Earnings per share ( EPS ) were EUR0 .03 , up from the loss of EUR0 .083 .",2,,2,False
+TF-IDF + LR,928,8 May 2009 - Finnish liquid handling products and diagnostic test systems maker Biohit Oyj ( HEL : BIOBV ) said today ( 8 May 2009 ) its net loss narrowed to EUR0 .1 m ( USD0 .14 m ) for the first quarter of 2009 from EUR0 .4 m for the same period of 2008 .,2,,2,False
+TF-IDF + LR,278,"In Finland 's Hobby Hall 's sales decreased by 10 % , and international sales fell by 19 % .",0,,0,False
+TF-IDF + LR,266,"Oka specialises in new construction , renovation work of residential and non-residential building as well as premises for industrial and logistical use .",1,,1,False
+TF-IDF + LR,962,"The contract also includes cutting and edging wagon parts at Ruukki 's steel service centres in Seinajoki and Raahe , both in southwestern Finland , from where they will be delivered to VR for welding and assembly .",1,,1,False
+TF-IDF + LR,952,Juha Haapakoski will continue as Editor-in-Chief with budget responsibility also with the new publisher .,1,,1,False
+TF-IDF + LR,868,"Glaston 's own glass processing unit , Tamglass Glass Processing , is a manufacturer of high quality safety glass products operating in Finland .",1,,1,False
+TF-IDF + LR,895,Financial details were n't disclosed .,1,,1,False
+TF-IDF + LR,337,"Target company : Tieto Corporation , Business Identity Code : 0101138-5 Date of change in holding : 22 January 2010 Portion of the shares and votes : The current group holding of OP-Pohjola Group Central Cooperative ( OPK ) is 2982 587 shares , which represents 4.14 % of the shares and voting rights .",1,,1,False
+TF-IDF + LR,416,Ahlstrom 's share is quoted on the NASDAQ OMX Helsinki .,1,,1,False
+TF-IDF + LR,1052,"In the second quarter of 2010 , the group 's net profit rose to EUR 3.1 million from EUR 2.5 million in April-June 2009 .",2,,2,False
+TF-IDF + LR,889,"Operating profit of Kauppalehti group rose to EUR 1.5 mn from EUR 1.3 mn , and that of Marketplaces to EUR 1.3 mn from EUR 1.0 mn in the third quarter of 2006 .",2,,2,False
+TF-IDF + LR,847,Market data and analytics are derived from primary and secondary research .,1,,1,False
+TF-IDF + LR,957,Operating profit rose to EUR 5mn from EUR 2.8 mn in the fourth quarter of 2008 .,2,,2,False
+TF-IDF + LR,240,"( ADP News ) - Sep 30 , 2008 - Finnish security and privacy software solutions developer Stonesoft Oyj said today that it won a USD 1.9 million ( EUR 1.3 m ) order to deliver its StoneGate network security products to an unnamed Russian te",2,,2,False
+TF-IDF + LR,55,The EPS outlook was increased by 5.6 pct for 2007 and 7.0 pct for 2008 .,2,,2,False
+TF-IDF + LR,229,Grounds for the notification : Tiimari Plc 12/30/2010 issued Capital Convertible Loan allocation decision by the Board on 01/31/2011 .,1,,1,False
+TF-IDF + LR,758,"Altona stated that the private company of Altona chairman Kevin Maloney , Tulla Resources , would take up its entitlement in full .",1,,1,False
+TF-IDF + LR,525,"The parties have agreed not to disclose the price of the deal , the group said in a press release .",1,,1,False
+TF-IDF + LR,924,Financial terms were not disclosed .,1,,1,False
+TF-IDF + LR,56,"However , the proportion of the paid standing orders grew in 2009 .",2,,2,False
+TF-IDF + LR,330,"Aldata Solution Oyj Bertrand Sciard President and CEO Further information : Aldata Solution Oyj , Bertrand Sciard , President and CEO , tel. +33 1 46 48 28 00 Aldata 100 % Retail-Wholesale At Aldata 100 % of our business is dedicated to retail and wholesale business improvement .",1,,1,False
+TF-IDF + LR,879,- Cash flow from operating activities before investments was EUR 0.8 -1.2 million .,1,,1,False
+TF-IDF + LR,362,"POYRY PLCCompany Announcement 10 December 2010 at 4.10 p.m. Pursuant to Poyry PLC 's stock option program 2004 , 63 792 new shares of the company have been subscribed since 27 October 2010 with stock options 2004B .",1,,1,False
+TF-IDF + LR,230,"The unit 's clients are mainly in the field of specialist convenience goods , as well as in the textile , shoe and furniture businesses .",1,,1,False
+TF-IDF + LR,936,"cents The profile contains business operations , the company history , major products and services , prospects , key competitors , structure and key employees , locations and subsidiaries .",1,,1,False
+TF-IDF + LR,258,"The Finnish national carrier said net loss in April through June was euro26 million , down from a net profit of euro13 million a year earlier .",0,,0,False
+TF-IDF + LR,371,"Earnings per share ( EPS ) in the first half of 2007 amounted to EUR0 .29 , down from EUR0 .40 year ago .",0,,0,False
+TF-IDF + LR,502,"Operating profit , excluding non-recurring items , totalled EUR 2.2 mn , down from EUR 2.7 mn in the corresponding period in 2008 .",0,,0,False
+TF-IDF + LR,343,The sales of the Tiimari segment fell by 4.0 % year-on-year to EUR3 .3 m in June 2010 .,0,,0,False
+TF-IDF + LR,48,The value of the orders is over EUR 10mn .,1,,1,False
+TF-IDF + LR,1050,Aldata said that there are still a number of operational aspects to be defined between it and Microsoft and further details of the product and market initiatives resulting from this agreement will be available at a later date .,1,,1,False
+TF-IDF + LR,275,The markets expect Heineken to sell Hartwall as a whole or in parts .,1,,1,False
+TF-IDF + LR,200,"Yara Suomi Ltd also provides nitrogen chemicals and technical nitrates to various sectors of industry , as well as products used in environmental protection .",1,,1,False
+TF-IDF + LR,738,"Citigroup , Inc ( NYSE : C ) has announced that its Global Transaction Services ( GTS ) business has been awarded a new mandate by Finland-based Pohjola Bank Group .",2,,2,False
+TF-IDF + LR,1056,The company will make its marketing and sales investments initiated in 2009 even more efficient in 2010 .,2,,1,False
+TF-IDF + LR,21,Stora Enso Oyj said its second-quarter result would fall by half compared with the same period in 2007 .,0,,0,False
+TF-IDF + LR,59,Curators have divided their material into eight themes .,1,,1,False
+TF-IDF + LR,235,It also said its third quarter diluted EPS came in at 0.34 eur compared with 0.16 eur in the same quarter a year ago .,2,,2,False
+TF-IDF + LR,1104,"The OMX Helsinki index was down 0.34 pct at 8,256.02 on turnover of 813.191 mln eur .",0,,1,False
+TF-IDF + LR,24,From Merisatama to the far corners of the world Asfaltti Osakeyhti+Â Lemmink+ñinen was established in 1910 by a group of master builders in Helsinki as a specialist business and subcontractor .,1,,1,False
+TF-IDF + LR,348,Sanoma announced the Stock Option Scheme 2008 on 19 December 2008 .,1,,1,False
+TF-IDF + LR,234,"The major part of the deliveries include different AC and CXE amplifier solutions and products by Belgian DINH Telecom , a broadband solutions company acquired by Teleste in the spring of 2007 .",1,,1,False
+TF-IDF + LR,662,"Both operating profit and net sales for the three-month period increased , respectively from EUR15 .1 m and EUR131 .5 m , as compared to the corresponding period in 2005 .",2,,2,False
+TF-IDF + LR,226,"The company expects its net sales for the whole of 2007 to be EUR 950mn-1 ,000 mn .",1,,2,False
+TF-IDF + LR,562,Okmetic revised its 2010 financial outlook based on its order book .,1,,1,False
+TF-IDF + LR,976,Capital base and capital adequacy measurement is based on approaches under Basel II .,1,,1,False
+TF-IDF + LR,973,"Sales in Finland decreased by 2.0 % , and international sales decreased by 9.3 % in terms of euros , and by 15.1 % in terms of local currencies .",0,,0,False
+TF-IDF + LR,932,"The copying , republication or redistribution of AFX News Content , including by framing or similar means , is expressly prohibited without the prior written consent of AFX News .",1,,1,False
+TF-IDF + LR,272,"In 2007 , Etteplan had turnover of EUR125 .2 m.",1,,1,False
+TF-IDF + LR,834,Comparable operating profit decreased to EUR 13.8 mn from EUR 17.1 mn in the corresponding period in 2005 .,0,,0,False
+TF-IDF + LR,66,No financial or pricing details were disclosed .,1,,1,False
+TF-IDF + LR,202,"Products include Consumer Electronics devices such as mobile phones and their accessories , set-top boxes , flat panel TVs as well as System Solutions products such as infrastructure systems , modules and other industrial segment products .",1,,1,False
+TF-IDF + LR,309,"Trading code : ELI1V Number of shares : 99,483 Price-share : Gratuitous After the transfer , Elisa holds a total of 10,435,023 own shares .",1,,1,False
+TF-IDF + LR,1021,This release is not an offer of securities for sale into the United States or elsewhere .,1,,1,False
+TF-IDF + LR,526,Finnish Bank of +àland reports its operating profit rose to EUR 21.3 mn in the second quarter of 2009 from EUR 6.1 mn in the corresponding period in 2008 .,2,,2,False
+TF-IDF + LR,782,"Founded in 1923 , Finnair is one of the world 's oldest airlines and flies to 60 destinations with a fleet of 63 aircraft , employing 9,500 people .",1,,1,False
+TF-IDF + LR,1037,Stock Exchange Release 10/3/2011 12:00 Sanoma has published its Annual Report and Financial Statements for 2010 and its first Corporate Responsibility Report .,1,,1,False
+TF-IDF + LR,1120,Diluted earnings per share ( EPS ) rose to EUR 0.29 from EUR 0.05 .,2,,2,False
+TF-IDF + LR,993,"The repo rate will gradually reach 2 % at the end of 2010 , according to Nordea 's Economic Outlook .",1,,1,False
+TF-IDF + LR,31,"The company 's scheduled traffic , measured in revenue passenger kilometres RPK , grew by just over 2 % and nearly 3 % more passengers were carried on scheduled flights than in February 2009 .",2,,2,False
+TF-IDF + LR,125,"At this growth rate , paying off the national debt will be extremely painful .",0,,1,False
+TF-IDF + LR,182,` Nordic infrastructure construction is one of our strategic growth areas .,1,,1,False
+TF-IDF + LR,902,"Outotec 's scope of delivery includes design , basic engineering and supply of proprietary equipment for a sinter plant with a grate area of 496 square meters .",1,,1,False
+TF-IDF + LR,1009,VNH generates annual net sales of about 5 mln eur and employs 21 people .,1,,1,False
+TF-IDF + LR,899,The percentages of shares and voting rights have been calculated in proportion to the total number of shares registered with the Trade Register and the total number of voting rights related to them .,1,,1,False
+TF-IDF + LR,691,HELSINKI AFX - KCI Konecranes said it has won an order for four hot metal ladle cranes from Indian steel producer Bhushan Steel and Strips Ltd. .,2,,2,False
+TF-IDF + LR,556,"In the third quarter of 2010 , net sales increased by 5.2 % to EUR 205.5 mn , and operating profit by 34.9 % to EUR 23.5 mn .",2,,2,False
+TF-IDF + LR,103,The plan is estimated to generate some EUR 5 million ( USD 6.5 m ) in cost savings on an annual basis .,2,,1,False
+TF-IDF + LR,403,"Net cash from operating activities was a negative EUR 0.3 mn , compared to EUR 30.9 mn in 2009 .",0,,2,False
+TF-IDF + LR,246,Finnish silicon wafer technology company Okmetic Oyj OMX Helsinki : OKM1V said on Wednesday 17 September that it will invest EUR6m in its sensor wafer business during 2009 .,1,,0,False
+TF-IDF + LR,694,"The portfolio comprises of 118,000 m2 of leasable space with a vacancy rate of roughly 5 % , let to around 140 tenants of which two of the largest are the Swedish government and Ericsson .",1,,1,False
+TF-IDF + LR,1018,Raisio is the site of the main production plants as well as company headquarters .,1,,1,False
+TF-IDF + LR,1000,Operating income rose to EUR 696.4 mn from EUR 600.3 mn in 2009 .,2,,2,False
+TF-IDF + LR,218,Unit costs for flight operations fell by 6.4 percent .,2,,0,False
+TF-IDF + LR,1064,"rosendal at outotec.com Eila Paatela , Vice President - Corporate Communications tel. +358 20 529 2004 , +358 400 817198 e-mail eila .",1,,1,False
+TF-IDF + LR,908,The duration of the contract is 37 months .,1,,1,False
+TF-IDF + LR,818,"The remaining amount will be funded through debt , the Danish bank said .",1,,1,False
+TF-IDF + LR,888,Le Lay succeeds Walter G++nter and will be based in Finland .,1,,1,False
+TF-IDF + LR,1071,Finnish technology company Raute Corporation ( OMX Helsinki : RUTAV ) issued on Tuesday ( 23 September ) a profit warning for the financial year 2008 .,0,,0,False
+TF-IDF + LR,180,Analysts surveyed by Thomson Financial expected revenue of $ 69 million for the quarter .,1,,0,False
+TF-IDF + LR,813,Net profit fell by almost half to +é 5.5 million from +é 9.4 million at the end of 2007 .,0,,0,False
+TF-IDF + LR,1075,"In the fourth quarter of 2006 , OKO Banks expects the operating environment for Banking and Investment Services to remain similar to that in January-September 2006 .",1,,0,False
+TF-IDF + LR,184,"The total scholarship amount was 40,000 euros and the recipients were chosen on the recommendation of fine arts universities and sports associations .",1,,1,False
+TF-IDF + LR,926,"Consolidated net sales increased 16 % to reach EUR74 .8 m , while operating profit amounted to EUR0 .9 m compared to a loss of EUR0 .7 m in the prior year period .",2,,2,False
+TF-IDF + LR,655,This includes a EUR 39.5 mn change in the fair value of investment properties .,1,,1,False
+TF-IDF + LR,715,"Operating loss totalled EUR 4.0 mn , compared to a profit of EUR 8.6 mn in the second quarter of 2008 .",0,,0,False
+TF-IDF + LR,996,"Sullivan said some of the boards `` really involve a lot of work , and people should get paid for their time . ''",1,,1,False
+TF-IDF + LR,2,Teleste was set up in 1954 and is divided into Broadband Cable Networks and Video Networks business areas .,1,,1,False
+TF-IDF + LR,534,"According to CapMan Plc 's Corporate Governance , the majority of the committees ' members shall be independent of the Company .",1,,1,False
+TF-IDF + LR,508,"After the split , the number of K shares will be 9 540 000 and the number of A shares 26 885 540 .",1,,1,False
+TF-IDF + LR,756,"In a recent interview with the Financial Times ( FT ) , Sampo 's board chairman Bjorn Wahlroos said If P&C was certainly for sale and the price had been set at SEK 85 billion , confirming earlier statements .",1,,1,False
+TF-IDF + LR,58,"The stock is trading above both its MAPs and the 50-day MAP of SEK72 .983 is higher than the 200-day MAP of SEK70 .283 , a bullish indicator .",2,,1,False
+TF-IDF + LR,72,"Raisio 's bid to buy Glisten is a `` win-win '' deal for both companies , the chairman of the UK snacks firm told just-food today 10 February .",2,,1,False
+TF-IDF + LR,506,"The group 's operating loss was EUR 0.8 mn , down from a profit of EUR 2.5 mn in 2004 .",0,,0,False
+TF-IDF + LR,682,"2010 16 July 2010 - Finnish steel maker Rautaruukki Oyj HEL : RTRKS , or Ruukki , said today it turned to a net profit of EUR20m in the second quarter of 2010 from a net loss of EUR94m in the corresponding period last year .",2,,2,False
+TF-IDF + LR,1030,"Finnish energy company Fortum Oyj said on November 13 , 2007 it was granted an environmental permit to build a biofuel-fired combined heat and power CHP plant in Vartan harbor in eastern Stockholm .",2,,1,False
+TF-IDF + LR,390,"The Web-Marela application handles invitations to quote , quote comparisons , agreements , purchases , invoice inspections , inventory management , and deliveries .",1,,1,False
+TF-IDF + LR,65,"The disposal of Autotank will also strengthen Aspo 's capital structure , '' commented Gustav Nyberg , CEO of Aspo .",2,,1,False
+TF-IDF + LR,661,The deal will have no significant effect on the acquiring company 's equity ratio .,1,,1,False
+TF-IDF + LR,965,"In this way , the industry 's starting point has been the consumers ' needs .",1,,2,False
+TF-IDF + LR,345,The new B shares carry the right to dividend and other shareholder rights with effect from today .,1,,1,False
+TF-IDF + LR,406,The bridge will be 1.2 km long and is located between Anasmotet by the road E20 and the new traffic junction in Marieholm by the road E45 .,1,,1,False
+TF-IDF + LR,809,"Rockwell Collins is a provider of flight deck , cabin and information management solutions for business aircraft operators .",1,,1,False
+TF-IDF + LR,1045,"In the first nine months of 2010 , the company 's net loss narrowed to EUR415 ,000 from EUR7 .4 m for the corresponding period of 2009 .",2,,2,False
+TF-IDF + LR,282,"The donations are granted to Aalto University and the universities of Helsinki , Tampere , Turku , Eastern Finland , Jyv+ñskyl+ñ , Oulu and Vaasa , and to polytechnics to be announced later .",1,,1,False
+TF-IDF + LR,96,The company will release its 2010 results on 11 February 2011 .,1,,1,False
+TF-IDF + LR,1106,"The company said that the operations will be sold to a newly established company , CPS GmbH , where the present management of the plastics business is a co-owner .",1,,1,False
+TF-IDF + LR,1090,Market share decreased on the route between Helsinki in Finland and Tallinn in Estonia by 0.1 percentage points to 24.8 % .,0,,0,False
+TF-IDF + LR,545,The bank sees a potential for Getinge share to rise .,2,,2,False
+TF-IDF + LR,64,The MET is located in the Central Business District ( CBD ) of Bangkok .,1,,1,False
+Zero-shot Qwen3,848,Operating profit improved by 44.0 % to ER 4.7 mn from EUR 3.3 mn in 2004 .,2,positive,2,False
+Zero-shot Qwen3,425,"Cencorp would focus on the development , manufacture and marketing of standard products for production automation .",1,neutral,1,False
+Zero-shot Qwen3,344,"ENP Newswire - 22 March 2011 Release date - 21032011 - A total of 13,000 Talvivaara Mining Company Plc 's new shares were subscribed for during the period between 1 January 2011 and 28 February 2011 under the company 's stock option rights 2007A .",1,neutral,1,False
+Zero-shot Qwen3,982,Coffee will be served starting at 14:30 EET as well as after the event .,1,neutral,1,False
+Zero-shot Qwen3,138,"Foodservice and consumer goods markets are served by approximately 13,000 people in 54 manufacturing units and several sales offices in 33 countries .",1,neutral,1,False
+Zero-shot Qwen3,446,"Finnish Kemira Group 's CEO , Lasse Kurkilahti , says the Group 's structural reorganisation will continue for at least a year .",1,neutral,1,False
+Zero-shot Qwen3,287,"The add-on order contains , among others , control valves and instrumentation as well as complete mill engineering and electrification with Metso drive controls .",1,positive,2,False
+Zero-shot Qwen3,713,"For 24-hour news , try ICIS news www.icis.com Click `` trial '' , then ICIS news",1,neutral,1,False
+Zero-shot Qwen3,1008,Technopolis has approximately 130 customer companies in Jyvaskyla .,1,neutral,1,False
+Zero-shot Qwen3,302,"`` If you need malware removal tools , type the URL of your vendor of choice directly into the browser bar and use links on their website , '' wrote Trend Micro 's Rik Ferguson on Monday .",1,neutral,1,False
+Zero-shot Qwen3,565,Commission income fell to EUR 4.6 mn from EUR 5.1 mn in the corresponding period in 2007 .,0,neutral,1,False
+Zero-shot Qwen3,520,"Both operating profit and turnover for the six-month period increased , respectively , from EUR17 .6 m and EUR1149 .9 m , as compared to the corresponding period in 2007 .",2,positive,2,False
+Zero-shot Qwen3,1019,Below are unaudited consolidated results for Aspocomp Group under IFRS reporting standards .,1,neutral,1,False
+Zero-shot Qwen3,63,"The move will be carried out by transferring HKScan 's production-related property , plant , equipment , as well as its holdings in subsidiaries and associate companies in the country to HKScan Finland .",1,neutral,1,False
+Zero-shot Qwen3,264,"The maximum amount of the capital loan will be EUR30m and the minimum subscription -- EUR10 ,000 .",1,neutral,1,False
+Zero-shot Qwen3,783,One of the headboxes will be equipped with a modern consistency control system to ensure cross machine profile of the plasterboard .,1,positive,2,False
+Zero-shot Qwen3,727,Ruukki Group calculates that it has lost EUR 4mn in the failed project .,0,negative,0,False
+Zero-shot Qwen3,199,Rapala Fishing Frenzy 2009 .,1,positive,2,False
+Zero-shot Qwen3,1058,Kone 's net sales rose by some 14 % year-on-year in the first nine months of 2008 .,2,positive,2,False
+Zero-shot Qwen3,600,"Upon establishment , the plan is directed to approximately 20 persons .",1,neutral,1,False
+Zero-shot Qwen3,988,"Equity ratio was 60.9 % compared to 54.2 % In the third quarter of 2007 , net sales of the Frozen Foods Business totaled EUR 11.0 , up by about 5 % from the third quarter of 2006 .",2,neutral,1,False
+Zero-shot Qwen3,1027,Terms of the acquisition were not disclosed .,1,neutral,1,False
+Zero-shot Qwen3,776,"Svyturys-Utenos Alus , which is controlled by the Nordic group Baltic Beverages Holding ( BBH ) , posted a 6.1 percent growth in beer sales for January-September to 101.99 million liters .",2,positive,2,False
+Zero-shot Qwen3,569,Viking Line manages well with its current ferries .,2,neutral,1,False
+Zero-shot Qwen3,1110,The company 's board of directors will propose a dividend of EUR 0.14 for 2008 at the annual general meeting .,1,positive,2,False
+Zero-shot Qwen3,639,"Qualcomm estimated a first-quarter profit between 46 and 50 cents a share , excluding certain items , below the analyst estimate of 61 cents a share .",0,negative,0,False
+Zero-shot Qwen3,366,"RAPALA TOURNAMENT FISHING : With all the major titles already out for the holidays , bargain-priced games such as Rapala aim for a smaller audience .",1,neutral,1,False
+Zero-shot Qwen3,969,"The business area has operations in Finland , Sweden , Denmark , Estonia , Latvia and Lithuania .",1,neutral,1,False
+Zero-shot Qwen3,631,"Cargo traffic fell 1 % year-on-year to 8,561 tonnes in September 2009 .",0,neutral,1,False
+Zero-shot Qwen3,1121,"efficiency improvement measures 20 January 2010 - Finnish stationery and gift retailer Tiimari HEL : TII1V said today that it will continue to improve its operational efficiency , by focusing on its profitable core operations .",2,positive,2,False
+Zero-shot Qwen3,338,"The Group owns and operates a fleet of more than 800dwt , while container capacity is 17,000 TEUs , and manages a diversified fleet of its own railway rolling stock of over 17,000 units .",1,neutral,1,False
+Zero-shot Qwen3,376,Another noticeable thing is that the search for Tata and Airtel brands was mostly related to ` broadband connections ' .,1,neutral,1,False
+Zero-shot Qwen3,1001,"`` We have a license agreement with Nokia Corp. which in part expires on April 9 , 2007 .",1,neutral,1,False
+Zero-shot Qwen3,618,This will bring cost savings of about EUR 3mn a year .,2,positive,2,False
+Zero-shot Qwen3,963,As a part of the agreement 10 employees from the John Deere Forestry documentation functions will transfer to DokuMentori Oy .,1,neutral,1,False
+Zero-shot Qwen3,512,"Profit per share was EUR 1.03 , up from EUR 0.87 .",2,positive,2,False
+Zero-shot Qwen3,966,The idea of saving electricity in data transfer is still a new one .,1,neutral,1,False
+Zero-shot Qwen3,457,"The mill will have capacity to produce 500,000 tonnes of pulp per year .",1,neutral,1,False
+Zero-shot Qwen3,419,The company 's share is listed in the Mid Cap segment of the NASDAQ OMX Helsinki .,1,neutral,1,False
+Zero-shot Qwen3,356,"Finnish power supply solutions and systems provider Efore Oyj said its net loss widened to 3.2 mln euro $ 4.2 mln for the first quarter of fiscal 2006-2007 ending October 31 , 2007 from 900,000 euro $ 1.2 mln for the same period of fiscal 2005-06 .",0,negative,0,False
+Zero-shot Qwen3,206,"The Finnish government announced Wednesday that it sold a 32 percent stake in chemicals and fertilizer group Kemira Oyj for (  x20ac ) 655.6 million ( $ 890US million ) , sending the company 's share price up 6 percent .",2,positive,2,False
+Zero-shot Qwen3,104,Technical indicators for the stock are bullish and S&P gives NOK a positive 4 STARS out of 5 buy ranking .,2,positive,2,False
+Zero-shot Qwen3,1122,Operating profit totaled EUR 17.7 mn compared to EUR 17.6 mn in the corresponding period in 2007 .,2,neutral,1,False
+Zero-shot Qwen3,858,Consolidated operating profit from continuing operations decreased by 62.3 % to EUR 51.2 mn from EUR 135.7 mn in 2007 .,0,negative,0,False
+Zero-shot Qwen3,260,The employee negotiations are to address measures needed to adjust the operations to the present production situation .,1,neutral,1,False
+Zero-shot Qwen3,951,"The inaugural speech will be given by Hannu Kyrolainen , Finland 's Ambassador to the Czech Republic .",1,neutral,1,False
+Zero-shot Qwen3,293,"Revenue in July to September grew 14 percent to ( EURO ) 467 million from a year earlier , the company said Thursday .",2,positive,2,False
+Zero-shot Qwen3,886,"Finnish steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today its net loss contracted to EUR 49 million ( USD 68.2 m ) for the first nine months of 2010 from EUR 229 million for the same period a year ago .",2,negative,0,False
+Zero-shot Qwen3,554,Rapala aims to move the distribution unit Ragot from Loudeac in Bretagne and the distribution unit Waterqueen and the fishing line supplier Tortue from Saint Marcel in Central France to Morvillars .,1,neutral,1,False
+Zero-shot Qwen3,286,The webcast may be followed online on the company website at www.ruukki.com/investors .,1,neutral,1,False
+Zero-shot Qwen3,1044,The event can also be viewed as a live webcast at www.cargotec.com .,1,neutral,1,False
+Zero-shot Qwen3,195,The volume of investments in the two phases of the project is estimated at USD 300mn ( EUR 215.03 mn ) .,1,neutral,1,False
+Zero-shot Qwen3,237,"The process , technology , project management , basic engineering and quality assurance within Forest Industry will be consolidated in Vantaa , southern Finland .",1,neutral,1,False
+Zero-shot Qwen3,382,Operating profit for 2009 lower than outlook published earlier .,0,negative,0,False
+Zero-shot Qwen3,261,Union and company officials did not return calls yesterday .,1,neutral,1,False
+Zero-shot Qwen3,285,"The RME from Telcontar enables the handset to calculate the best route and includes support for user-defined routes , feature navigability and multi-modal routing such as via foot and ferry .",1,positive,2,False
+Zero-shot Qwen3,398,The financial details of the acquisition were not disclosed .,1,neutral,1,False
+Zero-shot Qwen3,88,"Igor and Oleg Yankov , who currently manage Moron and Vitim , will hold onto the 25 % stake for now .",1,neutral,1,False
+Zero-shot Qwen3,137,"Earnings per share ( EPS ) were EUR0 .03 , up from the loss of EUR0 .083 .",2,positive,2,False
+Zero-shot Qwen3,928,8 May 2009 - Finnish liquid handling products and diagnostic test systems maker Biohit Oyj ( HEL : BIOBV ) said today ( 8 May 2009 ) its net loss narrowed to EUR0 .1 m ( USD0 .14 m ) for the first quarter of 2009 from EUR0 .4 m for the same period of 2008 .,2,neutral,1,False
+Zero-shot Qwen3,278,"In Finland 's Hobby Hall 's sales decreased by 10 % , and international sales fell by 19 % .",0,negative,0,False
+Zero-shot Qwen3,266,"Oka specialises in new construction , renovation work of residential and non-residential building as well as premises for industrial and logistical use .",1,neutral,1,False
+Zero-shot Qwen3,962,"The contract also includes cutting and edging wagon parts at Ruukki 's steel service centres in Seinajoki and Raahe , both in southwestern Finland , from where they will be delivered to VR for welding and assembly .",1,neutral,1,False
+Zero-shot Qwen3,952,Juha Haapakoski will continue as Editor-in-Chief with budget responsibility also with the new publisher .,1,neutral,1,False
+Zero-shot Qwen3,868,"Glaston 's own glass processing unit , Tamglass Glass Processing , is a manufacturer of high quality safety glass products operating in Finland .",1,neutral,1,False
+Zero-shot Qwen3,895,Financial details were n't disclosed .,1,neutral,1,False
+Zero-shot Qwen3,337,"Target company : Tieto Corporation , Business Identity Code : 0101138-5 Date of change in holding : 22 January 2010 Portion of the shares and votes : The current group holding of OP-Pohjola Group Central Cooperative ( OPK ) is 2982 587 shares , which represents 4.14 % of the shares and voting rights .",1,neutral,1,False
+Zero-shot Qwen3,416,Ahlstrom 's share is quoted on the NASDAQ OMX Helsinki .,1,neutral,1,False
+Zero-shot Qwen3,1052,"In the second quarter of 2010 , the group 's net profit rose to EUR 3.1 million from EUR 2.5 million in April-June 2009 .",2,positive,2,False
+Zero-shot Qwen3,889,"Operating profit of Kauppalehti group rose to EUR 1.5 mn from EUR 1.3 mn , and that of Marketplaces to EUR 1.3 mn from EUR 1.0 mn in the third quarter of 2006 .",2,positive,2,False
+Zero-shot Qwen3,847,Market data and analytics are derived from primary and secondary research .,1,neutral,1,False
+Zero-shot Qwen3,957,Operating profit rose to EUR 5mn from EUR 2.8 mn in the fourth quarter of 2008 .,2,positive,2,False
+Zero-shot Qwen3,240,"( ADP News ) - Sep 30 , 2008 - Finnish security and privacy software solutions developer Stonesoft Oyj said today that it won a USD 1.9 million ( EUR 1.3 m ) order to deliver its StoneGate network security products to an unnamed Russian te",2,neutral,1,False
+Zero-shot Qwen3,55,The EPS outlook was increased by 5.6 pct for 2007 and 7.0 pct for 2008 .,2,positive,2,False
+Zero-shot Qwen3,229,Grounds for the notification : Tiimari Plc 12/30/2010 issued Capital Convertible Loan allocation decision by the Board on 01/31/2011 .,1,neutral,1,False
+Zero-shot Qwen3,758,"Altona stated that the private company of Altona chairman Kevin Maloney , Tulla Resources , would take up its entitlement in full .",1,neutral,1,False
+Zero-shot Qwen3,525,"The parties have agreed not to disclose the price of the deal , the group said in a press release .",1,neutral,1,False
+Zero-shot Qwen3,924,Financial terms were not disclosed .,1,neutral,1,False
+Zero-shot Qwen3,56,"However , the proportion of the paid standing orders grew in 2009 .",2,neutral,1,False
+Zero-shot Qwen3,330,"Aldata Solution Oyj Bertrand Sciard President and CEO Further information : Aldata Solution Oyj , Bertrand Sciard , President and CEO , tel. +33 1 46 48 28 00 Aldata 100 % Retail-Wholesale At Aldata 100 % of our business is dedicated to retail and wholesale business improvement .",1,neutral,1,False
+Zero-shot Qwen3,879,- Cash flow from operating activities before investments was EUR 0.8 -1.2 million .,1,neutral,1,False
+Zero-shot Qwen3,362,"POYRY PLCCompany Announcement 10 December 2010 at 4.10 p.m. Pursuant to Poyry PLC 's stock option program 2004 , 63 792 new shares of the company have been subscribed since 27 October 2010 with stock options 2004B .",1,neutral,1,False
+Zero-shot Qwen3,230,"The unit 's clients are mainly in the field of specialist convenience goods , as well as in the textile , shoe and furniture businesses .",1,neutral,1,False
+Zero-shot Qwen3,936,"cents The profile contains business operations , the company history , major products and services , prospects , key competitors , structure and key employees , locations and subsidiaries .",1,neutral,1,False
+Zero-shot Qwen3,258,"The Finnish national carrier said net loss in April through June was euro26 million , down from a net profit of euro13 million a year earlier .",0,neutral,1,False
+Zero-shot Qwen3,371,"Earnings per share ( EPS ) in the first half of 2007 amounted to EUR0 .29 , down from EUR0 .40 year ago .",0,negative,0,False
+Zero-shot Qwen3,502,"Operating profit , excluding non-recurring items , totalled EUR 2.2 mn , down from EUR 2.7 mn in the corresponding period in 2008 .",0,negative,0,False
+Zero-shot Qwen3,343,The sales of the Tiimari segment fell by 4.0 % year-on-year to EUR3 .3 m in June 2010 .,0,negative,0,False
+Zero-shot Qwen3,48,The value of the orders is over EUR 10mn .,1,neutral,1,False
+Zero-shot Qwen3,1050,Aldata said that there are still a number of operational aspects to be defined between it and Microsoft and further details of the product and market initiatives resulting from this agreement will be available at a later date .,1,neutral,1,False
+Zero-shot Qwen3,275,The markets expect Heineken to sell Hartwall as a whole or in parts .,1,neutral,1,False
+Zero-shot Qwen3,200,"Yara Suomi Ltd also provides nitrogen chemicals and technical nitrates to various sectors of industry , as well as products used in environmental protection .",1,neutral,1,False
+Zero-shot Qwen3,738,"Citigroup , Inc ( NYSE : C ) has announced that its Global Transaction Services ( GTS ) business has been awarded a new mandate by Finland-based Pohjola Bank Group .",2,positive,2,False
+Zero-shot Qwen3,1056,The company will make its marketing and sales investments initiated in 2009 even more efficient in 2010 .,2,positive,2,False
+Zero-shot Qwen3,21,Stora Enso Oyj said its second-quarter result would fall by half compared with the same period in 2007 .,0,negative,0,False
+Zero-shot Qwen3,59,Curators have divided their material into eight themes .,1,neutral,1,False
+Zero-shot Qwen3,235,It also said its third quarter diluted EPS came in at 0.34 eur compared with 0.16 eur in the same quarter a year ago .,2,neutral,1,False
+Zero-shot Qwen3,1104,"The OMX Helsinki index was down 0.34 pct at 8,256.02 on turnover of 813.191 mln eur .",0,neutral,1,False
+Zero-shot Qwen3,24,From Merisatama to the far corners of the world Asfaltti Osakeyhti+Â Lemmink+ñinen was established in 1910 by a group of master builders in Helsinki as a specialist business and subcontractor .,1,neutral,1,False
+Zero-shot Qwen3,348,Sanoma announced the Stock Option Scheme 2008 on 19 December 2008 .,1,neutral,1,False
+Zero-shot Qwen3,234,"The major part of the deliveries include different AC and CXE amplifier solutions and products by Belgian DINH Telecom , a broadband solutions company acquired by Teleste in the spring of 2007 .",1,neutral,1,False
+Zero-shot Qwen3,662,"Both operating profit and net sales for the three-month period increased , respectively from EUR15 .1 m and EUR131 .5 m , as compared to the corresponding period in 2005 .",2,positive,2,False
+Zero-shot Qwen3,226,"The company expects its net sales for the whole of 2007 to be EUR 950mn-1 ,000 mn .",1,neutral,1,False
+Zero-shot Qwen3,562,Okmetic revised its 2010 financial outlook based on its order book .,1,neutral,1,False
+Zero-shot Qwen3,976,Capital base and capital adequacy measurement is based on approaches under Basel II .,1,neutral,1,False
+Zero-shot Qwen3,973,"Sales in Finland decreased by 2.0 % , and international sales decreased by 9.3 % in terms of euros , and by 15.1 % in terms of local currencies .",0,neutral,1,False
+Zero-shot Qwen3,932,"The copying , republication or redistribution of AFX News Content , including by framing or similar means , is expressly prohibited without the prior written consent of AFX News .",1,neutral,1,False
+Zero-shot Qwen3,272,"In 2007 , Etteplan had turnover of EUR125 .2 m.",1,neutral,1,False
+Zero-shot Qwen3,834,Comparable operating profit decreased to EUR 13.8 mn from EUR 17.1 mn in the corresponding period in 2005 .,0,neutral,1,False
+Zero-shot Qwen3,66,No financial or pricing details were disclosed .,1,neutral,1,False
+Zero-shot Qwen3,202,"Products include Consumer Electronics devices such as mobile phones and their accessories , set-top boxes , flat panel TVs as well as System Solutions products such as infrastructure systems , modules and other industrial segment products .",1,neutral,1,False
+Zero-shot Qwen3,309,"Trading code : ELI1V Number of shares : 99,483 Price-share : Gratuitous After the transfer , Elisa holds a total of 10,435,023 own shares .",1,neutral,1,False
+Zero-shot Qwen3,1021,This release is not an offer of securities for sale into the United States or elsewhere .,1,neutral,1,False
+Zero-shot Qwen3,526,Finnish Bank of +àland reports its operating profit rose to EUR 21.3 mn in the second quarter of 2009 from EUR 6.1 mn in the corresponding period in 2008 .,2,positive,2,False
+Zero-shot Qwen3,782,"Founded in 1923 , Finnair is one of the world 's oldest airlines and flies to 60 destinations with a fleet of 63 aircraft , employing 9,500 people .",1,neutral,1,False
+Zero-shot Qwen3,1037,Stock Exchange Release 10/3/2011 12:00 Sanoma has published its Annual Report and Financial Statements for 2010 and its first Corporate Responsibility Report .,1,neutral,1,False
+Zero-shot Qwen3,1120,Diluted earnings per share ( EPS ) rose to EUR 0.29 from EUR 0.05 .,2,positive,2,False
+Zero-shot Qwen3,993,"The repo rate will gradually reach 2 % at the end of 2010 , according to Nordea 's Economic Outlook .",1,neutral,1,False
+Zero-shot Qwen3,31,"The company 's scheduled traffic , measured in revenue passenger kilometres RPK , grew by just over 2 % and nearly 3 % more passengers were carried on scheduled flights than in February 2009 .",2,positive,2,False
+Zero-shot Qwen3,125,"At this growth rate , paying off the national debt will be extremely painful .",0,negative,0,False
+Zero-shot Qwen3,182,` Nordic infrastructure construction is one of our strategic growth areas .,1,positive,2,False
+Zero-shot Qwen3,902,"Outotec 's scope of delivery includes design , basic engineering and supply of proprietary equipment for a sinter plant with a grate area of 496 square meters .",1,neutral,1,False
+Zero-shot Qwen3,1009,VNH generates annual net sales of about 5 mln eur and employs 21 people .,1,neutral,1,False
+Zero-shot Qwen3,899,The percentages of shares and voting rights have been calculated in proportion to the total number of shares registered with the Trade Register and the total number of voting rights related to them .,1,neutral,1,False
+Zero-shot Qwen3,691,HELSINKI AFX - KCI Konecranes said it has won an order for four hot metal ladle cranes from Indian steel producer Bhushan Steel and Strips Ltd. .,2,positive,2,False
+Zero-shot Qwen3,556,"In the third quarter of 2010 , net sales increased by 5.2 % to EUR 205.5 mn , and operating profit by 34.9 % to EUR 23.5 mn .",2,positive,2,False
+Zero-shot Qwen3,103,The plan is estimated to generate some EUR 5 million ( USD 6.5 m ) in cost savings on an annual basis .,2,positive,2,False
+Zero-shot Qwen3,403,"Net cash from operating activities was a negative EUR 0.3 mn , compared to EUR 30.9 mn in 2009 .",0,negative,0,False
+Zero-shot Qwen3,246,Finnish silicon wafer technology company Okmetic Oyj OMX Helsinki : OKM1V said on Wednesday 17 September that it will invest EUR6m in its sensor wafer business during 2009 .,1,positive,2,False
+Zero-shot Qwen3,694,"The portfolio comprises of 118,000 m2 of leasable space with a vacancy rate of roughly 5 % , let to around 140 tenants of which two of the largest are the Swedish government and Ericsson .",1,neutral,1,False
+Zero-shot Qwen3,1018,Raisio is the site of the main production plants as well as company headquarters .,1,neutral,1,False
+Zero-shot Qwen3,1000,Operating income rose to EUR 696.4 mn from EUR 600.3 mn in 2009 .,2,positive,2,False
+Zero-shot Qwen3,218,Unit costs for flight operations fell by 6.4 percent .,2,positive,2,False
+Zero-shot Qwen3,1064,"rosendal at outotec.com Eila Paatela , Vice President - Corporate Communications tel. +358 20 529 2004 , +358 400 817198 e-mail eila .",1,neutral,1,False
+Zero-shot Qwen3,908,The duration of the contract is 37 months .,1,neutral,1,False
+Zero-shot Qwen3,818,"The remaining amount will be funded through debt , the Danish bank said .",1,neutral,1,False
+Zero-shot Qwen3,888,Le Lay succeeds Walter G++nter and will be based in Finland .,1,neutral,1,False
+Zero-shot Qwen3,1071,Finnish technology company Raute Corporation ( OMX Helsinki : RUTAV ) issued on Tuesday ( 23 September ) a profit warning for the financial year 2008 .,0,negative,0,False
+Zero-shot Qwen3,180,Analysts surveyed by Thomson Financial expected revenue of $ 69 million for the quarter .,1,neutral,1,False
+Zero-shot Qwen3,813,Net profit fell by almost half to +é 5.5 million from +é 9.4 million at the end of 2007 .,0,negative,0,False
+Zero-shot Qwen3,1075,"In the fourth quarter of 2006 , OKO Banks expects the operating environment for Banking and Investment Services to remain similar to that in January-September 2006 .",1,neutral,1,False
+Zero-shot Qwen3,184,"The total scholarship amount was 40,000 euros and the recipients were chosen on the recommendation of fine arts universities and sports associations .",1,neutral,1,False
+Zero-shot Qwen3,926,"Consolidated net sales increased 16 % to reach EUR74 .8 m , while operating profit amounted to EUR0 .9 m compared to a loss of EUR0 .7 m in the prior year period .",2,neutral,1,False
+Zero-shot Qwen3,655,This includes a EUR 39.5 mn change in the fair value of investment properties .,1,neutral,1,False
+Zero-shot Qwen3,715,"Operating loss totalled EUR 4.0 mn , compared to a profit of EUR 8.6 mn in the second quarter of 2008 .",0,negative,0,False
+Zero-shot Qwen3,996,"Sullivan said some of the boards `` really involve a lot of work , and people should get paid for their time . ''",1,neutral,1,False
+Zero-shot Qwen3,2,Teleste was set up in 1954 and is divided into Broadband Cable Networks and Video Networks business areas .,1,neutral,1,False
+Zero-shot Qwen3,534,"According to CapMan Plc 's Corporate Governance , the majority of the committees ' members shall be independent of the Company .",1,neutral,1,False
+Zero-shot Qwen3,508,"After the split , the number of K shares will be 9 540 000 and the number of A shares 26 885 540 .",1,neutral,1,False
+Zero-shot Qwen3,756,"In a recent interview with the Financial Times ( FT ) , Sampo 's board chairman Bjorn Wahlroos said If P&C was certainly for sale and the price had been set at SEK 85 billion , confirming earlier statements .",1,neutral,1,False
+Zero-shot Qwen3,58,"The stock is trading above both its MAPs and the 50-day MAP of SEK72 .983 is higher than the 200-day MAP of SEK70 .283 , a bullish indicator .",2,positive,2,False
+Zero-shot Qwen3,72,"Raisio 's bid to buy Glisten is a `` win-win '' deal for both companies , the chairman of the UK snacks firm told just-food today 10 February .",2,positive,2,False
+Zero-shot Qwen3,506,"The group 's operating loss was EUR 0.8 mn , down from a profit of EUR 2.5 mn in 2004 .",0,neutral,1,False
+Zero-shot Qwen3,682,"2010 16 July 2010 - Finnish steel maker Rautaruukki Oyj HEL : RTRKS , or Ruukki , said today it turned to a net profit of EUR20m in the second quarter of 2010 from a net loss of EUR94m in the corresponding period last year .",2,positive,2,False
+Zero-shot Qwen3,1030,"Finnish energy company Fortum Oyj said on November 13 , 2007 it was granted an environmental permit to build a biofuel-fired combined heat and power CHP plant in Vartan harbor in eastern Stockholm .",2,positive,2,False
+Zero-shot Qwen3,390,"The Web-Marela application handles invitations to quote , quote comparisons , agreements , purchases , invoice inspections , inventory management , and deliveries .",1,neutral,1,False
+Zero-shot Qwen3,65,"The disposal of Autotank will also strengthen Aspo 's capital structure , '' commented Gustav Nyberg , CEO of Aspo .",2,positive,2,False
+Zero-shot Qwen3,661,The deal will have no significant effect on the acquiring company 's equity ratio .,1,neutral,1,False
+Zero-shot Qwen3,965,"In this way , the industry 's starting point has been the consumers ' needs .",1,neutral,1,False
+Zero-shot Qwen3,345,The new B shares carry the right to dividend and other shareholder rights with effect from today .,1,neutral,1,False
+Zero-shot Qwen3,406,The bridge will be 1.2 km long and is located between Anasmotet by the road E20 and the new traffic junction in Marieholm by the road E45 .,1,neutral,1,False
+Zero-shot Qwen3,809,"Rockwell Collins is a provider of flight deck , cabin and information management solutions for business aircraft operators .",1,neutral,1,False
+Zero-shot Qwen3,1045,"In the first nine months of 2010 , the company 's net loss narrowed to EUR415 ,000 from EUR7 .4 m for the corresponding period of 2009 .",2,neutral,1,False
+Zero-shot Qwen3,282,"The donations are granted to Aalto University and the universities of Helsinki , Tampere , Turku , Eastern Finland , Jyv+ñskyl+ñ , Oulu and Vaasa , and to polytechnics to be announced later .",1,neutral,1,False
+Zero-shot Qwen3,96,The company will release its 2010 results on 11 February 2011 .,1,neutral,1,False
+Zero-shot Qwen3,1106,"The company said that the operations will be sold to a newly established company , CPS GmbH , where the present management of the plastics business is a co-owner .",1,neutral,1,False
+Zero-shot Qwen3,1090,Market share decreased on the route between Helsinki in Finland and Tallinn in Estonia by 0.1 percentage points to 24.8 % .,0,neutral,1,False
+Zero-shot Qwen3,545,The bank sees a potential for Getinge share to rise .,2,positive,2,False
+Zero-shot Qwen3,64,The MET is located in the Central Business District ( CBD ) of Bangkok .,1,neutral,1,False
+QLoRA Qwen3,848,Operating profit improved by 44.0 % to ER 4.7 mn from EUR 3.3 mn in 2004 .,2,positive,2,False
+QLoRA Qwen3,425,"Cencorp would focus on the development , manufacture and marketing of standard products for production automation .",1,neutral,1,False
+QLoRA Qwen3,344,"ENP Newswire - 22 March 2011 Release date - 21032011 - A total of 13,000 Talvivaara Mining Company Plc 's new shares were subscribed for during the period between 1 January 2011 and 28 February 2011 under the company 's stock option rights 2007A .",1,neutral,1,False
+QLoRA Qwen3,982,Coffee will be served starting at 14:30 EET as well as after the event .,1,neutral,1,False
+QLoRA Qwen3,138,"Foodservice and consumer goods markets are served by approximately 13,000 people in 54 manufacturing units and several sales offices in 33 countries .",1,neutral,1,False
+QLoRA Qwen3,446,"Finnish Kemira Group 's CEO , Lasse Kurkilahti , says the Group 's structural reorganisation will continue for at least a year .",1,neutral,1,False
+QLoRA Qwen3,287,"The add-on order contains , among others , control valves and instrumentation as well as complete mill engineering and electrification with Metso drive controls .",1,neutral,1,False
+QLoRA Qwen3,713,"For 24-hour news , try ICIS news www.icis.com Click `` trial '' , then ICIS news",1,neutral,1,False
+QLoRA Qwen3,1008,Technopolis has approximately 130 customer companies in Jyvaskyla .,1,neutral,1,False
+QLoRA Qwen3,302,"`` If you need malware removal tools , type the URL of your vendor of choice directly into the browser bar and use links on their website , '' wrote Trend Micro 's Rik Ferguson on Monday .",1,neutral,1,False
+QLoRA Qwen3,565,Commission income fell to EUR 4.6 mn from EUR 5.1 mn in the corresponding period in 2007 .,0,negative,0,False
+QLoRA Qwen3,520,"Both operating profit and turnover for the six-month period increased , respectively , from EUR17 .6 m and EUR1149 .9 m , as compared to the corresponding period in 2007 .",2,positive,2,False
+QLoRA Qwen3,1019,Below are unaudited consolidated results for Aspocomp Group under IFRS reporting standards .,1,neutral,1,False
+QLoRA Qwen3,63,"The move will be carried out by transferring HKScan 's production-related property , plant , equipment , as well as its holdings in subsidiaries and associate companies in the country to HKScan Finland .",1,neutral,1,False
+QLoRA Qwen3,264,"The maximum amount of the capital loan will be EUR30m and the minimum subscription -- EUR10 ,000 .",1,neutral,1,False
+QLoRA Qwen3,783,One of the headboxes will be equipped with a modern consistency control system to ensure cross machine profile of the plasterboard .,1,neutral,1,False
+QLoRA Qwen3,727,Ruukki Group calculates that it has lost EUR 4mn in the failed project .,0,negative,0,False
+QLoRA Qwen3,199,Rapala Fishing Frenzy 2009 .,1,neutral,1,False
+QLoRA Qwen3,1058,Kone 's net sales rose by some 14 % year-on-year in the first nine months of 2008 .,2,positive,2,False
+QLoRA Qwen3,600,"Upon establishment , the plan is directed to approximately 20 persons .",1,neutral,1,False
+QLoRA Qwen3,988,"Equity ratio was 60.9 % compared to 54.2 % In the third quarter of 2007 , net sales of the Frozen Foods Business totaled EUR 11.0 , up by about 5 % from the third quarter of 2006 .",2,positive,2,False
+QLoRA Qwen3,1027,Terms of the acquisition were not disclosed .,1,neutral,1,False
+QLoRA Qwen3,776,"Svyturys-Utenos Alus , which is controlled by the Nordic group Baltic Beverages Holding ( BBH ) , posted a 6.1 percent growth in beer sales for January-September to 101.99 million liters .",2,positive,2,False
+QLoRA Qwen3,569,Viking Line manages well with its current ferries .,2,neutral,1,False
+QLoRA Qwen3,1110,The company 's board of directors will propose a dividend of EUR 0.14 for 2008 at the annual general meeting .,1,neutral,1,False
+QLoRA Qwen3,639,"Qualcomm estimated a first-quarter profit between 46 and 50 cents a share , excluding certain items , below the analyst estimate of 61 cents a share .",0,negative,0,False
+QLoRA Qwen3,366,"RAPALA TOURNAMENT FISHING : With all the major titles already out for the holidays , bargain-priced games such as Rapala aim for a smaller audience .",1,neutral,1,False
+QLoRA Qwen3,969,"The business area has operations in Finland , Sweden , Denmark , Estonia , Latvia and Lithuania .",1,neutral,1,False
+QLoRA Qwen3,631,"Cargo traffic fell 1 % year-on-year to 8,561 tonnes in September 2009 .",0,negative,0,False
+QLoRA Qwen3,1121,"efficiency improvement measures 20 January 2010 - Finnish stationery and gift retailer Tiimari HEL : TII1V said today that it will continue to improve its operational efficiency , by focusing on its profitable core operations .",2,positive,2,False
+QLoRA Qwen3,338,"The Group owns and operates a fleet of more than 800dwt , while container capacity is 17,000 TEUs , and manages a diversified fleet of its own railway rolling stock of over 17,000 units .",1,neutral,1,False
+QLoRA Qwen3,376,Another noticeable thing is that the search for Tata and Airtel brands was mostly related to ` broadband connections ' .,1,neutral,1,False
+QLoRA Qwen3,1001,"`` We have a license agreement with Nokia Corp. which in part expires on April 9 , 2007 .",1,neutral,1,False
+QLoRA Qwen3,618,This will bring cost savings of about EUR 3mn a year .,2,positive,2,False
+QLoRA Qwen3,963,As a part of the agreement 10 employees from the John Deere Forestry documentation functions will transfer to DokuMentori Oy .,1,neutral,1,False
+QLoRA Qwen3,512,"Profit per share was EUR 1.03 , up from EUR 0.87 .",2,positive,2,False
+QLoRA Qwen3,966,The idea of saving electricity in data transfer is still a new one .,1,neutral,1,False
+QLoRA Qwen3,457,"The mill will have capacity to produce 500,000 tonnes of pulp per year .",1,neutral,1,False
+QLoRA Qwen3,419,The company 's share is listed in the Mid Cap segment of the NASDAQ OMX Helsinki .,1,neutral,1,False
+QLoRA Qwen3,356,"Finnish power supply solutions and systems provider Efore Oyj said its net loss widened to 3.2 mln euro $ 4.2 mln for the first quarter of fiscal 2006-2007 ending October 31 , 2007 from 900,000 euro $ 1.2 mln for the same period of fiscal 2005-06 .",0,negative,0,False
+QLoRA Qwen3,206,"The Finnish government announced Wednesday that it sold a 32 percent stake in chemicals and fertilizer group Kemira Oyj for (  x20ac ) 655.6 million ( $ 890US million ) , sending the company 's share price up 6 percent .",2,positive,2,False
+QLoRA Qwen3,104,Technical indicators for the stock are bullish and S&P gives NOK a positive 4 STARS out of 5 buy ranking .,2,positive,2,False
+QLoRA Qwen3,1122,Operating profit totaled EUR 17.7 mn compared to EUR 17.6 mn in the corresponding period in 2007 .,2,neutral,1,False
+QLoRA Qwen3,858,Consolidated operating profit from continuing operations decreased by 62.3 % to EUR 51.2 mn from EUR 135.7 mn in 2007 .,0,negative,0,False
+QLoRA Qwen3,260,The employee negotiations are to address measures needed to adjust the operations to the present production situation .,1,neutral,1,False
+QLoRA Qwen3,951,"The inaugural speech will be given by Hannu Kyrolainen , Finland 's Ambassador to the Czech Republic .",1,neutral,1,False
+QLoRA Qwen3,293,"Revenue in July to September grew 14 percent to ( EURO ) 467 million from a year earlier , the company said Thursday .",2,positive,2,False
+QLoRA Qwen3,886,"Finnish steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today its net loss contracted to EUR 49 million ( USD 68.2 m ) for the first nine months of 2010 from EUR 229 million for the same period a year ago .",2,positive,2,False
+QLoRA Qwen3,554,Rapala aims to move the distribution unit Ragot from Loudeac in Bretagne and the distribution unit Waterqueen and the fishing line supplier Tortue from Saint Marcel in Central France to Morvillars .,1,neutral,1,False
+QLoRA Qwen3,286,The webcast may be followed online on the company website at www.ruukki.com/investors .,1,neutral,1,False
+QLoRA Qwen3,1044,The event can also be viewed as a live webcast at www.cargotec.com .,1,neutral,1,False
+QLoRA Qwen3,195,The volume of investments in the two phases of the project is estimated at USD 300mn ( EUR 215.03 mn ) .,1,neutral,1,False
+QLoRA Qwen3,237,"The process , technology , project management , basic engineering and quality assurance within Forest Industry will be consolidated in Vantaa , southern Finland .",1,neutral,1,False
+QLoRA Qwen3,382,Operating profit for 2009 lower than outlook published earlier .,0,negative,0,False
+QLoRA Qwen3,261,Union and company officials did not return calls yesterday .,1,neutral,1,False
+QLoRA Qwen3,285,"The RME from Telcontar enables the handset to calculate the best route and includes support for user-defined routes , feature navigability and multi-modal routing such as via foot and ferry .",1,neutral,1,False
+QLoRA Qwen3,398,The financial details of the acquisition were not disclosed .,1,neutral,1,False
+QLoRA Qwen3,88,"Igor and Oleg Yankov , who currently manage Moron and Vitim , will hold onto the 25 % stake for now .",1,neutral,1,False
+QLoRA Qwen3,137,"Earnings per share ( EPS ) were EUR0 .03 , up from the loss of EUR0 .083 .",2,positive,2,False
+QLoRA Qwen3,928,8 May 2009 - Finnish liquid handling products and diagnostic test systems maker Biohit Oyj ( HEL : BIOBV ) said today ( 8 May 2009 ) its net loss narrowed to EUR0 .1 m ( USD0 .14 m ) for the first quarter of 2009 from EUR0 .4 m for the same period of 2008 .,2,positive,2,False
+QLoRA Qwen3,278,"In Finland 's Hobby Hall 's sales decreased by 10 % , and international sales fell by 19 % .",0,negative,0,False
+QLoRA Qwen3,266,"Oka specialises in new construction , renovation work of residential and non-residential building as well as premises for industrial and logistical use .",1,neutral,1,False
+QLoRA Qwen3,962,"The contract also includes cutting and edging wagon parts at Ruukki 's steel service centres in Seinajoki and Raahe , both in southwestern Finland , from where they will be delivered to VR for welding and assembly .",1,neutral,1,False
+QLoRA Qwen3,952,Juha Haapakoski will continue as Editor-in-Chief with budget responsibility also with the new publisher .,1,neutral,1,False
+QLoRA Qwen3,868,"Glaston 's own glass processing unit , Tamglass Glass Processing , is a manufacturer of high quality safety glass products operating in Finland .",1,neutral,1,False
+QLoRA Qwen3,895,Financial details were n't disclosed .,1,neutral,1,False
+QLoRA Qwen3,337,"Target company : Tieto Corporation , Business Identity Code : 0101138-5 Date of change in holding : 22 January 2010 Portion of the shares and votes : The current group holding of OP-Pohjola Group Central Cooperative ( OPK ) is 2982 587 shares , which represents 4.14 % of the shares and voting rights .",1,neutral,1,False
+QLoRA Qwen3,416,Ahlstrom 's share is quoted on the NASDAQ OMX Helsinki .,1,neutral,1,False
+QLoRA Qwen3,1052,"In the second quarter of 2010 , the group 's net profit rose to EUR 3.1 million from EUR 2.5 million in April-June 2009 .",2,positive,2,False
+QLoRA Qwen3,889,"Operating profit of Kauppalehti group rose to EUR 1.5 mn from EUR 1.3 mn , and that of Marketplaces to EUR 1.3 mn from EUR 1.0 mn in the third quarter of 2006 .",2,positive,2,False
+QLoRA Qwen3,847,Market data and analytics are derived from primary and secondary research .,1,neutral,1,False
+QLoRA Qwen3,957,Operating profit rose to EUR 5mn from EUR 2.8 mn in the fourth quarter of 2008 .,2,positive,2,False
+QLoRA Qwen3,240,"( ADP News ) - Sep 30 , 2008 - Finnish security and privacy software solutions developer Stonesoft Oyj said today that it won a USD 1.9 million ( EUR 1.3 m ) order to deliver its StoneGate network security products to an unnamed Russian te",2,positive,2,False
+QLoRA Qwen3,55,The EPS outlook was increased by 5.6 pct for 2007 and 7.0 pct for 2008 .,2,positive,2,False
+QLoRA Qwen3,229,Grounds for the notification : Tiimari Plc 12/30/2010 issued Capital Convertible Loan allocation decision by the Board on 01/31/2011 .,1,neutral,1,False
+QLoRA Qwen3,758,"Altona stated that the private company of Altona chairman Kevin Maloney , Tulla Resources , would take up its entitlement in full .",1,neutral,1,False
+QLoRA Qwen3,525,"The parties have agreed not to disclose the price of the deal , the group said in a press release .",1,neutral,1,False
+QLoRA Qwen3,924,Financial terms were not disclosed .,1,neutral,1,False
+QLoRA Qwen3,56,"However , the proportion of the paid standing orders grew in 2009 .",2,neutral,1,False
+QLoRA Qwen3,330,"Aldata Solution Oyj Bertrand Sciard President and CEO Further information : Aldata Solution Oyj , Bertrand Sciard , President and CEO , tel. +33 1 46 48 28 00 Aldata 100 % Retail-Wholesale At Aldata 100 % of our business is dedicated to retail and wholesale business improvement .",1,neutral,1,False
+QLoRA Qwen3,879,- Cash flow from operating activities before investments was EUR 0.8 -1.2 million .,1,neutral,1,False
+QLoRA Qwen3,362,"POYRY PLCCompany Announcement 10 December 2010 at 4.10 p.m. Pursuant to Poyry PLC 's stock option program 2004 , 63 792 new shares of the company have been subscribed since 27 October 2010 with stock options 2004B .",1,neutral,1,False
+QLoRA Qwen3,230,"The unit 's clients are mainly in the field of specialist convenience goods , as well as in the textile , shoe and furniture businesses .",1,neutral,1,False
+QLoRA Qwen3,936,"cents The profile contains business operations , the company history , major products and services , prospects , key competitors , structure and key employees , locations and subsidiaries .",1,neutral,1,False
+QLoRA Qwen3,258,"The Finnish national carrier said net loss in April through June was euro26 million , down from a net profit of euro13 million a year earlier .",0,positive,2,False
+QLoRA Qwen3,371,"Earnings per share ( EPS ) in the first half of 2007 amounted to EUR0 .29 , down from EUR0 .40 year ago .",0,negative,0,False
+QLoRA Qwen3,502,"Operating profit , excluding non-recurring items , totalled EUR 2.2 mn , down from EUR 2.7 mn in the corresponding period in 2008 .",0,negative,0,False
+QLoRA Qwen3,343,The sales of the Tiimari segment fell by 4.0 % year-on-year to EUR3 .3 m in June 2010 .,0,negative,0,False
+QLoRA Qwen3,48,The value of the orders is over EUR 10mn .,1,neutral,1,False
+QLoRA Qwen3,1050,Aldata said that there are still a number of operational aspects to be defined between it and Microsoft and further details of the product and market initiatives resulting from this agreement will be available at a later date .,1,neutral,1,False
+QLoRA Qwen3,275,The markets expect Heineken to sell Hartwall as a whole or in parts .,1,neutral,1,False
+QLoRA Qwen3,200,"Yara Suomi Ltd also provides nitrogen chemicals and technical nitrates to various sectors of industry , as well as products used in environmental protection .",1,neutral,1,False
+QLoRA Qwen3,738,"Citigroup , Inc ( NYSE : C ) has announced that its Global Transaction Services ( GTS ) business has been awarded a new mandate by Finland-based Pohjola Bank Group .",2,positive,2,False
+QLoRA Qwen3,1056,The company will make its marketing and sales investments initiated in 2009 even more efficient in 2010 .,2,positive,2,False
+QLoRA Qwen3,21,Stora Enso Oyj said its second-quarter result would fall by half compared with the same period in 2007 .,0,negative,0,False
+QLoRA Qwen3,59,Curators have divided their material into eight themes .,1,neutral,1,False
+QLoRA Qwen3,235,It also said its third quarter diluted EPS came in at 0.34 eur compared with 0.16 eur in the same quarter a year ago .,2,positive,2,False
+QLoRA Qwen3,1104,"The OMX Helsinki index was down 0.34 pct at 8,256.02 on turnover of 813.191 mln eur .",0,negative,0,False
+QLoRA Qwen3,24,From Merisatama to the far corners of the world Asfaltti Osakeyhti+Â Lemmink+ñinen was established in 1910 by a group of master builders in Helsinki as a specialist business and subcontractor .,1,neutral,1,False
+QLoRA Qwen3,348,Sanoma announced the Stock Option Scheme 2008 on 19 December 2008 .,1,neutral,1,False
+QLoRA Qwen3,234,"The major part of the deliveries include different AC and CXE amplifier solutions and products by Belgian DINH Telecom , a broadband solutions company acquired by Teleste in the spring of 2007 .",1,neutral,1,False
+QLoRA Qwen3,662,"Both operating profit and net sales for the three-month period increased , respectively from EUR15 .1 m and EUR131 .5 m , as compared to the corresponding period in 2005 .",2,positive,2,False
+QLoRA Qwen3,226,"The company expects its net sales for the whole of 2007 to be EUR 950mn-1 ,000 mn .",1,neutral,1,False
+QLoRA Qwen3,562,Okmetic revised its 2010 financial outlook based on its order book .,1,neutral,1,False
+QLoRA Qwen3,976,Capital base and capital adequacy measurement is based on approaches under Basel II .,1,neutral,1,False
+QLoRA Qwen3,973,"Sales in Finland decreased by 2.0 % , and international sales decreased by 9.3 % in terms of euros , and by 15.1 % in terms of local currencies .",0,negative,0,False
+QLoRA Qwen3,932,"The copying , republication or redistribution of AFX News Content , including by framing or similar means , is expressly prohibited without the prior written consent of AFX News .",1,neutral,1,False
+QLoRA Qwen3,272,"In 2007 , Etteplan had turnover of EUR125 .2 m.",1,neutral,1,False
+QLoRA Qwen3,834,Comparable operating profit decreased to EUR 13.8 mn from EUR 17.1 mn in the corresponding period in 2005 .,0,negative,0,False
+QLoRA Qwen3,66,No financial or pricing details were disclosed .,1,neutral,1,False
+QLoRA Qwen3,202,"Products include Consumer Electronics devices such as mobile phones and their accessories , set-top boxes , flat panel TVs as well as System Solutions products such as infrastructure systems , modules and other industrial segment products .",1,neutral,1,False
+QLoRA Qwen3,309,"Trading code : ELI1V Number of shares : 99,483 Price-share : Gratuitous After the transfer , Elisa holds a total of 10,435,023 own shares .",1,neutral,1,False
+QLoRA Qwen3,1021,This release is not an offer of securities for sale into the United States or elsewhere .,1,neutral,1,False
+QLoRA Qwen3,526,Finnish Bank of +àland reports its operating profit rose to EUR 21.3 mn in the second quarter of 2009 from EUR 6.1 mn in the corresponding period in 2008 .,2,positive,2,False
+QLoRA Qwen3,782,"Founded in 1923 , Finnair is one of the world 's oldest airlines and flies to 60 destinations with a fleet of 63 aircraft , employing 9,500 people .",1,neutral,1,False
+QLoRA Qwen3,1037,Stock Exchange Release 10/3/2011 12:00 Sanoma has published its Annual Report and Financial Statements for 2010 and its first Corporate Responsibility Report .,1,neutral,1,False
+QLoRA Qwen3,1120,Diluted earnings per share ( EPS ) rose to EUR 0.29 from EUR 0.05 .,2,positive,2,False
+QLoRA Qwen3,993,"The repo rate will gradually reach 2 % at the end of 2010 , according to Nordea 's Economic Outlook .",1,neutral,1,False
+QLoRA Qwen3,31,"The company 's scheduled traffic , measured in revenue passenger kilometres RPK , grew by just over 2 % and nearly 3 % more passengers were carried on scheduled flights than in February 2009 .",2,positive,2,False
+QLoRA Qwen3,125,"At this growth rate , paying off the national debt will be extremely painful .",0,negative,0,False
+QLoRA Qwen3,182,` Nordic infrastructure construction is one of our strategic growth areas .,1,neutral,1,False
+QLoRA Qwen3,902,"Outotec 's scope of delivery includes design , basic engineering and supply of proprietary equipment for a sinter plant with a grate area of 496 square meters .",1,neutral,1,False
+QLoRA Qwen3,1009,VNH generates annual net sales of about 5 mln eur and employs 21 people .,1,neutral,1,False
+QLoRA Qwen3,899,The percentages of shares and voting rights have been calculated in proportion to the total number of shares registered with the Trade Register and the total number of voting rights related to them .,1,neutral,1,False
+QLoRA Qwen3,691,HELSINKI AFX - KCI Konecranes said it has won an order for four hot metal ladle cranes from Indian steel producer Bhushan Steel and Strips Ltd. .,2,positive,2,False
+QLoRA Qwen3,556,"In the third quarter of 2010 , net sales increased by 5.2 % to EUR 205.5 mn , and operating profit by 34.9 % to EUR 23.5 mn .",2,positive,2,False
+QLoRA Qwen3,103,The plan is estimated to generate some EUR 5 million ( USD 6.5 m ) in cost savings on an annual basis .,2,positive,2,False
+QLoRA Qwen3,403,"Net cash from operating activities was a negative EUR 0.3 mn , compared to EUR 30.9 mn in 2009 .",0,negative,0,False
+QLoRA Qwen3,246,Finnish silicon wafer technology company Okmetic Oyj OMX Helsinki : OKM1V said on Wednesday 17 September that it will invest EUR6m in its sensor wafer business during 2009 .,1,positive,2,False
+QLoRA Qwen3,694,"The portfolio comprises of 118,000 m2 of leasable space with a vacancy rate of roughly 5 % , let to around 140 tenants of which two of the largest are the Swedish government and Ericsson .",1,neutral,1,False
+QLoRA Qwen3,1018,Raisio is the site of the main production plants as well as company headquarters .,1,neutral,1,False
+QLoRA Qwen3,1000,Operating income rose to EUR 696.4 mn from EUR 600.3 mn in 2009 .,2,positive,2,False
+QLoRA Qwen3,218,Unit costs for flight operations fell by 6.4 percent .,2,positive,2,False
+QLoRA Qwen3,1064,"rosendal at outotec.com Eila Paatela , Vice President - Corporate Communications tel. +358 20 529 2004 , +358 400 817198 e-mail eila .",1,neutral,1,False
+QLoRA Qwen3,908,The duration of the contract is 37 months .,1,neutral,1,False
+QLoRA Qwen3,818,"The remaining amount will be funded through debt , the Danish bank said .",1,neutral,1,False
+QLoRA Qwen3,888,Le Lay succeeds Walter G++nter and will be based in Finland .,1,neutral,1,False
+QLoRA Qwen3,1071,Finnish technology company Raute Corporation ( OMX Helsinki : RUTAV ) issued on Tuesday ( 23 September ) a profit warning for the financial year 2008 .,0,negative,0,False
+QLoRA Qwen3,180,Analysts surveyed by Thomson Financial expected revenue of $ 69 million for the quarter .,1,neutral,1,False
+QLoRA Qwen3,813,Net profit fell by almost half to +é 5.5 million from +é 9.4 million at the end of 2007 .,0,negative,0,False
+QLoRA Qwen3,1075,"In the fourth quarter of 2006 , OKO Banks expects the operating environment for Banking and Investment Services to remain similar to that in January-September 2006 .",1,neutral,1,False
+QLoRA Qwen3,184,"The total scholarship amount was 40,000 euros and the recipients were chosen on the recommendation of fine arts universities and sports associations .",1,neutral,1,False
+QLoRA Qwen3,926,"Consolidated net sales increased 16 % to reach EUR74 .8 m , while operating profit amounted to EUR0 .9 m compared to a loss of EUR0 .7 m in the prior year period .",2,positive,2,False
+QLoRA Qwen3,655,This includes a EUR 39.5 mn change in the fair value of investment properties .,1,neutral,1,False
+QLoRA Qwen3,715,"Operating loss totalled EUR 4.0 mn , compared to a profit of EUR 8.6 mn in the second quarter of 2008 .",0,negative,0,False
+QLoRA Qwen3,996,"Sullivan said some of the boards `` really involve a lot of work , and people should get paid for their time . ''",1,neutral,1,False
+QLoRA Qwen3,2,Teleste was set up in 1954 and is divided into Broadband Cable Networks and Video Networks business areas .,1,neutral,1,False
+QLoRA Qwen3,534,"According to CapMan Plc 's Corporate Governance , the majority of the committees ' members shall be independent of the Company .",1,neutral,1,False
+QLoRA Qwen3,508,"After the split , the number of K shares will be 9 540 000 and the number of A shares 26 885 540 .",1,neutral,1,False
+QLoRA Qwen3,756,"In a recent interview with the Financial Times ( FT ) , Sampo 's board chairman Bjorn Wahlroos said If P&C was certainly for sale and the price had been set at SEK 85 billion , confirming earlier statements .",1,neutral,1,False
+QLoRA Qwen3,58,"The stock is trading above both its MAPs and the 50-day MAP of SEK72 .983 is higher than the 200-day MAP of SEK70 .283 , a bullish indicator .",2,positive,2,False
+QLoRA Qwen3,72,"Raisio 's bid to buy Glisten is a `` win-win '' deal for both companies , the chairman of the UK snacks firm told just-food today 10 February .",2,positive,2,False
+QLoRA Qwen3,506,"The group 's operating loss was EUR 0.8 mn , down from a profit of EUR 2.5 mn in 2004 .",0,positive,2,False
+QLoRA Qwen3,682,"2010 16 July 2010 - Finnish steel maker Rautaruukki Oyj HEL : RTRKS , or Ruukki , said today it turned to a net profit of EUR20m in the second quarter of 2010 from a net loss of EUR94m in the corresponding period last year .",2,positive,2,False
+QLoRA Qwen3,1030,"Finnish energy company Fortum Oyj said on November 13 , 2007 it was granted an environmental permit to build a biofuel-fired combined heat and power CHP plant in Vartan harbor in eastern Stockholm .",2,positive,2,False
+QLoRA Qwen3,390,"The Web-Marela application handles invitations to quote , quote comparisons , agreements , purchases , invoice inspections , inventory management , and deliveries .",1,neutral,1,False
+QLoRA Qwen3,65,"The disposal of Autotank will also strengthen Aspo 's capital structure , '' commented Gustav Nyberg , CEO of Aspo .",2,positive,2,False
+QLoRA Qwen3,661,The deal will have no significant effect on the acquiring company 's equity ratio .,1,neutral,1,False
+QLoRA Qwen3,965,"In this way , the industry 's starting point has been the consumers ' needs .",1,neutral,1,False
+QLoRA Qwen3,345,The new B shares carry the right to dividend and other shareholder rights with effect from today .,1,neutral,1,False
+QLoRA Qwen3,406,The bridge will be 1.2 km long and is located between Anasmotet by the road E20 and the new traffic junction in Marieholm by the road E45 .,1,neutral,1,False
+QLoRA Qwen3,809,"Rockwell Collins is a provider of flight deck , cabin and information management solutions for business aircraft operators .",1,neutral,1,False
+QLoRA Qwen3,1045,"In the first nine months of 2010 , the company 's net loss narrowed to EUR415 ,000 from EUR7 .4 m for the corresponding period of 2009 .",2,positive,2,False
+QLoRA Qwen3,282,"The donations are granted to Aalto University and the universities of Helsinki , Tampere , Turku , Eastern Finland , Jyv+ñskyl+ñ , Oulu and Vaasa , and to polytechnics to be announced later .",1,neutral,1,False
+QLoRA Qwen3,96,The company will release its 2010 results on 11 February 2011 .,1,neutral,1,False
+QLoRA Qwen3,1106,"The company said that the operations will be sold to a newly established company , CPS GmbH , where the present management of the plastics business is a co-owner .",1,neutral,1,False
+QLoRA Qwen3,1090,Market share decreased on the route between Helsinki in Finland and Tallinn in Estonia by 0.1 percentage points to 24.8 % .,0,negative,0,False
+QLoRA Qwen3,545,The bank sees a potential for Getinge share to rise .,2,positive,2,False
+QLoRA Qwen3,64,The MET is located in the Central Business District ( CBD ) of Bangkok .,1,neutral,1,False

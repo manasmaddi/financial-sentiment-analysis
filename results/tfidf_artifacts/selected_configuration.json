@@ -1,0 +1,22 @@
+{
+  "selected_hyperparameters": {
+    "clf__C": 10.0,
+    "clf__class_weight": "balanced",
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "fixed_settings": {
+    "lowercase": true,
+    "max_df": 0.9,
+    "sublinear_tf": true,
+    "max_iter": 1000
+  },
+  "random_state": 42,
+  "selection_metric": "validation_macro_f1",
+  "validation_macro_f1": 0.8486653319986655,
+  "validation_accuracy": 0.888235294117647,
+  "scikit_learn_version": "1.6.1"
+}
